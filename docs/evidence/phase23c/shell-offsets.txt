@@ -1,0 +1,9 @@
+section W/H/tw/tf 12 16 2 2 mm: A 72 mm2 Iy 2656 Iz 584 mm4 mass/length 0.5616 kg/m centroid 0 1.72e-20 m Iyz 0 m4 PASS
+section W/H/tw/tf 18 16 2 2 mm: A 96 mm2 Iy 3840 Iz 1952 mm4 mass/length 0.7488 kg/m centroid 0 6.94e-19 m Iyz 0 m4 PASS
+section W/H/tw/tf 14 20 1.5 2.5 mm: A 92.5 mm2 Iy 5817.70833333 Iz 1147.55208333 mm4 mass/length 0.7215 kg/m centroid -4.47e-21 -1.34e-20 m Iyz 0 m4 PASS
+section W/H/tw/tf 12 16 2 2 mm: A 72 mm2 Iy 2656 Iz 584 mm4 mass/length 0.5616 kg/m centroid 2.87e-20 -2.44e-18 m Iyz -1.42e-25 m4 PASS
+offset rigid error 2.16840434497e-19 m; virtual-work error 2.08166817117e-17 J; congruence relative error 2.22735458549e-13; axial/bending/shear/couple/resultants PASS
+physical edge/surface remote force+moment conservation 9.72950711118e-16 / 7.55336289515e-15; reaction equilibrium, offset persistence PASS
+offset I modal first 1001.30840283 residual 1.06271723707e-07 physical samples 2368 PASS
+offset I buckling first 1491.15526647 residual 7.97459490527e-09 physical samples 2368 PASS
+Physical section invariants and work-conjugate offsets: PASS

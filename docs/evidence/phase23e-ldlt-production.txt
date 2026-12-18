@@ -1,0 +1,4 @@
+S1 0.971 Pcr, Fz 1e-3 (definite)   newton iterations  56, refined solves  46, steps always 2: yes, residual raw max 1.820e-11 -> refined max 6.872e-12 (mean 5.52e-12 -> 2.18e-12), improved 45, worsened 0; accepted indefinite increments 0; driver-recorded max 5.455e-12
+S2 1.62 Pcr perfect (indefinite)   newton iterations  16, refined solves   2, steps always 2: yes, residual raw max 2.193e-13 -> refined max 1.343e-13 (mean 1.14e-13 -> 6.90e-14), improved 2, worsened 0; accepted indefinite increments 4; driver-recorded max 1.343e-13
+S3 1.62 Pcr imperfect, Fz 1e-3     newton iterations 690, refined solves 608, steps always 2: yes, residual raw max 6.312e-08 -> refined max 3.029e-08 (mean 4.30e-10 -> 1.90e-10), improved 605, worsened 0; accepted indefinite increments 0; driver-recorded max 1.567e-08
+production LDLT solves use iterative refinement (2 steps) on definite and indefinite tangents: PASS

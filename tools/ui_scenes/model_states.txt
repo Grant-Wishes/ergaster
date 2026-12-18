@@ -1,0 +1,24 @@
+# Model chapter states: details, pattern menu, overflow menu, dark appearance
+wait 10
+theme dark
+click "Box 139.104 g"
+click "Details"
+wait 3
+shot s01-details-dark
+click "Boom"
+wait 3
+shot s02-feature-dark
+click "Pattern"
+wait 3
+shot s03-pattern
+key ESC
+click "6 more"
+wait 3
+shot s04-more
+key ESC
+theme light
+click "Box section"
+click "Edit sketch"
+wait 4
+shot s05-edit-sketch
+quit

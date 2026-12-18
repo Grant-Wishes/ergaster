@@ -1,0 +1,99 @@
+sapp: LINUX_X11_QUERY_SYSTEM_DPI_FAILED: failed to query system dpi value, assuming default 96.0
+GPU: Mesa / llvmpipe (LLVM 20.1.2, 128 bits)
+Display: logical 1280x800 / framebuffer 1280x800 / scale 1 x 1
+PASS structural UI: open parametric bracket commands
+PASS structural UI: CPU default execution
+PASS structural UI: CUDA selection uses shared widget
+PASS structural UI: AUTO selection uses shared widget
+PASS structural UI: CPU selection restored
+PASS structural UI: structural setup in SIMULATE
+PASS structural UI: dedicated boundary FEM rendered
+PASS structural UI: static result created
+PASS structural UI: actual compute backend retained in result
+PASS structural UI: support equilibrium
+PASS structural UI: mesh size edited with units through Command Core
+PASS structural UI: FEM setting undo
+PASS structural UI: FEM setting redo
+PASS structural UI: second immutable result
+PASS structural UI: mesh refinement changes derived mesh
+PASS structural UI: FEM ANALYZE workspace
+PASS structural UI: stress map selection
+PASS structural UI: Light theme FEM/deformation/reaction/legend frame
+PASS structural UI: Dark theme preserved
+PASS structural UI: modal study selected
+PASS structural UI: three modal frequencies/shapes
+PASS structural UI: modal visualization frame with arbitrary amplitude label
+PASS structural UI: force field accepts explicit newtons
+PASS structural UI: force edit undo through Command Core
+PASS structural UI: quadratic verification setup via Command Core
+PASS structural UI: Verify runs three immutable quadratic refinements
+PASS structural UI: Numerical Quality panel uses existing visual system
+PASS structural UI: Numerical Quality review can close
+PASS structural UI: spatial heat setup in shared Inspector
+PASS structural UI: nonlinear settings created atomically in Command Core
+PASS structural UI: J2 material setup in shared Inspector
+PASS structural UI: synthetic yielding material
+PASS structural UI: synthetic plastic load
+PASS structural UI: nonlinear solve with force/correction evidence
+PASS structural UI: plastic map and load-displacement plot use current theme
+PASS structural UI: contact result selector and scientific legend
+PASS structural UI: create reduced CAD Part
+PASS structural UI: explicit CAD profile
+PASS structural UI: CAD rectangle
+PASS structural UI: CAD span
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: beam actions/shell section resultants recovered
+PASS structural UI: reduced immutable result adopted
+PASS structural UI: beam centerline, section frame and force fields render
+PASS structural UI: beam stress has explicit interpretation
+PASS structural UI: create reduced CAD Part
+PASS structural UI: explicit CAD profile
+PASS structural UI: CAD rectangle
+PASS structural UI: CAD span
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: beam actions/shell section resultants recovered
+PASS structural UI: reduced immutable result adopted
+PASS structural UI: shell field rendering retains viewport and theme
+PASS structural UI: shell top/bottom fields distinct
+PASS structural UI: create reduced CAD Part
+PASS structural UI: explicit CAD profile
+PASS structural UI: CAD rectangle
+PASS structural UI: CAD span
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: block inverse subspace eigenpairs converged
+PASS structural UI: reduced immutable result adopted
+PASS structural UI: buckling factor/mode and arbitrary amplitude render
+PASS structural UI: create reduced CAD Part
+PASS structural UI: explicit CAD profile
+PASS structural UI: CAD rectangle
+PASS structural UI: CAD span
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: ok
+PASS structural UI: nonlinear load path converged; material history committed
+PASS structural UI: reduced immutable result adopted
+PASS structural UI: nonlinear shell result and incremental plot render in existing workflow
+PASS reduced field readback: pixels=17818 bands=7
+PASS native acceptance: 96 checks

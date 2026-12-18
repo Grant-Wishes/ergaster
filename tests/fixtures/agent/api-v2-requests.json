@@ -1,0 +1,214 @@
+[
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "api.info",
+      "params": {
+        "api_version": 2
+      }
+    },
+    "expect": {
+      "version": 2,
+      "tools": 126
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": "obsolete",
+      "method": "api.info",
+      "params": {
+        "api_version": 1
+      }
+    },
+    "expect": {
+      "error": "UNSUPPORTED_VERSION"
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "tools.describe",
+      "params": {
+        "api_version": 2,
+        "name": "shell.execute"
+      }
+    },
+    "expect": {
+      "error": "NOT_FOUND"
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "tools.call",
+      "params": {
+        "api_version": 2,
+        "session": "not-a-session",
+        "name": "project.inspect",
+        "arguments": {}
+      }
+    },
+    "expect": {
+      "error": "PERMISSION_DENIED"
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "method": "tools.describe",
+      "params": {
+        "api_version": 2,
+        "name": "controller.set"
+      }
+    },
+    "expect": {
+      "tool": "controller.set",
+      "permission": 2
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": "compute.backend.list",
+      "method": "tools.describe",
+      "params": {
+        "api_version": 2,
+        "name": "compute.backend.list"
+      }
+    },
+    "expect": {
+      "error": "NOT_FOUND"
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": "compute.device.inspect",
+      "method": "tools.describe",
+      "params": {
+        "api_version": 2,
+        "name": "compute.device.inspect"
+      }
+    },
+    "expect": {
+      "error": "NOT_FOUND"
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": "compute.capabilities",
+      "method": "tools.describe",
+      "params": {
+        "api_version": 2,
+        "name": "compute.capabilities"
+      }
+    },
+    "expect": {
+      "error": "NOT_FOUND"
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": "project.summary",
+      "method": "tools.describe",
+      "params": {
+        "api_version": 2,
+        "name": "project.summary"
+      }
+    },
+    "expect": {
+      "error": "NOT_FOUND"
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": "simulation.inspect",
+      "method": "tools.describe",
+      "params": {
+        "api_version": 2,
+        "name": "simulation.inspect"
+      }
+    },
+    "expect": {
+      "error": "NOT_FOUND"
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": "simulation.step",
+      "method": "tools.describe",
+      "params": {
+        "api_version": 2,
+        "name": "simulation.step"
+      }
+    },
+    "expect": {
+      "error": "NOT_FOUND"
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": "experiment.inspect",
+      "method": "tools.describe",
+      "params": {
+        "api_version": 2,
+        "name": "experiment.inspect"
+      }
+    },
+    "expect": {
+      "error": "NOT_FOUND"
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": "verification.model_warnings",
+      "method": "tools.describe",
+      "params": {
+        "api_version": 2,
+        "name": "verification.model_warnings"
+      }
+    },
+    "expect": {
+      "error": "NOT_FOUND"
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": "verification.balance",
+      "method": "tools.describe",
+      "params": {
+        "api_version": 2,
+        "name": "verification.balance"
+      }
+    },
+    "expect": {
+      "error": "NOT_FOUND"
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": "verification.inspect",
+      "method": "tools.describe",
+      "params": {
+        "api_version": 2,
+        "name": "verification.inspect"
+      }
+    },
+    "expect": {
+      "error": "NOT_FOUND"
+    }
+  }
+]

@@ -1,0 +1,2 @@
+ {"requirement","Inspect or edit a requirement: a limit on a quantity of the solved studies",LAB_SET_REQUIREMENT,LAB_SET_REQUIREMENT,offsetof(LabCommand,requirement),sizeof(LabRequirement),fields_requirement,sizeof fields_requirement/sizeof *fields_requirement,lab_requirement_count,at_requirement},
+ {"variant","Inspect or edit a variant: named parameter overrides against the baseline",LAB_SET_VARIANT,LAB_SET_VARIANT,offsetof(LabCommand,variant),sizeof(LabVariant),fields_variant,sizeof fields_variant/sizeof *fields_variant,lab_variant_count,at_variant},

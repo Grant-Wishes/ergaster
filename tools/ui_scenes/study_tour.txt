@@ -1,0 +1,13 @@
+# Study chapter on the demo project (structural questions)
+wait 10
+theme light
+click "Study"
+wait 8
+shot s01-study
+click "Box 139.104 g lateral tip load, linear buckling"
+wait 6
+shot s02-lateral
+click "Load"
+wait 4
+shot s03-load-open
+quit

@@ -1,0 +1,68 @@
+{
+ "note": "Audit run 1 (commit 9d0b0cf, stopped after this record): the global gates of ibeam-22be8333 with the refusal of non-constant ladders in certification.conservative(); buckling_vertical UNVERIFIED because the measured resolutions were 1.92, 2, 2. Removed in the 23G-D bug-fix commit; run 1 was not used otherwise.",
+ "commit": "9d0b0cf6844fc9e129e5a4aee6df8a8ba5faa190",
+ "outcome": "UNVERIFIED",
+ "reason": "BUCKLING_UNVERIFIED",
+ "design_status": "UNVERIFIED",
+ "gates": {
+  "geometry": {
+   "status": "PASS",
+   "fine": null,
+   "band": null,
+   "limit": null,
+   "reason": null
+  },
+  "displacement_vertical": {
+   "status": "PASS",
+   "fine": 0.000304569736582464,
+   "band": 1.1085183317655197e-06,
+   "limit": 0.002,
+   "reason": null
+  },
+  "stress_nominal_support_vertical": {
+   "status": "PASS",
+   "fine": 29663948.628486574,
+   "band": 28258.860999800265,
+   "limit": 184000000.0,
+   "reason": null
+  },
+  "stress_nominal_support_lateral": {
+   "status": "PASS",
+   "fine": 121022514.53487934,
+   "band": 10314531.70724842,
+   "limit": 184000000.0,
+   "reason": null
+  },
+  "modal": {
+   "status": "PASS",
+   "fine": 493.4664096180407,
+   "band": 2.1422670798601757,
+   "limit": 400.0,
+   "reason": null
+  },
+  "buckling_vertical": {
+   "status": "UNVERIFIED",
+   "fine": null,
+   "band": null,
+   "limit": 1.5,
+   "reason": "refinement ratios are not constant (1.92, 2, 2): the raw-increment band is valid for a constant ratio only"
+  },
+  "buckling_lateral": {
+   "status": "PASS",
+   "fine": 6.6511803871648665,
+   "band": 0.15919216294161487,
+   "limit": 1.5,
+   "reason": null
+  }
+ },
+ "local_zone_status": {
+  "support_zone": [
+   "UNVERIFIED",
+   "vertical: SCL_UNVERIFIED; lateral: SCL_UNVERIFIED"
+  ],
+  "load_introduction": [
+   "UNVERIFIED",
+   "vertical: SCL_UNVERIFIED; lateral: SCL_UNVERIFIED"
+  ]
+ }
+}

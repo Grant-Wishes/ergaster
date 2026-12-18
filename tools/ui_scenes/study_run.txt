@@ -1,0 +1,17 @@
+# Study then Result: the lateral buckling question of the Box, run in the background (use with build/ui2-demo.lab, the coarse ladders)
+wait 10
+theme light
+click "Study"
+wait 6
+click "7 more"
+wait 4
+click "Box 139.104 g lateral tip load, linear buckling"
+wait 8
+shot r01-lateral-ready
+click "Run"
+wait 40
+shot r02-running
+solves 900
+wait 20
+shot r03-result
+quit

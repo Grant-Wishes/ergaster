@@ -1,0 +1,13 @@
+# Bounded analytic CAD -> Cartesian classifier, stationary rectangular obstacle.
+begin
+part.create "Channel obstacle"
+param.set 1 width length "200 mm"
+sketch.create 1 XY "Obstacle profile"
+sketch.rect 3 "1.4 m" "0.4 m" width "200 mm"
+feature.extrude 3 "200 mm" "Obstacle extrusion"
+fluid.medium 0 1 1 0.1 1000 1 300 "Laminar obstacle reference" "Synthetic validation fluid"
+fluid.study 0 6 1 1 64 16 4000 0 0 0.1 4 1 0.2 0.01 1e-9 300 0.1 0 0 0 "CAD obstacle channel" 0 0 0 0 0 0.001 1 0.9 1e-12 1e-10 1 1e-6 2 1.4 287.05 101325 0.4
+fluid.bc 0 7 0 0 1 0 0.1 0 0 300 0 0 0
+fluid.bc 0 7 0 1 2 0 0 0 0 300 0 0 0
+commit
+save build/cfd-obstacle.lab

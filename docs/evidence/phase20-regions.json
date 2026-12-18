@@ -1,0 +1,209 @@
+{
+ "ibeam": {
+  "label": "lhs14",
+  "design": {
+   "bf": 41.974422901607625,
+   "H": 47.12948068354824,
+   "tw": 2.026036091411616,
+   "tf": 2.9721104602150255
+  },
+  "role": "reported; not certified",
+  "level": "F3 (5 mm shell)",
+  "regions": [
+   "flange_top",
+   "flange_bottom",
+   "web"
+  ],
+  "cases": {
+   "vertical": {
+    "flange_top": {
+     "nominal_support_Pa": 43194350.41307556,
+     "elements": 320,
+     "fit_relative_rms": 0.0005460344605097838,
+     "raw_max_Pa": 35041128.51335853,
+     "mean_Pa": 21576400.285865944
+    },
+    "flange_bottom": {
+     "nominal_support_Pa": 43194350.395511836,
+     "elements": 320,
+     "fit_relative_rms": 0.0005460345973654735,
+     "raw_max_Pa": 35041128.51266565,
+     "mean_Pa": 21576400.285547383
+    },
+    "web": {
+     "nominal_support_Pa": 36044482.37507293,
+     "elements": 288,
+     "fit_relative_rms": 0.0022833709453332503,
+     "raw_max_Pa": 29363407.233981036,
+     "mean_Pa": 10007487.450148024
+    }
+   },
+   "lateral": {
+    "flange_top": {
+     "nominal_support_Pa": 128142394.57058725,
+     "elements": 320,
+     "fit_relative_rms": 0.00019508018861289273,
+     "raw_max_Pa": 103801704.16976959,
+     "mean_Pa": 35590616.99601495
+    },
+    "flange_bottom": {
+     "nominal_support_Pa": 128142394.59803906,
+     "elements": 320,
+     "fit_relative_rms": 0.00019508013501086353,
+     "raw_max_Pa": 103801704.16600123,
+     "mean_Pa": 35590616.99286559
+    },
+    "web": {
+     "nominal_support_Pa": 7308668.789071294,
+     "elements": 288,
+     "fit_relative_rms": 0.006528712414884415,
+     "raw_max_Pa": 5943814.045722083,
+     "mean_Pa": 3554182.6286703665
+    }
+   }
+  }
+ },
+ "channel": {
+  "label": "lhs2",
+  "design": {
+   "bf": 34.08172739735058,
+   "H": 60.35674487947078,
+   "tw": 3.6208446469318982,
+   "tf": 4.997228808586828
+  },
+  "role": "reported; not certified",
+  "level": "F3 (5 mm shell)",
+  "regions": [
+   "flange_top",
+   "flange_bottom",
+   "web"
+  ],
+  "cases": {
+   "vertical": {
+    "flange_top": {
+     "nominal_support_Pa": 45883459.222739644,
+     "elements": 182,
+     "fit_relative_rms": 0.0028201833016027735,
+     "raw_max_Pa": 34198421.91892631,
+     "mean_Pa": 12441128.475128181
+    },
+    "flange_bottom": {
+     "nominal_support_Pa": 45883459.218780026,
+     "elements": 182,
+     "fit_relative_rms": 0.0028201833036311783,
+     "raw_max_Pa": 34198421.91699702,
+     "mean_Pa": 12441128.475369927
+    },
+    "web": {
+     "nominal_support_Pa": 45243853.02401677,
+     "elements": 312,
+     "fit_relative_rms": 0.005443430207216593,
+     "raw_max_Pa": 33623095.71499729,
+     "mean_Pa": 12094878.586965302
+    }
+   },
+   "lateral": {
+    "flange_top": {
+     "nominal_support_Pa": 82526917.15580787,
+     "elements": 182,
+     "fit_relative_rms": 0.0007168534476081421,
+     "raw_max_Pa": 61813529.68122089,
+     "mean_Pa": 19075741.81909931
+    },
+    "flange_bottom": {
+     "nominal_support_Pa": 82526917.18265463,
+     "elements": 182,
+     "fit_relative_rms": 0.0007168535717408125,
+     "raw_max_Pa": 61813529.685976885,
+     "mean_Pa": 19075741.817032337
+    },
+    "web": {
+     "nominal_support_Pa": 48842887.323800676,
+     "elements": 312,
+     "fit_relative_rms": 0.001901202225241614,
+     "raw_max_Pa": 36697493.88227221,
+     "mean_Pa": 24293344.004236422
+    }
+   }
+  }
+ },
+ "box": {
+  "label": "C",
+  "design": {
+   "W": 25,
+   "H": 51.4,
+   "tw": 1.4,
+   "tf": 1.4
+  },
+  "role": "reported; not certified",
+  "level": "F3 (5 mm shell)",
+  "regions": [
+   "flange_top",
+   "flange_bottom",
+   "web_a",
+   "web_b"
+  ],
+  "cases": {
+   "vertical": {
+    "flange_top": {
+     "nominal_support_Pa": 90976598.11514582,
+     "elements": 150,
+     "fit_relative_rms": 2.1105360929244766e-05,
+     "raw_max_Pa": 71876286.80455624,
+     "mean_Pa": 45488067.642056584
+    },
+    "flange_bottom": {
+     "nominal_support_Pa": 90976598.2673808,
+     "elements": 150,
+     "fit_relative_rms": 2.1105333508306653e-05,
+     "raw_max_Pa": 71876286.92237543,
+     "mean_Pa": 45488067.67781992
+    },
+    "web_a": {
+     "nominal_support_Pa": 79651416.71282114,
+     "elements": 300,
+     "fit_relative_rms": 3.2342503628837754e-05,
+     "raw_max_Pa": 62930669.97332762,
+     "mean_Pa": 22124943.53958793
+    },
+    "web_b": {
+     "nominal_support_Pa": 79651416.71626982,
+     "elements": 300,
+     "fit_relative_rms": 3.2342116644106066e-05,
+     "raw_max_Pa": 62930669.904484026,
+     "mean_Pa": 22124943.542216405
+    }
+   },
+   "lateral": {
+    "flange_top": {
+     "nominal_support_Pa": 103770278.9658017,
+     "elements": 150,
+     "fit_relative_rms": 0.0020065530498704393,
+     "raw_max_Pa": 81718067.5428635,
+     "mean_Pa": 31240257.19747211
+    },
+    "flange_bottom": {
+     "nominal_support_Pa": 103770279.02804138,
+     "elements": 150,
+     "fit_relative_rms": 0.0020065532112554505,
+     "raw_max_Pa": 81718067.58045918,
+     "mean_Pa": 31240257.20238763
+    },
+    "web_a": {
+     "nominal_support_Pa": 138017685.71355015,
+     "elements": 300,
+     "fit_relative_rms": 0.0013190557828335861,
+     "raw_max_Pa": 109279326.72245236,
+     "mean_Pa": 68963998.92465444
+    },
+    "web_b": {
+     "nominal_support_Pa": 138017685.56729558,
+     "elements": 300,
+     "fit_relative_rms": 0.0013190560474523525,
+     "raw_max_Pa": 109279326.70024003,
+     "mean_Pa": 68963998.91305347
+    }
+   }
+  }
+ }
+}

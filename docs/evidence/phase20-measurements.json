@@ -1,0 +1,368 @@
+{
+ "gpu_note": "device idle, FP64",
+ "repeats": "median of 3 unless stated; every repeat is a new revision (tw + 2 um per repeat)",
+ "families": {
+  "ibeam": {
+   "design_mm": {
+    "bf": 40,
+    "H": 40,
+    "tw": 3,
+    "tf": 3
+   },
+   "beam_advisory_static_pair": {
+    "median_s": 0.0010311868973076344,
+    "min_s": 0.0010225640144199133,
+    "max_s": 0.001116964966058731,
+    "repeats": 3
+   },
+   "beam_advisory_with_modal_4": {
+    "median_s": 0.005902965785935521,
+    "min_s": 0.00491865910589695,
+    "max_s": 0.006193815032020211,
+    "repeats": 3
+   },
+   "shell_F2_mesh_mm": 6.666666666666667,
+   "shell_F2_static_pair": {
+    "median_s": 0.06897963606752455,
+    "min_s": 0.0689221490174532,
+    "max_s": 0.07012364105321467,
+    "repeats": 3
+   },
+   "shell_F2_with_modal_3": {
+    "median_s": 0.41636326839216053,
+    "min_s": 0.41575961792841554,
+    "max_s": 0.41696691885590553,
+    "repeats": 2
+   },
+   "shell_F3_static_pair": {
+    "median_s": 0.15242083207704127,
+    "min_s": 0.15194097394123673,
+    "max_s": 0.155560202896595,
+    "repeats": 3
+   },
+   "shell_F3_with_modal_4": {
+    "median_s": 2.0980040810536593,
+    "min_s": 2.091691673034802,
+    "max_s": 2.1043164890725166,
+    "repeats": 2
+   },
+   "buckling_solve": {
+    "10mm_cpu_2modes": {
+     "wall_s": 1.1415959568694234,
+     "dofs": 2028,
+     "iterations": 2560,
+     "backend": "CPU",
+     "modes_returned": 2
+    },
+    "10mm_cpu_4modes": {
+     "wall_s": 1.431351545965299,
+     "dofs": 2028,
+     "iterations": 2928,
+     "backend": "CPU",
+     "modes_returned": 4
+    },
+    "10mm_cpu_6modes": {
+     "wall_s": 1.610179292038083,
+     "dofs": 2028,
+     "iterations": 3113,
+     "backend": "CPU",
+     "modes_returned": 6
+    },
+    "10mm_cuda_2modes": {
+     "wall_s": 0.8931938661262393,
+     "dofs": 2028,
+     "iterations": 2560,
+     "backend": "CUDA",
+     "modes_returned": 2
+    },
+    "10mm_cuda_4modes": {
+     "wall_s": 1.1429253830574453,
+     "dofs": 2028,
+     "iterations": 2928,
+     "backend": "CUDA",
+     "modes_returned": 4
+    },
+    "10mm_cuda_6modes": {
+     "wall_s": 1.2992481170222163,
+     "dofs": 2028,
+     "iterations": 3113,
+     "backend": "CUDA",
+     "modes_returned": 6
+    },
+    "5mm_cpu_2modes": {
+     "wall_s": 8.09602348296903,
+     "dofs": 7650,
+     "iterations": 5536,
+     "backend": "CPU",
+     "modes_returned": 2
+    },
+    "5mm_cpu_4modes": {
+     "wall_s": 10.597777309129015,
+     "dofs": 7650,
+     "iterations": 7065,
+     "backend": "CPU",
+     "modes_returned": 4
+    },
+    "5mm_cpu_6modes": {
+     "wall_s": 11.551311735063791,
+     "dofs": 7650,
+     "iterations": 7652,
+     "backend": "CPU",
+     "modes_returned": 6
+    },
+    "5mm_cuda_2modes": {
+     "wall_s": 4.5270048279780895,
+     "dofs": 7650,
+     "iterations": 5536,
+     "backend": "CUDA",
+     "modes_returned": 2
+    },
+    "5mm_cuda_4modes": {
+     "wall_s": 5.928998038871214,
+     "dofs": 7650,
+     "iterations": 7065,
+     "backend": "CUDA",
+     "modes_returned": 4
+    },
+    "5mm_cuda_6modes": {
+     "wall_s": 6.519692852860317,
+     "dofs": 7650,
+     "iterations": 7652,
+     "backend": "CUDA",
+     "modes_returned": 6
+    },
+    "2.5mm_cpu_2modes": {
+     "wall_s": 50.63745585200377,
+     "dofs": 29088,
+     "iterations": 9713,
+     "backend": "CPU",
+     "modes_returned": 2
+    },
+    "2.5mm_cpu_4modes": {
+     "wall_s": 63.783004831988364,
+     "dofs": 29088,
+     "iterations": 12199,
+     "backend": "CPU",
+     "modes_returned": 4
+    },
+    "2.5mm_cpu_6modes": {
+     "wall_s": 74.30449385894462,
+     "dofs": 29088,
+     "iterations": 14112,
+     "backend": "CPU",
+     "modes_returned": 6
+    },
+    "2.5mm_cuda_2modes": {
+     "wall_s": 26.698660957161337,
+     "dofs": 29088,
+     "iterations": 9713,
+     "backend": "CUDA",
+     "modes_returned": 2
+    },
+    "2.5mm_cuda_4modes": {
+     "wall_s": 33.646880984073505,
+     "dofs": 29088,
+     "iterations": 12199,
+     "backend": "CUDA",
+     "modes_returned": 4
+    },
+    "2.5mm_cuda_6modes": {
+     "wall_s": 39.2091015689075,
+     "dofs": 29088,
+     "iterations": 14112,
+     "backend": "CUDA",
+     "modes_returned": 6
+    }
+   },
+   "selective_T10_static_pair_s": 10.063421181868762,
+   "selective_T10_warnings": 4114,
+   "fidelity_compare_with_modal_pairing": {
+    "median_s": 0.0036475681699812412,
+    "min_s": 0.0036043201107531786,
+    "max_s": 0.0036649599205702543,
+    "repeats": 5
+   }
+  },
+  "channel": {
+   "design_mm": {
+    "bf": 30,
+    "H": 40,
+    "tw": 3,
+    "tf": 3
+   },
+   "beam_advisory_static_pair": {
+    "median_s": 0.0014511998742818832,
+    "min_s": 0.001436543883755803,
+    "max_s": 0.00148819200694561,
+    "repeats": 3
+   },
+   "beam_advisory_with_modal_4": {
+    "median_s": 0.007411170052364469,
+    "min_s": 0.005703839939087629,
+    "max_s": 0.007928034057840705,
+    "repeats": 3
+   },
+   "shell_F2_mesh_mm": 5.0,
+   "shell_F2_static_pair": {
+    "median_s": 0.12464121798984706,
+    "min_s": 0.12230285094119608,
+    "max_s": 0.12528635514900088,
+    "repeats": 3
+   },
+   "shell_F2_with_modal_3": {
+    "median_s": 0.996541955973953,
+    "min_s": 0.9941783288959414,
+    "max_s": 0.9989055830519646,
+    "repeats": 2
+   },
+   "shell_F3_static_pair": {
+    "median_s": 0.12516859592869878,
+    "min_s": 0.12431349186226726,
+    "max_s": 0.1252793010789901,
+    "repeats": 3
+   },
+   "shell_F3_with_modal_4": {
+    "median_s": 1.4456332974368706,
+    "min_s": 1.444008484017104,
+    "max_s": 1.4472581108566374,
+    "repeats": 2
+   },
+   "buckling_solve": {
+    "10mm_cpu_2modes": {
+     "wall_s": 1.4509669889230281,
+     "dofs": 1716,
+     "iterations": 4508,
+     "backend": "CPU",
+     "modes_returned": 2
+    },
+    "10mm_cpu_4modes": {
+     "wall_s": 1.893585278885439,
+     "dofs": 1716,
+     "iterations": 5439,
+     "backend": "CPU",
+     "modes_returned": 4
+    },
+    "10mm_cpu_6modes": {
+     "wall_s": 2.2030003708787262,
+     "dofs": 1716,
+     "iterations": 5943,
+     "backend": "CPU",
+     "modes_returned": 6
+    },
+    "10mm_cuda_2modes": {
+     "wall_s": 1.176934925140813,
+     "dofs": 1716,
+     "iterations": 4508,
+     "backend": "CUDA",
+     "modes_returned": 2
+    },
+    "10mm_cuda_4modes": {
+     "wall_s": 1.5511584419291466,
+     "dofs": 1716,
+     "iterations": 5439,
+     "backend": "CUDA",
+     "modes_returned": 4
+    },
+    "10mm_cuda_6modes": {
+     "wall_s": 1.8201046618632972,
+     "dofs": 1716,
+     "iterations": 5943,
+     "backend": "CUDA",
+     "modes_returned": 6
+    },
+    "5mm_cpu_2modes": {
+     "wall_s": 7.635950000025332,
+     "dofs": 6426,
+     "iterations": 6434,
+     "backend": "CPU",
+     "modes_returned": 2
+    },
+    "5mm_cpu_4modes": {
+     "wall_s": 9.145509448135272,
+     "dofs": 6426,
+     "iterations": 7275,
+     "backend": "CPU",
+     "modes_returned": 4
+    },
+    "5mm_cpu_6modes": {
+     "wall_s": 10.892766024917364,
+     "dofs": 6426,
+     "iterations": 8096,
+     "backend": "CPU",
+     "modes_returned": 6
+    },
+    "5mm_cuda_2modes": {
+     "wall_s": 4.364542837021872,
+     "dofs": 6426,
+     "iterations": 6434,
+     "backend": "CUDA",
+     "modes_returned": 2
+    },
+    "5mm_cuda_4modes": {
+     "wall_s": 5.25836541200988,
+     "dofs": 6426,
+     "iterations": 7275,
+     "backend": "CUDA",
+     "modes_returned": 4
+    },
+    "5mm_cuda_6modes": {
+     "wall_s": 6.362985480111092,
+     "dofs": 6426,
+     "iterations": 8096,
+     "backend": "CUDA",
+     "modes_returned": 6
+    },
+    "2.5mm_cpu_2modes": {
+     "wall_s": 59.07081874203868,
+     "dofs": 24240,
+     "iterations": 14692,
+     "backend": "CPU",
+     "modes_returned": 2
+    },
+    "2.5mm_cpu_4modes": {
+     "wall_s": 71.7567713051103,
+     "dofs": 24240,
+     "iterations": 17608,
+     "backend": "CPU",
+     "modes_returned": 4
+    },
+    "2.5mm_cpu_6modes": {
+     "wall_s": 82.0977108660154,
+     "dofs": 24240,
+     "iterations": 19337,
+     "backend": "CPU",
+     "modes_returned": 6
+    },
+    "2.5mm_cuda_2modes": {
+     "wall_s": 30.239352525910363,
+     "dofs": 24240,
+     "iterations": 14692,
+     "backend": "CUDA",
+     "modes_returned": 2
+    },
+    "2.5mm_cuda_4modes": {
+     "wall_s": 37.12609682395123,
+     "dofs": 24240,
+     "iterations": 17608,
+     "backend": "CUDA",
+     "modes_returned": 4
+    },
+    "2.5mm_cuda_6modes": {
+     "wall_s": 43.279155736090615,
+     "dofs": 24240,
+     "iterations": 19337,
+     "backend": "CUDA",
+     "modes_returned": 6
+    }
+   },
+   "selective_T10_static_pair_s": 4.839730011997744,
+   "selective_T10_warnings": 4112,
+   "fidelity_compare_with_modal_pairing": {
+    "median_s": 0.002616564044728875,
+    "min_s": 0.0024190759286284447,
+    "max_s": 0.0026353318244218826,
+    "repeats": 5
+   }
+  }
+ }
+}

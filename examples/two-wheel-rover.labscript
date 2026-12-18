@@ -1,0 +1,97 @@
+# Phase 4: real battery, H-bridges, motor current/torque/back-EMF and functional feedback.
+begin
+material.create "Generic structural example" 1000
+part.create Chassis
+sketch.create 2 XY ChassisProfile
+sketch.rect 3 "-150 mm" "-80 mm" "300 mm" "160 mm"
+feature.extrude 3 "30 mm" ChassisSolid
+entity.move 2 0 0 0.12
+material.assign 2 1
+body.add 2 dynamic
+collider.set 7 box auto
+part.create LeftWheel
+sketch.create 9 XZ WheelSection
+sketch.rect 10 0 0 "100 mm" "30 mm"
+feature.revolve 10 Z "360 deg" WheelSolid
+entity.move 9 0 -0.09 0.1
+entity.rotate 9 1.5707963267948966 0 0
+material.assign 9 1
+body.add 9 dynamic
+collider.set 14 cylinder manual 0.1 0.03 0
+part.create RightWheel
+sketch.create 16 XZ WheelSection
+sketch.rect 17 0 0 "100 mm" "30 mm"
+feature.revolve 17 Z "360 deg" WheelSolid
+entity.move 16 0 0.12 0.1
+entity.rotate 16 1.5707963267948966 0 0
+material.assign 16 1
+body.add 16 dynamic
+collider.set 21 cylinder manual 0.1 0.03 0
+joint.add revolute 14 7 0 0 1
+joint.anchor 23 0 0 0.015 0 -0.105 -0.02
+joint.add revolute 21 7 0 0 1
+joint.anchor 24 0 0 0.015 0 0.105 -0.02
+actuator.add 23 torque 0.01 0.1 0
+actuator.add 24 torque 0.01 0.1 0
+entity.create generic Ground
+body.add 27 static
+collider.set 28 plane manual
+material.assign 27 1
+material.pair 1 1 0.7 0.5 0
+sim.preset accurate
+commit
+begin
+mech.delete 25
+mech.delete 26
+e.net ElectricalGround ground
+e.net BatteryBus
+e.device battery Battery12V
+e.connect 35 0 34
+e.connect 35 1 33
+e.param 35 model 2
+e.param 35 resistance 0.15
+ctrl.create "Wheel speed PI" 0.001
+e.net MotorOutput0
+e.motor Motor0 9 23
+e.connect 40 0 39
+e.connect 40 1 33
+e.param 40 inductance 0.01
+e.param 40 kt 0.1
+e.param 40 ke 0.1
+sensor.create Encoder0 23 speed 1 0
+ctrl.pin 38 0 adc 43 -100 100 1000 20
+ctrl.pin 38 1 pwm 0 0 1 1000 16
+e.device bridge Driver0
+e.connect 46 0 34
+e.connect 46 1 33
+e.connect 46 2 39
+e.connect 46 3 33
+e.bind 46 9 0 45
+e.param 46 mode 1
+e.symbol 40 420 130
+e.symbol 46 250 130
+e.net MotorOutput1
+e.motor Motor1 16 24
+e.connect 54 0 53
+e.connect 54 1 33
+e.param 54 inductance 0.01
+e.param 54 kt 0.1
+e.param 54 ke 0.1
+sensor.create Encoder1 24 speed 1 0
+ctrl.pin 38 2 adc 57 -100 100 1000 20
+ctrl.pin 38 3 pwm 0 0 1 1000 16
+e.device bridge Driver1
+e.connect 60 0 34
+e.connect 60 1 33
+e.connect 60 2 53
+e.connect 60 3 33
+e.bind 60 16 0 59
+e.param 60 mode 1
+e.symbol 54 420 300
+e.symbol 60 250 300
+e.symbol 35 85 210
+ctrl.program 38 "s0 = clamp(s0 + dt*(6-adc_read(0)), -2, 2); pwm_set(1, clamp(0.12*(6-adc_read(0))+0.3*s0, -1, 1)); s1 = clamp(s1 + dt*(6-adc_read(2)), -2, 2); pwm_set(3, clamp(0.12*(6-adc_read(2))+0.3*s1, -1, 1));"
+e.configure trap 1e-9 0.0001 0.001
+e.coupling 0.0005
+commit
+save build/two-wheel-rover.lab

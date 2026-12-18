@@ -1,0 +1,22 @@
+# One continuous extruded L profile; no implicit ties or booleans.
+begin
+part.create "L mounting bracket"
+param.set 1 thickness length "8 mm"
+sketch.create 1 XY "L profile"
+sketch.point 3 0 0
+sketch.point 3 "100 mm" 0
+sketch.point 3 "100 mm" "10 mm"
+sketch.point 3 "10 mm" "10 mm"
+sketch.point 3 "10 mm" "50 mm"
+sketch.point 3 0 "50 mm"
+sketch.polygon 3 4 5 6 7 8 9
+feature.extrude 3 thickness "Bracket thickness"
+material.create "Generic steel validation" 7800
+structural.material 0 12 1 200000000000 0.3 0.000012 293.15 "Synthetic linear-elastic constants"
+structural.study 0 1 0 20000 3 0 0.02 0.0000001 0.000000001 "L bracket static" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+structural.region 0 14 1 13 0 293.15
+structural.bc 0 14 15 0 0 1 0 0 1 7 0.05 0.000000001 0 0 0 0 0 0 0 0 0 0 0 0
+structural.load 0 14 15 0 0 1 0 0 0 0 0.1 0.000000001 0 0 -1 0 0 0 0 0 0 0
+commit
+save "build/structural-l-bracket.lab"
+structural.solve 14

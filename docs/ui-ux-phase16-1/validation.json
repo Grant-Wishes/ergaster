@@ -1,0 +1,685 @@
+{
+  "source_commit": "5ed24545fcc4d09a509ee4d9b9912e879d9303a5",
+  "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+  "platform": "macOS arm64 / Sokol Metal",
+  "matrix_passed": true,
+  "gate_count": 90,
+  "c_executables_per_configuration": {
+    "release": 62,
+    "debug": 62,
+    "sanitize": 62
+  },
+  "public_workflows_per_configuration": 13,
+  "native_acceptance_runs": 40,
+  "portability_vendor_shader_catalog_checks": 8,
+  "sanitizers": [
+    "AddressSanitizer",
+    "UndefinedBehaviorSanitizer"
+  ],
+  "sanitizer_environment": {
+    "ASAN_OPTIONS": "detect_stack_use_after_return=1",
+    "UBSAN_OPTIONS": "halt_on_error=1"
+  },
+  "startup_and_packaging": {
+    "normal_launch": true,
+    "unclean_SIGKILL": true,
+    "orphan_socket_present": true,
+    "next_native_launch_recovered": true,
+    "visible_fatal_native_alert": true,
+    "regular_file_blocker_preserved": true,
+    "repackage_while_running": true,
+    "deep_strict_code_signature": true,
+    "relaunch_after_repackage": true
+  },
+  "active_public_workflow": {
+    "passed": true,
+    "tools": 238,
+    "baseline_thickness_mm": 12.3,
+    "accepted_thickness_mm": 12.2,
+    "mass_before_kg": 0.1439100000000007,
+    "mass_after_kg": 0.14273999999999892,
+    "mass_reduction_percent": 0.8130081300825376,
+    "finest_displacement_m": 4.535481666308513e-06,
+    "constraint_m": 6e-06,
+    "confidence": "GOOD",
+    "commit_undo_redo_discard": "PASS",
+    "immutable_A_B": "PASS",
+    "public_sessions": 2,
+    "stored_experiment_ids": [
+      "13",
+      "14"
+    ]
+  },
+  "gates": [
+    {
+      "label": "check_portability",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.07651420799084008,
+      "log": "build/current-macos-check_portability.log"
+    },
+    {
+      "label": "debug-advanced_fluid_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.0656722909770906,
+      "log": "build/current-macos-debug-advanced_fluid_agent.log"
+    },
+    {
+      "label": "debug-agent_protocol",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.42300412501208484,
+      "log": "build/current-macos-debug-agent_protocol.log"
+    },
+    {
+      "label": "debug-agent_providers",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.016845541074872,
+      "log": "build/current-macos-debug-agent_providers.log"
+    },
+    {
+      "label": "debug-agent_schema",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.04726720810867846,
+      "log": "build/current-macos-debug-agent_schema.log"
+    },
+    {
+      "label": "debug-compute_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 17.149834375130013,
+      "log": "build/current-macos-debug-compute_agent.log"
+    },
+    {
+      "label": "debug-core",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1517.1806972909253,
+      "log": "build/current-macos-debug-core.log"
+    },
+    {
+      "label": "debug-fluid_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 24.305634750053287,
+      "log": "build/current-macos-debug-fluid_agent.log"
+    },
+    {
+      "label": "debug-fluid_transfer_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 157.15669075003825,
+      "log": "build/current-macos-debug-fluid_transfer_agent.log"
+    },
+    {
+      "label": "debug-native-dark-agent-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.6115355000365525,
+      "log": "build/current-macos-debug-native-dark-agent-.log"
+    },
+    {
+      "label": "debug-native-dark-cad-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.2367195829283446,
+      "log": "build/current-macos-debug-native-dark-cad-.log"
+    },
+    {
+      "label": "debug-native-dark-electrical-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.0783075417857617,
+      "log": "build/current-macos-debug-native-dark-electrical-.log"
+    },
+    {
+      "label": "debug-native-dark-fluid-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 6.5541525420267135,
+      "log": "build/current-macos-debug-native-dark-fluid-.log"
+    },
+    {
+      "label": "debug-native-dark-foundation",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.401392542058602,
+      "log": "build/current-macos-debug-native-dark-foundation.log"
+    },
+    {
+      "label": "debug-native-dark-mechanics-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.6443662089295685,
+      "log": "build/current-macos-debug-native-dark-mechanics-.log"
+    },
+    {
+      "label": "debug-native-dark-structural-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 28.40265179099515,
+      "log": "build/current-macos-debug-native-dark-structural-.log"
+    },
+    {
+      "label": "debug-native-dark-thermal-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.864252750063315,
+      "log": "build/current-macos-debug-native-dark-thermal-.log"
+    },
+    {
+      "label": "debug-nonlinear_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 15.412092041922733,
+      "log": "build/current-macos-debug-nonlinear_agent.log"
+    },
+    {
+      "label": "debug-portable_golden",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.11659158300608397,
+      "log": "build/current-macos-debug-portable_golden.log"
+    },
+    {
+      "label": "debug-structural_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.1657802909612656,
+      "log": "build/current-macos-debug-structural_agent.log"
+    },
+    {
+      "label": "debug-thermal_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 6.173237791983411,
+      "log": "build/current-macos-debug-thermal_agent.log"
+    },
+    {
+      "label": "debug-thermal_fem_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.09442241699434817,
+      "log": "build/current-macos-debug-thermal_fem_agent.log"
+    },
+    {
+      "label": "debug-verification_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 9.755894499830902,
+      "log": "build/current-macos-debug-verification_agent.log"
+    },
+    {
+      "label": "generate_fluid_records",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.020833250135183334,
+      "log": "build/current-macos-generate_fluid_records.log"
+    },
+    {
+      "label": "generate_shaders",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.020837666932493448,
+      "log": "build/current-macos-generate_shaders.log"
+    },
+    {
+      "label": "generate_structural_records",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.02100066584534943,
+      "log": "build/current-macos-generate_structural_records.log"
+    },
+    {
+      "label": "generate_thermal_fem_records",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.019999000011011958,
+      "log": "build/current-macos-generate_thermal_fem_records.log"
+    },
+    {
+      "label": "generate_thermal_records",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.020124333212152123,
+      "log": "build/current-macos-generate_thermal_records.log"
+    },
+    {
+      "label": "generate_verification_records",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.02108275005593896,
+      "log": "build/current-macos-generate_verification_records.log"
+    },
+    {
+      "label": "release-advanced_fluid_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.040979166980832815,
+      "log": "build/current-macos-release-advanced_fluid_agent.log"
+    },
+    {
+      "label": "release-agent_protocol",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.3744067498482764,
+      "log": "build/current-macos-release-agent_protocol.log"
+    },
+    {
+      "label": "release-agent_providers",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.0292237079702318,
+      "log": "build/current-macos-release-agent_providers.log"
+    },
+    {
+      "label": "release-agent_schema",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.04336429201066494,
+      "log": "build/current-macos-release-agent_schema.log"
+    },
+    {
+      "label": "release-compute_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 3.8187263750005513,
+      "log": "build/current-macos-release-compute_agent.log"
+    },
+    {
+      "label": "release-core",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 339.06666316697374,
+      "log": "build/current-macos-release-core.log"
+    },
+    {
+      "label": "release-fluid_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 18.129046417074278,
+      "log": "build/current-macos-release-fluid_agent.log"
+    },
+    {
+      "label": "release-fluid_transfer_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 28.644437375012785,
+      "log": "build/current-macos-release-fluid_transfer_agent.log"
+    },
+    {
+      "label": "release-native-dark-agent-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.6610250838566571,
+      "log": "build/current-macos-release-native-dark-agent-.log"
+    },
+    {
+      "label": "release-native-dark-cad-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.2355154999531806,
+      "log": "build/current-macos-release-native-dark-cad-.log"
+    },
+    {
+      "label": "release-native-dark-electrical-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.8593934171367437,
+      "log": "build/current-macos-release-native-dark-electrical-.log"
+    },
+    {
+      "label": "release-native-dark-fluid-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 6.304137042025104,
+      "log": "build/current-macos-release-native-dark-fluid-.log"
+    },
+    {
+      "label": "release-native-dark-foundation",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.3952067499049008,
+      "log": "build/current-macos-release-native-dark-foundation.log"
+    },
+    {
+      "label": "release-native-dark-mechanics-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.5327273749280721,
+      "log": "build/current-macos-release-native-dark-mechanics-.log"
+    },
+    {
+      "label": "release-native-dark-structural-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 6.88657991704531,
+      "log": "build/current-macos-release-native-dark-structural-.log"
+    },
+    {
+      "label": "release-native-dark-thermal-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.6419838750734925,
+      "log": "build/current-macos-release-native-dark-thermal-.log"
+    },
+    {
+      "label": "release-native-light-agent-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.6717368750832975,
+      "log": "build/current-macos-release-native-light-agent-.log"
+    },
+    {
+      "label": "release-native-light-cad-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.2181719578802586,
+      "log": "build/current-macos-release-native-light-cad-.log"
+    },
+    {
+      "label": "release-native-light-electrical-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.8066074999514967,
+      "log": "build/current-macos-release-native-light-electrical-.log"
+    },
+    {
+      "label": "release-native-light-fluid-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 6.332089750096202,
+      "log": "build/current-macos-release-native-light-fluid-.log"
+    },
+    {
+      "label": "release-native-light-foundation",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.8708716668188572,
+      "log": "build/current-macos-release-native-light-foundation.log"
+    },
+    {
+      "label": "release-native-light-mechanics-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.5451008749660105,
+      "log": "build/current-macos-release-native-light-mechanics-.log"
+    },
+    {
+      "label": "release-native-light-structural-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 6.886104041943327,
+      "log": "build/current-macos-release-native-light-structural-.log"
+    },
+    {
+      "label": "release-native-light-thermal-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.6468444589991122,
+      "log": "build/current-macos-release-native-light-thermal-.log"
+    },
+    {
+      "label": "release-native-system-agent-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.5555914158467203,
+      "log": "build/current-macos-release-native-system-agent-.log"
+    },
+    {
+      "label": "release-native-system-cad-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.2197836670093238,
+      "log": "build/current-macos-release-native-system-cad-.log"
+    },
+    {
+      "label": "release-native-system-electrical-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.8528069169260561,
+      "log": "build/current-macos-release-native-system-electrical-.log"
+    },
+    {
+      "label": "release-native-system-fluid-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 6.321734624914825,
+      "log": "build/current-macos-release-native-system-fluid-.log"
+    },
+    {
+      "label": "release-native-system-foundation",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.902437583077699,
+      "log": "build/current-macos-release-native-system-foundation.log"
+    },
+    {
+      "label": "release-native-system-mechanics-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.4839407920371741,
+      "log": "build/current-macos-release-native-system-mechanics-.log"
+    },
+    {
+      "label": "release-native-system-structural-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 6.8919066248927265,
+      "log": "build/current-macos-release-native-system-structural-.log"
+    },
+    {
+      "label": "release-native-system-thermal-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.6530078749638051,
+      "log": "build/current-macos-release-native-system-thermal-.log"
+    },
+    {
+      "label": "release-nonlinear_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 2.590767834102735,
+      "log": "build/current-macos-release-nonlinear_agent.log"
+    },
+    {
+      "label": "release-portable_golden",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.091592124896124,
+      "log": "build/current-macos-release-portable_golden.log"
+    },
+    {
+      "label": "release-structural_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.25634679198265076,
+      "log": "build/current-macos-release-structural_agent.log"
+    },
+    {
+      "label": "release-thermal_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 4.113246915861964,
+      "log": "build/current-macos-release-thermal_agent.log"
+    },
+    {
+      "label": "release-thermal_fem_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.05756908399052918,
+      "log": "build/current-macos-release-thermal_fem_agent.log"
+    },
+    {
+      "label": "release-verification_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 2.1924122080672532,
+      "log": "build/current-macos-release-verification_agent.log"
+    },
+    {
+      "label": "sanitize-advanced_fluid_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.09256858401931822,
+      "log": "build/current-macos-sanitize-advanced_fluid_agent.log"
+    },
+    {
+      "label": "sanitize-agent_protocol",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.8239799160510302,
+      "log": "build/current-macos-sanitize-agent_protocol.log"
+    },
+    {
+      "label": "sanitize-agent_providers",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.0207786250393838,
+      "log": "build/current-macos-sanitize-agent_providers.log"
+    },
+    {
+      "label": "sanitize-agent_schema",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.0652203329373151,
+      "log": "build/current-macos-sanitize-agent_schema.log"
+    },
+    {
+      "label": "sanitize-compute_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 19.622519582975656,
+      "log": "build/current-macos-sanitize-compute_agent.log"
+    },
+    {
+      "label": "sanitize-core",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1759.5277893331368,
+      "log": "build/current-macos-sanitize-core.log"
+    },
+    {
+      "label": "sanitize-fluid_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 24.41081245802343,
+      "log": "build/current-macos-sanitize-fluid_agent.log"
+    },
+    {
+      "label": "sanitize-fluid_transfer_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 168.95677433395758,
+      "log": "build/current-macos-sanitize-fluid_transfer_agent.log"
+    },
+    {
+      "label": "sanitize-native-dark-agent-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.7402158749755472,
+      "log": "build/current-macos-sanitize-native-dark-agent-.log"
+    },
+    {
+      "label": "sanitize-native-dark-cad-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.3115449170581996,
+      "log": "build/current-macos-sanitize-native-dark-cad-.log"
+    },
+    {
+      "label": "sanitize-native-dark-electrical-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.0428134170360863,
+      "log": "build/current-macos-sanitize-native-dark-electrical-.log"
+    },
+    {
+      "label": "sanitize-native-dark-fluid-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 6.469491292024031,
+      "log": "build/current-macos-sanitize-native-dark-fluid-.log"
+    },
+    {
+      "label": "sanitize-native-dark-foundation",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.7589148341212422,
+      "log": "build/current-macos-sanitize-native-dark-foundation.log"
+    },
+    {
+      "label": "sanitize-native-dark-mechanics-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.6368729588575661,
+      "log": "build/current-macos-sanitize-native-dark-mechanics-.log"
+    },
+    {
+      "label": "sanitize-native-dark-structural-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 26.732967332936823,
+      "log": "build/current-macos-sanitize-native-dark-structural-.log"
+    },
+    {
+      "label": "sanitize-native-dark-thermal-",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.8655685000121593,
+      "log": "build/current-macos-sanitize-native-dark-thermal-.log"
+    },
+    {
+      "label": "sanitize-nonlinear_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 15.367353666108102,
+      "log": "build/current-macos-sanitize-nonlinear_agent.log"
+    },
+    {
+      "label": "sanitize-portable_golden",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.10880962503142655,
+      "log": "build/current-macos-sanitize-portable_golden.log"
+    },
+    {
+      "label": "sanitize-structural_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 1.0507007921114564,
+      "log": "build/current-macos-sanitize-structural_agent.log"
+    },
+    {
+      "label": "sanitize-thermal_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 5.695404750062153,
+      "log": "build/current-macos-sanitize-thermal_agent.log"
+    },
+    {
+      "label": "sanitize-thermal_fem_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.14846474980004132,
+      "log": "build/current-macos-sanitize-thermal_fem_agent.log"
+    },
+    {
+      "label": "sanitize-verification_agent",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 11.082062291912735,
+      "log": "build/current-macos-sanitize-verification_agent.log"
+    },
+    {
+      "label": "verify_vendor",
+      "passed": true,
+      "source_digest": "0c2922aea7764fb2fff8ac9040e129b53fa51d947ab5b00541776be09daa08d5",
+      "seconds": 0.03568795905448496,
+      "log": "build/current-macos-verify_vendor.log"
+    }
+  ]
+}

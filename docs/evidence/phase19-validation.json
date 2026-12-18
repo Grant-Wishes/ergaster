@@ -1,0 +1,96 @@
+{
+ "phase": 19,
+ "head_before_report": "8e125f7",
+ "baseline": "320485bdc6abe1598cc832c797f8d943f8b7be9b",
+ "C_suites": 69,
+ "python_workflows": 16,
+ "workflows": [
+  "agent_protocol",
+  "agent_schema",
+  "agent_providers",
+  "portable_golden",
+  "thermal_agent",
+  "structural_agent",
+  "fluid_agent",
+  "thermal_fem_agent",
+  "verification_agent",
+  "compute_agent",
+  "nonlinear_agent",
+  "advanced_fluid_agent",
+  "fluid_transfer_agent",
+  "autodesign",
+  "reduced_agent",
+  "fidelity_agent"
+ ],
+ "cpu_release": {
+  "compiler": "gcc 13.3 -O2 -Werror",
+  "core": {
+   "label": "release-core",
+   "passed": true,
+   "seconds": 342.3
+  },
+  "native_dark_light": true,
+  "workflows_passed": true
+ },
+ "cpu_debug": {
+  "compiler": "gcc 13.3 -O0 -g3 -Werror",
+  "core": {
+   "label": "debug-core",
+   "passed": true,
+   "seconds": 1670.0
+  },
+  "native_dark": true,
+  "workflows_passed": true
+ },
+ "sanitizers": {
+  "compiler": "clang 18 -O1 -fsanitize=address,undefined -fno-omit-frame-pointer -Werror (runtime from tmp/clang-runtime)",
+  "ASAN_OPTIONS": "detect_stack_use_after_return=1",
+  "UBSAN_OPTIONS": "halt_on_error=1:print_stacktrace=1",
+  "suppressions": "none",
+  "core": {
+   "label": "sanitize-core",
+   "passed": true,
+   "seconds": 1232.9
+  },
+  "native_dark": true,
+  "workflows_passed": true,
+  "diagnostics": 0,
+  "note": "A first attempt with gcc 13 -fsanitize ran test_cfd3 for more than 45 minutes (1.7 s in release) and was stopped; Phase 18 used clang 18 and so does this pass. The same pass found a clang-only -Werror (unused counter in a Phase 19 test), fixed."
+ },
+ "cuda": {
+  "steps": 35,
+  "passed": true,
+  "checkers": [
+   "memcheck",
+   "racecheck",
+   "initcheck",
+   "synccheck"
+  ],
+  "extra": "memcheck and initcheck with leak check on test_reduced_compute (wall-resultant CPU/CUDA case): 0 errors, 0 bytes leaked"
+ },
+ "cuda_free": {
+  "command": "make CUDA=0 BUILD=build/phase19-cuda-free NVCC=/nonexistent all",
+  "passed": true,
+  "libraries": [
+   "libm",
+   "libc"
+  ],
+  "workflows": [
+   "fidelity_agent",
+   "reduced_agent",
+   "verification_agent"
+  ]
+ },
+ "portability": "make check-portability passed",
+ "canonical": {
+  "beam_modal_error": 0.000820755,
+  "euler_pinned_error": 0.000256305,
+  "euler_fixed_free_error": 6.41333e-05,
+  "shell_pressure_plate_grid16_error": 0.000745505,
+  "shell_plate_modal_grid16_error": 0.00394348,
+  "shell_plate_buckling_grid16_error": 0.00467061,
+  "phase18_values_unchanged": true
+ },
+ "mode_tracking_validation": "plate a/b = 1.42 mode-order switch: tracked rank [1,0,0], 4.7384 -> 4.5404 -> 4.4910 against analytic 4.4878, MODE_ORDER_CHANGED (tests/test_mode_tracking.c)",
+ "source_digest_note": "tools/validate.py fingerprints src, include, tests, tools, examples and the Makefile; the ledger in build/current-validation.json is bound to the final digest"
+}

@@ -1,0 +1,11 @@
+# Model chapter, section Shape, on the demo project
+wait 10
+theme light
+shot m01-home
+click "Strip"
+shot m02-part
+click "Box 139.104 g"
+shot m03-box
+click "Details"
+shot m04-details
+quit

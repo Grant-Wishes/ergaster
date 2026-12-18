@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": "AutoDesign DGX triage at 80da8b4; B recovered from Mac report, C representative surrogate",
+  "length_m": 0.25,
+  "material": {"density_kg_m3": 2700, "young_Pa": 69000000000, "poisson": 0.33, "temperature_K": 293.15},
+  "load_N": 1000,
+  "support": "all xyz DOFs at x=0; end-face distributed total force at x=0.25",
+  "tolerance": 1e-8,
+  "cases": {
+    "A": {"W": 40, "H": 30, "tw": 3, "tf": 3},
+    "B": {"W": 51.8963, "H": 59.7784, "tw": 1.41402, "tf": 1.6367},
+    "C": {"W": 25, "H": 51.4, "tw": 1.4, "tf": 1.4}
+  },
+  "baseline": {
+    "A_F3": {"dofs": 6480, "elements": 1248, "nnz": 480816, "cpu_pair_s": 4.2789, "cuda_pair_s": 1.74194},
+    "B_F3": {"dofs": 23328, "elements": 4992, "nnz": 1836000, "cpu_pair_s": 191.2005, "cuda_pair_s": 15.8883, "cpu_vertical_iterations": 22744, "cuda_vertical_iterations": 40716},
+    "C_F3": {"dofs": 23328, "elements": 4992, "nnz": 1836000, "cuda_vertical_s": 7.9912, "cuda_lateral_s": 19.21004, "cuda_lateral_iterations": 100000, "cuda_lateral_residual": 3.850457436369428e-8, "cuda_lateral_converged": false},
+    "B_modal_F2": {"dofs": 4560, "elements": 864, "nnz": 335088, "cuda_s": 112.47794, "inner_iterations": 869871, "frequencies_Hz": [865.1830364727082, 974.0602263049025, 2318.8262495484796]}
+  }
+}

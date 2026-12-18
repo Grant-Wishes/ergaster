@@ -1,0 +1,154 @@
+{
+ "source": "docs/evidence/phase20-campaign.json (bounded campaign of Phase 20, final replay)",
+ "tolerance": {
+  "bound_relative": 0.005
+ },
+ "fixtures": {
+  "ibeam_reference": {
+   "family": "ibeam",
+   "design": {
+    "bf": 40,
+    "H": 40,
+    "tw": 3,
+    "tf": 3
+   },
+   "mass_kg_cad": 0.23084999999999997,
+   "phase20": {
+    "outcome": "GLOBAL_PASS",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "gate_status": {
+     "geometry": "PASS",
+     "displacement_vertical": "PASS",
+     "stress_nominal_support_vertical": "PASS",
+     "stress_nominal_support_lateral": "PASS",
+     "modal": "PASS",
+     "buckling_vertical": "PASS",
+     "buckling_lateral": "PASS",
+     "t10": "NOT_REQUIRED"
+    }
+   },
+   "expected": {
+    "outcome": "GLOBAL_PASS",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "bounds": {
+     "displacement_vertical": 0.000889867,
+     "stress_nominal_support_vertical": 54730900.0,
+     "stress_nominal_support_lateral": 167314000.0,
+     "modal": 422.973,
+     "buckling_vertical": 29.5772,
+     "buckling_lateral": 14.3839
+    }
+   }
+  },
+  "box_C": {
+   "family": "box",
+   "design": {
+    "W": 25,
+    "H": 51.4,
+    "tw": 1.4,
+    "tf": 1.4
+   },
+   "mass_kg_cad": 0.13910399999999995,
+   "phase20": {
+    "outcome": "GLOBAL_PASS",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "gate_status": {
+     "geometry": "PASS",
+     "displacement_vertical": "PASS",
+     "stress_nominal_support_vertical": "PASS",
+     "stress_nominal_support_lateral": "PASS",
+     "modal": "PASS",
+     "buckling_vertical": "PASS",
+     "buckling_lateral": "PASS",
+     "t10": "PASS"
+    }
+   },
+   "expected": {
+    "outcome": "GLOBAL_PASS",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "bounds": {
+     "displacement_vertical": 0.00114455,
+     "stress_nominal_support_vertical": 92187400.0,
+     "stress_nominal_support_lateral": 141083000.0,
+     "modal": 447.253,
+     "buckling_vertical": 13.4469,
+     "buckling_lateral": 2.79159
+    }
+   }
+  },
+  "channel_lhs2": {
+   "family": "channel",
+   "design": {
+    "bf": 34.0817,
+    "H": 60.3567,
+    "tw": 3.62084,
+    "tf": 4.99723
+   },
+   "mass_kg_cad": 0.3530127153129299,
+   "phase20": {
+    "outcome": "GLOBAL_PASS",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "gate_status": {
+     "geometry": "PASS",
+     "displacement_vertical": "PASS",
+     "stress_nominal_support_vertical": "PASS",
+     "stress_nominal_support_lateral": "PASS",
+     "modal": "PASS",
+     "buckling_vertical": "PASS",
+     "buckling_lateral": "PASS",
+     "t10": "NOT_REQUIRED"
+    }
+   },
+   "expected": {
+    "outcome": "GLOBAL_PASS",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "bounds": {
+     "displacement_vertical": 0.000678937,
+     "stress_nominal_support_vertical": 51799700.0,
+     "stress_nominal_support_lateral": 96815300.0,
+     "modal": 403.636,
+     "buckling_vertical": 59.5881,
+     "buckling_lateral": 49.0389
+    }
+   }
+  },
+  "channel_lhs7": {
+   "family": "channel",
+   "design": {
+    "bf": 32.5439,
+    "H": 55.7551,
+    "tw": 5.93821,
+    "tf": 3.698
+   },
+   "mass_kg_cad": 0.3563062935374251,
+   "phase20": {
+    "outcome": "TIMEOUT",
+    "reason": "buckling_lateral",
+    "gate_status": {
+     "geometry": "PASS",
+     "displacement_vertical": "PASS",
+     "stress_nominal_support_vertical": "PASS",
+     "stress_nominal_support_lateral": "PASS",
+     "modal": "PASS",
+     "buckling_vertical": "PASS",
+     "buckling_lateral": "TIMEOUT"
+    }
+   },
+   "expected": {
+    "outcome": "UNVERIFIED",
+    "reason": "BUCKLING_UNVERIFIED",
+    "gate_mode_status": {
+     "buckling_lateral": "CLUSTER_TRUNCATED"
+    },
+    "bounds": {
+     "displacement_vertical": 0.000595783,
+     "stress_nominal_support_vertical": 46446900.0,
+     "stress_nominal_support_lateral": 138989000.0,
+     "modal": 404.715,
+     "buckling_vertical": 69.3223
+    },
+    "note": "Phase 20: TIMEOUT at the campaign deadline / at 900 s per study; 964 s ladder, UNVERIFIED (CLUSTER_TRUNCATED) with 2700 s per study. Phase 21 budget: granted by the cost model, bounded, no hang."
+   }
+  }
+ }
+}

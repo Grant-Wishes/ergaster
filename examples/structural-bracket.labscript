@@ -1,0 +1,15 @@
+# Parametric cantilever bracket/arm; synthetic material, not certified design data.
+begin
+part.create "Load bracket"
+param.set 1 thickness length "15 mm"
+sketch.create 1 YZ "Bracket section"
+sketch.rect 3 0 0 "10 mm" thickness
+feature.extrude 3 "150 mm" "Bracket arm"
+material.create "Generic steel example" 7800
+structural.material 0 6 1 200000000000 0.3 0.000012 293.15 "Synthetic validation constants"
+structural.study 0 1 0 20000 3 0 0.009 0.0000001 0.000000001 "Bracket bending" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+structural.region 0 8 1 7 0 293.15
+structural.bc 0 8 9 5 0 0 0 0 0 7 0 0.000000001 0 0 0 0 0 0 0 0 0 0 0 0
+structural.load 0 8 9 5 0 0 1 0 0 0 0 0.000000001 0 0 -1.5 0 0 0 0 0 0 0
+commit
+save "build/structural-bracket.lab"

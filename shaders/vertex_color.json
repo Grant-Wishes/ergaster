@@ -1,0 +1,24 @@
+{
+  "generator_version": 2,
+  "attributes": [
+    {
+      "name": "position",
+      "slot": 0,
+      "type": "float4"
+    },
+    {
+      "name": "color",
+      "slot": 1,
+      "type": "float4"
+    },
+    {
+      "name": "uv",
+      "slot": 2,
+      "type": "float2"
+    }
+  ],
+  "vertex_position": "position",
+  "fragment_color": "color",
+  "clip_depth": "minus_one_to_one",
+  "coverage": "atlas.r"
+}

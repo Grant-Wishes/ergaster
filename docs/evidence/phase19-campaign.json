@@ -1,0 +1,1165 @@
+{
+ "compute": "auto",
+ "limits": {
+  "delta_max": 0.002,
+  "f_min": 400.0,
+  "sigma_allow": 184000000.0
+ },
+ "finalists_per_family": 1,
+ "scope": "bounded acceptance; beam guides screening, explicit evidence-chain gates certify",
+ "wall_seconds": 1541.8797805937938,
+ "evaluated": 24,
+ "certified": 3,
+ "certification_attempts": 6,
+ "solver_failures": 0,
+ "timeouts": 0,
+ "rejected_by_gate": {
+  "FAIL:displacement_vertical": [
+   "channel/reference",
+   "channel/lhs5"
+  ],
+  "UNVERIFIED:stress_nominal_support_lateral": [
+   "channel/reference"
+  ],
+  "FAIL:modal": [
+   "channel/reference",
+   "channel/lhs5"
+  ],
+  "UNVERIFIED:buckling_vertical": [
+   "ibeam/reference"
+  ]
+ },
+ "beam_feasible": 9,
+ "best_certified_mass_kg": 0.13910399999999998,
+ "candidates_per_minute": 0.9339249519475773,
+ "candidates": [
+  {
+   "family": "channel",
+   "label": "reference",
+   "design": {
+    "bf": 30,
+    "H": 40,
+    "tw": 3,
+    "tf": 3
+   },
+   "outcome": "INFEASIBLE",
+   "reason": "displacement_vertical",
+   "beam": {
+    "mass_g": 190.35,
+    "disp_z_mm": 1.1681,
+    "f1_modal_Hz": 289.75,
+    "vm_z_MPa": 73.36,
+    "vm_y_MPa": 205.14,
+    "beam_feasible": false
+   },
+   "certification": {
+    "outcome": "INFEASIBLE",
+    "reason": "displacement_vertical",
+    "verified": false,
+    "seconds": 25.5,
+    "gates": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "FAIL",
+      "limit": 0.002,
+      "reason": null,
+      "fine": 0.002464,
+      "band": 4.3e-05,
+      "optimistic": 0.002421,
+      "conservative": 0.002507
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "stress_status": "CONVERGED",
+      "reason": null,
+      "fine": 121925537.523369,
+      "band": 10749574.215214,
+      "optimistic": 111258830.430955,
+      "conservative": 132605628.626684
+     },
+     "stress_nominal_support_lateral": {
+      "status": "UNVERIFIED",
+      "limit": 184000000.0,
+      "stress_status": "HOTSPOT_SENSITIVE",
+      "reason": null,
+      "fine": 184585151.083116,
+      "band": 25134160.330566,
+      "optimistic": 159499833.472917,
+      "conservative": 209682166.990688,
+      "evidence_strength": "HOTSPOT_BOUNDED"
+     },
+     "modal": {
+      "status": "FAIL",
+      "limit": 400.0,
+      "mode_status": "TRACKED",
+      "minimum_mac": 0.999997,
+      "reason": null,
+      "fine": 320.789386,
+      "band": 3.776821,
+      "optimistic": 324.566206,
+      "conservative": 317.012565
+     }
+    },
+    "reported": {
+     "displacement_lateral_m": 0.003035171630861241,
+     "support_band_mean_Pa_vertical": [
+      70724337.56367399,
+      70935157.49167928,
+      71133278.46158949
+     ],
+     "support_band_mean_Pa_lateral": [
+      87978410.22725071,
+      89746328.60811645,
+      90033491.80451828
+     ]
+    },
+    "local_hotspots": {
+     "peak_vertical": {
+      "raw_peak_status": "SINGULARITY_SUSPECTED",
+      "origin": "SUPPORT",
+      "levels_Pa": [
+       105614045.33610713,
+       127314887.24048463,
+       149214941.62437028
+      ],
+      "certified": false
+     },
+     "peak_lateral": {
+      "raw_peak_status": "SINGULARITY_SUSPECTED",
+      "origin": "SUPPORT",
+      "levels_Pa": [
+       137196192.05875438,
+       170327289.70530006,
+       198650004.6680443
+      ],
+      "certified": false
+     }
+    },
+    "frequency_cross_check": null,
+    "plan": [
+     "buckling studies skipped after an established physical violation"
+    ]
+   }
+  },
+  {
+   "family": "box",
+   "label": "A",
+   "design": {
+    "W": 40,
+    "H": 30,
+    "tw": 3,
+    "tf": 3
+   },
+   "outcome": "FEASIBLE",
+   "reason": "ALL_EXPLICIT_GATES_PASSED",
+   "beam": {
+    "mass_g": 259.2,
+    "disp_z_mm": 1.5653,
+    "f1_modal_Hz": 497.74,
+    "vm_z_MPa": 77.46,
+    "vm_y_MPa": 64.5,
+    "beam_feasible": true
+   },
+   "certification": {
+    "outcome": "FEASIBLE",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "verified": true,
+    "seconds": 447.8,
+    "gates": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "reason": null,
+      "fine": 0.001558,
+      "band": 9e-06,
+      "optimistic": 0.001549,
+      "conservative": 0.001567
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "stress_status": "CONVERGED",
+      "reason": null,
+      "fine": 74839515.470646,
+      "band": 337253.520091,
+      "optimistic": 74505073.852957,
+      "conservative": 75173982.213271
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "stress_status": "CONVERGED",
+      "reason": null,
+      "fine": 62192629.713436,
+      "band": 247084.270223,
+      "optimistic": 61947221.267301,
+      "conservative": 62438051.377972
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "mode_status": "TRACKED",
+      "minimum_mac": 1.0,
+      "reason": null,
+      "fine": 499.762693,
+      "band": 1.562077,
+      "optimistic": 501.324771,
+      "conservative": 498.200616
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "mode_status": "TRACKED",
+      "minimum_mac": 0.943838,
+      "reason": null,
+      "fine": 37.684,
+      "band": 0.877976,
+      "optimistic": 38.561976,
+      "conservative": 36.806024
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "mode_status": "TRACKED",
+      "minimum_mac": 0.980332,
+      "reason": null,
+      "fine": 70.201644,
+      "band": 2.507714,
+      "optimistic": 72.709358,
+      "conservative": 67.69393
+     },
+     "t10": {
+      "status": "PASS"
+     }
+    },
+    "reported": {
+     "displacement_lateral_m": 0.0009754676944216414,
+     "support_band_mean_Pa_vertical": [
+      58573861.83213779,
+      60983349.6191338,
+      60749121.496025294
+     ],
+     "support_band_mean_Pa_lateral": [
+      44617204.08743644,
+      44924247.28120207,
+      44759641.52843802
+     ]
+    },
+    "local_hotspots": {
+     "peak_vertical": {
+      "raw_peak_status": "SINGULARITY_SUSPECTED",
+      "origin": "SUPPORT",
+      "levels_Pa": [
+       73534106.81347556,
+       83360560.46416187,
+       94963825.37015805
+      ],
+      "certified": false
+     },
+     "peak_lateral": {
+      "raw_peak_status": "SINGULARITY_SUSPECTED",
+      "origin": "SUPPORT",
+      "levels_Pa": [
+       60181130.34854664,
+       67664737.1606235,
+       77103724.76721472
+      ],
+      "certified": false
+     }
+    },
+    "frequency_cross_check": {
+     "beam_modal_Hz": 497.7365678816664,
+     "tracked_shell_Hz": 499.76269314874753,
+     "relative_difference": 0.004070677940550382,
+     "reported_not_gated": true
+    },
+    "plan": []
+   }
+  },
+  {
+   "family": "ibeam",
+   "label": "reference",
+   "design": {
+    "bf": 40,
+    "H": 40,
+    "tw": 3,
+    "tf": 3
+   },
+   "outcome": "UNVERIFIED",
+   "reason": "BUCKLING_UNVERIFIED",
+   "beam": {
+    "mass_g": 230.85,
+    "disp_z_mm": 0.9326,
+    "f1_modal_Hz": 281.98,
+    "vm_z_MPa": 56.97,
+    "vm_y_MPa": 163.67,
+    "beam_feasible": false
+   },
+   "certification": {
+    "outcome": "UNVERIFIED",
+    "reason": "BUCKLING_UNVERIFIED",
+    "verified": false,
+    "seconds": 1137.7,
+    "gates": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "reason": null,
+      "fine": 0.000887,
+      "band": 3e-06,
+      "optimistic": 0.000885,
+      "conservative": 0.00089
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "stress_status": "CONVERGED",
+      "reason": null,
+      "fine": 54616321.729163,
+      "band": 118771.406953,
+      "optimistic": 54501782.013792,
+      "conservative": 54730879.483727
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "stress_status": "HOTSPOT_SENSITIVE",
+      "reason": null,
+      "fine": 146305578.885041,
+      "band": 21030368.260776,
+      "optimistic": 125305105.877108,
+      "conservative": 167313562.048235,
+      "evidence_strength": "HOTSPOT_BOUNDED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "mode_status": "TRACKED",
+      "minimum_mac": 1.0,
+      "reason": null,
+      "fine": 425.863574,
+      "band": 2.890548,
+      "optimistic": 428.754121,
+      "conservative": 422.973026
+     },
+     "buckling_vertical": {
+      "status": "UNVERIFIED",
+      "limit": 1.5,
+      "mode_status": "MODE_CORRELATION_UNCERTAIN",
+      "minimum_mac": 0.928179,
+      "reason": "MODE_CORRELATION_UNCERTAIN: the tracked physical mode is not reliably correlated",
+      "fine": 29.95286,
+      "band": 0.375629,
+      "optimistic": 30.328489,
+      "conservative": 29.577231
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "mode_status": "TRACKED",
+      "minimum_mac": 0.941423,
+      "reason": null,
+      "fine": 14.609433,
+      "band": 0.225566,
+      "optimistic": 14.834999,
+      "conservative": 14.383867
+     }
+    },
+    "reported": {
+     "displacement_lateral_m": 0.002386474320171612,
+     "support_band_mean_Pa_vertical": [
+      46076520.421002306,
+      45780855.752485506,
+      45736298.34487178
+     ],
+     "support_band_mean_Pa_lateral": [
+      54983605.23095434,
+      56504149.811507605,
+      56903916.051396035
+     ]
+    },
+    "local_hotspots": {
+     "peak_vertical": {
+      "raw_peak_status": "SINGULARITY_SUSPECTED",
+      "origin": "SUPPORT",
+      "levels_Pa": [
+       52758782.675537966,
+       58089662.77878369,
+       64393776.47314936
+      ],
+      "certified": false
+     },
+     "peak_lateral": {
+      "raw_peak_status": "SINGULARITY_SUSPECTED",
+      "origin": "SUPPORT",
+      "levels_Pa": [
+       106945432.40768503,
+       132674116.4389326,
+       154374500.0241946
+      ],
+      "certified": false
+     }
+    },
+    "frequency_cross_check": null,
+    "plan": []
+   }
+  },
+  {
+   "family": "box",
+   "label": "C",
+   "design": {
+    "W": 25,
+    "H": 51.4,
+    "tw": 1.4,
+    "tf": 1.4
+   },
+   "outcome": "FEASIBLE",
+   "reason": "ALL_EXPLICIT_GATES_PASSED",
+   "beam": {
+    "mass_g": 139.104,
+    "disp_z_mm": 1.155,
+    "f1_modal_Hz": 455.0,
+    "vm_z_MPa": 95.63,
+    "vm_y_MPa": 145.09,
+    "beam_feasible": true
+   },
+   "certification": {
+    "outcome": "FEASIBLE",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "verified": true,
+    "seconds": 1098.0,
+    "gates": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "reason": null,
+      "fine": 0.00114,
+      "band": 5e-06,
+      "optimistic": 0.001134,
+      "conservative": 0.001145
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "stress_status": "CONVERGED",
+      "reason": null,
+      "fine": 91908577.276314,
+      "band": 281265.312609,
+      "optimistic": 91629741.101178,
+      "conservative": 92187428.210118
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "stress_status": "CONVERGED",
+      "reason": null,
+      "fine": 140506571.966853,
+      "band": 586043.987755,
+      "optimistic": 139929724.848004,
+      "conservative": 141083494.891593
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "mode_status": "TRACKED",
+      "minimum_mac": 0.999994,
+      "reason": null,
+      "fine": 448.920951,
+      "band": 1.66791,
+      "optimistic": 450.58886,
+      "conservative": 447.253041
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "mode_status": "TRACKED",
+      "minimum_mac": 0.954803,
+      "reason": null,
+      "fine": 13.99797,
+      "band": 0.551118,
+      "optimistic": 14.549088,
+      "conservative": 13.446852
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "mode_status": "TRACKED",
+      "minimum_mac": 0.983197,
+      "reason": null,
+      "fine": 2.834993,
+      "band": 0.043398,
+      "optimistic": 2.878391,
+      "conservative": 2.791595
+     },
+     "t10": {
+      "status": "PASS"
+     }
+    },
+    "reported": {
+     "displacement_lateral_m": 0.0035262948461427398,
+     "support_band_mean_Pa_vertical": [
+      58837815.31114856,
+      59591939.4688975,
+      59955225.86658558
+     ],
+     "support_band_mean_Pa_lateral": [
+      116122705.3793996,
+      116321000.52344058,
+      118631546.86845069
+     ]
+    },
+    "local_hotspots": {
+     "peak_vertical": {
+      "raw_peak_status": "SINGULARITY_SUSPECTED",
+      "origin": "SUPPORT",
+      "levels_Pa": [
+       87609152.70282069,
+       97564551.44272819,
+       114446566.3302564
+      ],
+      "certified": false
+     },
+     "peak_lateral": {
+      "raw_peak_status": "SINGULARITY_SUSPECTED",
+      "origin": "SUPPORT",
+      "levels_Pa": [
+       139230672.55180398,
+       160223224.86652687,
+       188448864.04561034
+      ],
+      "certified": false
+     }
+    },
+    "frequency_cross_check": {
+     "beam_modal_Hz": 454.99860255074327,
+     "tracked_shell_Hz": 448.9209506880168,
+     "relative_difference": -0.013357517646548578,
+     "reported_not_gated": true
+    },
+    "plan": []
+   }
+  },
+  {
+   "family": "channel",
+   "label": "lhs0",
+   "design": {
+    "bf": 33.9815276083599,
+    "H": 41.71123388810849,
+    "tw": 3.5016503108100716,
+    "tf": 2.1943161580712682
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 188.881,
+    "disp_z_mm": 1.1162,
+    "f1_modal_Hz": 267.44,
+    "vm_z_MPa": 74.53,
+    "vm_y_MPa": 206.4,
+    "beam_feasible": false
+   }
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs0",
+   "design": {
+    "bf": 33.9815276083599,
+    "H": 41.71123388810849,
+    "tw": 3.5016503108100716,
+    "tf": 2.1943161580712682
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 188.881,
+    "disp_z_mm": 1.1162,
+    "f1_modal_Hz": 291.0,
+    "vm_z_MPa": 74.53,
+    "vm_y_MPa": 307.92,
+    "beam_feasible": false
+   }
+  },
+  {
+   "family": "channel",
+   "label": "lhs1",
+   "design": {
+    "bf": 41.41947696313686,
+    "H": 49.001429911238596,
+    "tw": 2.25393314774964,
+    "tf": 3.489775001239124
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 259.068,
+    "disp_z_mm": 0.5826,
+    "f1_modal_Hz": 234.94,
+    "vm_z_MPa": 39.23,
+    "vm_y_MPa": 97.56,
+    "beam_feasible": false
+   }
+  },
+  {
+   "family": "box",
+   "label": "lhs0",
+   "design": {
+    "W": 34.64511554308655,
+    "H": 47.595252586194626,
+    "tw": 2.3097219793817065,
+    "tf": 3.9139721695818612
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 307.059,
+    "disp_z_mm": 0.5534,
+    "f1_modal_Hz": 560.34,
+    "vm_z_MPa": 40.58,
+    "vm_y_MPa": 60.45,
+    "beam_feasible": true
+   }
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs1",
+   "design": {
+    "bf": 41.41947696313686,
+    "H": 49.001429911238596,
+    "tw": 2.25393314774964,
+    "tf": 3.489775001239124
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 259.068,
+    "disp_z_mm": 0.5826,
+    "f1_modal_Hz": 250.11,
+    "vm_z_MPa": 39.23,
+    "vm_y_MPa": 131.41,
+    "beam_feasible": false
+   }
+  },
+  {
+   "family": "channel",
+   "label": "lhs2",
+   "design": {
+    "bf": 36.54104270221306,
+    "H": 53.26389851161525,
+    "tw": 2.111246147651739,
+    "tf": 2.5531526904263244
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 194.577,
+    "disp_z_mm": 0.654,
+    "f1_modal_Hz": 172.52,
+    "vm_z_MPa": 50.04,
+    "vm_y_MPa": 158.55,
+    "beam_feasible": false
+   }
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs2",
+   "design": {
+    "bf": 36.54104270221306,
+    "H": 53.26389851161525,
+    "tw": 2.111246147651739,
+    "tf": 2.5531526904263244
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 194.577,
+    "disp_z_mm": 0.654,
+    "f1_modal_Hz": 182.7,
+    "vm_z_MPa": 50.04,
+    "vm_y_MPa": 230.58,
+    "beam_feasible": false
+   }
+  },
+  {
+   "family": "channel",
+   "label": "lhs3",
+   "design": {
+    "bf": 47.566456551956264,
+    "H": 50.91288206270129,
+    "tw": 2.8239854074079545,
+    "tf": 2.0334193755377408
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 219.873,
+    "disp_z_mm": 0.6273,
+    "f1_modal_Hz": 166.12,
+    "vm_z_MPa": 47.8,
+    "vm_y_MPa": 113.71,
+    "beam_feasible": false
+   }
+  },
+  {
+   "family": "box",
+   "label": "lhs1",
+   "design": {
+    "W": 43.322723123659664,
+    "H": 54.24001472696758,
+    "tw": 3.0154644500467525,
+    "tf": 2.4357880461935384
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 343.431,
+    "disp_z_mm": 0.4122,
+    "f1_modal_Hz": 720.56,
+    "vm_z_MPa": 35.21,
+    "vm_y_MPa": 36.88,
+    "beam_feasible": true
+   }
+  },
+  {
+   "family": "box",
+   "label": "lhs2",
+   "design": {
+    "W": 37.63121648591523,
+    "H": 42.8297728694599,
+    "tw": 2.1607873608883112,
+    "tf": 1.4600355177498128
+   },
+   "outcome": "FEASIBLE",
+   "reason": "ALL_EXPLICIT_GATES_PASSED",
+   "beam": {
+    "mass_g": 190.592,
+    "disp_z_mm": 1.1465,
+    "f1_modal_Hz": 647.79,
+    "vm_z_MPa": 80.39,
+    "vm_y_MPa": 73.41,
+    "beam_feasible": true
+   },
+   "certification": {
+    "outcome": "FEASIBLE",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "verified": true,
+    "seconds": 1093.9,
+    "gates": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "reason": null,
+      "fine": 0.001137,
+      "band": 6e-06,
+      "optimistic": 0.001131,
+      "conservative": 0.001143
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "stress_status": "HOTSPOT_SENSITIVE",
+      "reason": null,
+      "fine": 77259050.672345,
+      "band": 358736.547458,
+      "optimistic": 76902967.557028,
+      "conservative": 77615158.225231,
+      "evidence_strength": "HOTSPOT_BOUNDED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "stress_status": "CONVERGED",
+      "reason": null,
+      "fine": 71740204.898879,
+      "band": 151815.416116,
+      "optimistic": 71592106.940922,
+      "conservative": 71888318.365831
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "mode_status": "TRACKED",
+      "minimum_mac": 0.999998,
+      "reason": null,
+      "fine": 645.047828,
+      "band": 1.444362,
+      "optimistic": 646.49219,
+      "conservative": 643.603466
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "mode_status": "TRACKED",
+      "minimum_mac": 0.99068,
+      "reason": null,
+      "fine": 10.944747,
+      "band": 0.286235,
+      "optimistic": 11.230981,
+      "conservative": 10.658512
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "mode_status": "TRACKED",
+      "minimum_mac": 0.966549,
+      "reason": null,
+      "fine": 15.156216,
+      "band": 0.283251,
+      "optimistic": 15.439466,
+      "conservative": 14.872965
+     },
+     "t10": {
+      "status": "PASS"
+     }
+    },
+    "reported": {
+     "displacement_lateral_m": 0.0012234954808199635,
+     "support_band_mean_Pa_vertical": [
+      55671022.23875898,
+      57079649.67099274,
+      56914133.07760519
+     ],
+     "support_band_mean_Pa_lateral": [
+      56187294.92311644,
+      56647557.7367511,
+      56488767.66928215
+     ]
+    },
+    "local_hotspots": {
+     "peak_vertical": {
+      "raw_peak_status": "SINGULARITY_SUSPECTED",
+      "origin": "SUPPORT",
+      "levels_Pa": [
+       74097767.63367188,
+       84389510.3240974,
+       98694987.86647345
+      ],
+      "certified": false
+     },
+     "peak_lateral": {
+      "raw_peak_status": "SINGULARITY_SUSPECTED",
+      "origin": "SUPPORT",
+      "levels_Pa": [
+       72177462.38609338,
+       83059323.37881115,
+       97800974.19437982
+      ],
+      "certified": false
+     }
+    },
+    "frequency_cross_check": {
+     "beam_modal_Hz": 647.7937012071093,
+     "tracked_shell_Hz": 645.0478282801569,
+     "relative_difference": -0.004238807697320435,
+     "reported_not_gated": true
+    },
+    "plan": []
+   }
+  },
+  {
+   "family": "channel",
+   "label": "lhs4",
+   "design": {
+    "bf": 42.17451021304445,
+    "H": 59.52176656929166,
+    "tw": 3.179871980054452,
+    "tf": 1.402583248794216
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 201.594,
+    "disp_z_mm": 0.5732,
+    "f1_modal_Hz": 184.85,
+    "vm_z_MPa": 52.69,
+    "vm_y_MPa": 192.35,
+    "beam_feasible": false
+   }
+  },
+  {
+   "family": "box",
+   "label": "lhs3",
+   "design": {
+    "W": 43.827532643948985,
+    "H": 38.835001563111696,
+    "tw": 3.3049607767969165,
+    "tf": 2.9714041681123122
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 322.564,
+    "disp_z_mm": 0.7822,
+    "f1_modal_Hz": 626.87,
+    "vm_z_MPa": 49.23,
+    "vm_y_MPa": 43.86,
+    "beam_feasible": true
+   }
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs3",
+   "design": {
+    "bf": 47.566456551956264,
+    "H": 50.91288206270129,
+    "tw": 2.8239854074079545,
+    "tf": 2.0334193755377408
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 219.873,
+    "disp_z_mm": 0.6273,
+    "f1_modal_Hz": 183.71,
+    "vm_z_MPa": 47.8,
+    "vm_y_MPa": 170.76,
+    "beam_feasible": false
+   }
+  },
+  {
+   "family": "channel",
+   "label": "lhs5",
+   "design": {
+    "bf": 30.744106267432368,
+    "H": 35.26322006655217,
+    "tw": 3.9828827209308977,
+    "tf": 3.7973856631723524
+   },
+   "outcome": "INFEASIBLE",
+   "reason": "displacement_vertical",
+   "beam": {
+    "mass_g": 231.994,
+    "disp_z_mm": 1.2643,
+    "f1_modal_Hz": 411.27,
+    "vm_z_MPa": 71.09,
+    "vm_y_MPa": 161.59,
+    "beam_feasible": true
+   },
+   "certification": {
+    "outcome": "INFEASIBLE",
+    "reason": "displacement_vertical",
+    "verified": false,
+    "seconds": 1083.5,
+    "gates": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "FAIL",
+      "limit": 0.002,
+      "reason": null,
+      "fine": 0.002209,
+      "band": 4e-05,
+      "optimistic": 0.002169,
+      "conservative": 0.002249
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "stress_status": "CONVERGED",
+      "reason": null,
+      "fine": 101649978.246447,
+      "band": 6607986.835418,
+      "optimistic": 95094181.298892,
+      "conservative": 108212124.173468
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "stress_status": "HOTSPOT_SENSITIVE",
+      "reason": null,
+      "fine": 145676144.966469,
+      "band": 20283093.86423,
+      "optimistic": 125433399.32252,
+      "conservative": 165928745.40715,
+      "evidence_strength": "HOTSPOT_BOUNDED"
+     },
+     "modal": {
+      "status": "FAIL",
+      "limit": 400.0,
+      "mode_status": "TRACKED",
+      "minimum_mac": 0.999992,
+      "reason": null,
+      "fine": 334.336618,
+      "band": 4.328271,
+      "optimistic": 338.664888,
+      "conservative": 330.008347
+     }
+    },
+    "reported": {
+     "displacement_lateral_m": 0.0024237333653177487,
+     "support_band_mean_Pa_vertical": [
+      68511021.32384758,
+      68229347.67108175,
+      68551664.89981465
+     ],
+     "support_band_mean_Pa_lateral": [
+      72427246.33816771,
+      73854620.22023252,
+      74086288.58217506
+     ]
+    },
+    "local_hotspots": {
+     "peak_vertical": {
+      "raw_peak_status": "SINGULARITY_SUSPECTED",
+      "origin": "SUPPORT",
+      "levels_Pa": [
+       94007721.63871741,
+       109934909.36424747,
+       126204366.56947534
+      ],
+      "certified": false
+     },
+     "peak_lateral": {
+      "raw_peak_status": "SINGULARITY_SUSPECTED",
+      "origin": "SUPPORT",
+      "levels_Pa": [
+       107600276.0489595,
+       133779301.14587402,
+       156016802.04471028
+      ],
+      "certified": false
+     }
+    },
+    "frequency_cross_check": null,
+    "plan": [
+     "buckling studies skipped after an established physical violation"
+    ]
+   }
+  },
+  {
+   "family": "box",
+   "label": "lhs4",
+   "design": {
+    "W": 30.870261915218528,
+    "H": 56.30788159688446,
+    "tw": 1.6852586959450835,
+    "tf": 1.8786781388307119
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 197.852,
+    "disp_z_mm": 0.661,
+    "f1_modal_Hz": 544.11,
+    "vm_z_MPa": 58.33,
+    "vm_y_MPa": 86.26,
+    "beam_feasible": true
+   }
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs4",
+   "design": {
+    "bf": 42.17451021304445,
+    "H": 59.52176656929166,
+    "tw": 3.179871980054452,
+    "tf": 1.402583248794216
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 201.594,
+    "disp_z_mm": 0.5732,
+    "f1_modal_Hz": 199.41,
+    "vm_z_MPa": 52.69,
+    "vm_y_MPa": 312.95,
+    "beam_feasible": false
+   }
+  },
+  {
+   "family": "channel",
+   "label": "lhs6",
+   "design": {
+    "bf": 45.22104861412746,
+    "H": 42.4946123950832,
+    "tw": 1.4864839100563114,
+    "tf": 3.063908802126928
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 223.536,
+    "disp_z_mm": 0.8767,
+    "f1_modal_Hz": 218.58,
+    "vm_z_MPa": 48.97,
+    "vm_y_MPa": 99.8,
+    "beam_feasible": false
+   }
+  },
+  {
+   "family": "box",
+   "label": "lhs5",
+   "design": {
+    "W": 47.534790645337765,
+    "H": 45.23169573981817,
+    "tw": 3.6962553390412474,
+    "tf": 3.4389892714606973
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 412.07,
+    "disp_z_mm": 0.4652,
+    "f1_modal_Hz": 714.11,
+    "vm_z_MPa": 33.38,
+    "vm_y_MPa": 31.49,
+    "beam_feasible": true
+   }
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs5",
+   "design": {
+    "bf": 30.744106267432368,
+    "H": 35.26322006655217,
+    "tw": 3.9828827209308977,
+    "tf": 3.7973856631723524
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 231.994,
+    "disp_z_mm": 1.2643,
+    "f1_modal_Hz": 328.45,
+    "vm_z_MPa": 71.09,
+    "vm_y_MPa": 217.68,
+    "beam_feasible": false
+   }
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs6",
+   "design": {
+    "bf": 45.22104861412746,
+    "H": 42.4946123950832,
+    "tw": 1.4864839100563114,
+    "tf": 3.063908802126928
+   },
+   "outcome": "UNVERIFIED",
+   "reason": null,
+   "beam": {
+    "mass_g": 223.536,
+    "disp_z_mm": 0.8767,
+    "f1_modal_Hz": 232.79,
+    "vm_z_MPa": 48.97,
+    "vm_y_MPa": 125.66,
+    "beam_feasible": false
+   }
+  }
+ ]
+}

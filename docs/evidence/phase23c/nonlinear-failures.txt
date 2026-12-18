@@ -1,0 +1,5 @@
+nonlinear shell allocation failures 63: PASS
+cancel after accepted increment: PASS
+failed increments, rollback, clean repeat: PASS
+nonlinear shell explicit J2/contact/couple/offset scope rejection: PASS
+nonlinear shell failure paths: PASS

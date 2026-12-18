@@ -1,0 +1,1070 @@
+{
+  "implementation_commit": "4cf96eac63b71eb10ba776a0df109f78b853e354",
+  "final_source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+  "validation_scope": "Linux DGX Spark; aggregate release launch plus final affected checks; native macOS not tested",
+  "release": [
+    {
+      "label": "release-core",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 391.9220071081072,
+      "log": "tmp/phase23/release-logs/release-core.log",
+      "log_sha256": "c64cbbd334ff932235f282343d21e71c13634ca20e8b426def8102a9a7bcf6a6"
+    },
+    {
+      "label": "release-agent_protocol",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.2874172010924667,
+      "log": "tmp/phase23/release-logs/release-agent_protocol.log",
+      "log_sha256": "a1adf2450db7b867454a3f2c157b81ac0258a633d77779a675393984a07fec62"
+    },
+    {
+      "label": "release-agent_schema",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.028343738056719303,
+      "log": "tmp/phase23/release-logs/release-agent_schema.log",
+      "log_sha256": "99ada28e7bdf1f557f0e810e9b928169f0347ebb11ff99ac6feaa6410459aa51"
+    },
+    {
+      "label": "release-agent_providers",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.8886223989538848,
+      "log": "tmp/phase23/release-logs/release-agent_providers.log",
+      "log_sha256": "2d08f8b21e2ef9abb58154414a2f207a1f965413001fcb237ffa67653845a8d4"
+    },
+    {
+      "label": "release-portable_golden",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.10823572403751314,
+      "log": "tmp/phase23/release-logs/release-portable_golden.log",
+      "log_sha256": "30bc8c3efa5331e3e0d9282e87277a76b89ba105d380ffed4a8234a79cdf7054"
+    },
+    {
+      "label": "release-thermal_agent",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 3.0738134479615837,
+      "log": "tmp/phase23/release-logs/release-thermal_agent.log",
+      "log_sha256": "582bc83b84e6bc4005cd9dccf3b1571217d97d0b675025c4790e70771ff2a355"
+    },
+    {
+      "label": "release-structural_agent",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.33323097811080515,
+      "log": "tmp/phase23/release-logs/release-structural_agent.log",
+      "log_sha256": "6e8f6905da2fcb132a279d0682ad1ba276095ad844e09bb125527c1998b949bd"
+    },
+    {
+      "label": "release-fluid_agent",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 12.156957607949153,
+      "log": "tmp/phase23/release-logs/release-fluid_agent.log",
+      "log_sha256": "ecfb4dca3d96b18c17eac93e2a3f3cb9cb8d0396d207368fbffb940330a7dd88"
+    },
+    {
+      "label": "release-thermal_fem_agent",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.06230185995809734,
+      "log": "tmp/phase23/release-logs/release-thermal_fem_agent.log",
+      "log_sha256": "1cfa447bb6a2e231d4ec51ded637d4397e3ce1cb222990ad537dda4f2a961051"
+    },
+    {
+      "label": "release-verification_agent",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 5.111493739997968,
+      "log": "tmp/phase23/release-logs/release-verification_agent.log",
+      "log_sha256": "46b331478ba18fae01c9789869d9ebc4757fb0d2edba7238bcf4b8bad59dad3a"
+    },
+    {
+      "label": "release-compute_agent",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 8.856244622031227,
+      "log": "tmp/phase23/release-logs/release-compute_agent.log",
+      "log_sha256": "9fe934288b6240eaaafa51159e5d90dc69a3308fbe4e9e205e0d184d26ab8d23"
+    },
+    {
+      "label": "release-nonlinear_agent",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 3.364944747881964,
+      "log": "tmp/phase23/release-logs/release-nonlinear_agent.log",
+      "log_sha256": "3449fccc7d6cfe17632acc81ddaf7673552ffacf5ef6fade39ba4b9609cfd108"
+    },
+    {
+      "label": "release-advanced_fluid_agent",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.05946756084449589,
+      "log": "tmp/phase23/release-logs/release-advanced_fluid_agent.log",
+      "log_sha256": "4db04cd1dc1d67f29cfa4d40ae7c7bc0a51377a21d5424b93be018ae9ae9ac64"
+    },
+    {
+      "label": "release-fluid_transfer_agent",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 48.47038080589846,
+      "log": "tmp/phase23/release-logs/release-fluid_transfer_agent.log",
+      "log_sha256": "8bcc1e9bba6caf4f9277c790175d83f03eeaf4f3ed3c18d8640863ebffddeca8"
+    },
+    {
+      "label": "release-autodesign",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.920767059084028,
+      "log": "tmp/phase23/release-logs/release-autodesign.log",
+      "log_sha256": "beb48b3bd24b1936aa88e9275f4a0452f701823914fa0667e74ad04909549223"
+    },
+    {
+      "label": "release-autodesign_campaign",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.4465314010158181,
+      "log": "tmp/phase23/release-logs/release-autodesign_campaign.log",
+      "log_sha256": "94f0c73db8867bf39cebd239f1eb48a2b805f562ff07a1252291af6fed79bb34"
+    },
+    {
+      "label": "release-autodesign_driver",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 243.11945178895257,
+      "log": "tmp/phase23/release-logs/release-autodesign_driver.log",
+      "log_sha256": "5268a4c8702f81f46146bc95d1527cd4e90456ef0ba6a5d47fd9474f86949c3e"
+    },
+    {
+      "label": "release-autodesign_pool",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 20.722823944175616,
+      "log": "tmp/phase23/release-logs/release-autodesign_pool.log",
+      "log_sha256": "8f58bb923a48f93ba90ed04de73f8cb5eb3362bdaa445e63d64d357e628778a3"
+    },
+    {
+      "label": "release-reduced_agent",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 1.620297292014584,
+      "log": "tmp/phase23/release-logs/release-reduced_agent.log",
+      "log_sha256": "dc6bc0445bb2ad601a0d5c08aa5c64513aba0cf3fabf70f2a2e6825425288088"
+    },
+    {
+      "label": "release-fidelity_agent",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 12.19199913693592,
+      "log": "tmp/phase23/release-logs/release-fidelity_agent.log",
+      "log_sha256": "96146934f86a02da2afc0ad0327c1a1ab763b448a0bc53916758414f907c8bc8"
+    },
+    {
+      "label": "release-open_section_agent",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 3.8174565830267966,
+      "log": "tmp/phase23/release-logs/release-open_section_agent.log",
+      "log_sha256": "23a0368d18ed864ffad1e545ae397856dedc8160e2ab4472b99277ca00b0ed9e"
+    },
+    {
+      "label": "release-local_verification",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.038832857040688396,
+      "log": "tmp/phase23/release-logs/release-local_verification.log",
+      "log_sha256": "1c2daa48b4d10aa6622b4919697c380e2a0667e0e623cb6c9944a7eb80c56f40"
+    },
+    {
+      "label": "release-submodel_validation",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.025832933839410543,
+      "log": "tmp/phase23/release-logs/release-submodel_validation.log",
+      "log_sha256": "bca903701fc3d359d04cb8559d21e9739f049b6c3c87efbb7ae5e34618c6b44e"
+    },
+    {
+      "label": "release-boundary_agent",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 19.35587699804455,
+      "log": "tmp/phase23/release-logs/release-boundary_agent.log",
+      "log_sha256": "5a05832c0752b1757a63e0d7d1208353d9f8bc71cf7d497eac485c4734fa6d6d"
+    },
+    {
+      "label": "release-native-dark-foundation",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.7231276310048997,
+      "log": "tmp/phase23/release-logs/release-native-dark-foundation.log",
+      "log_sha256": "de07452e92786f989577ed6b3730a371a0159c4b2bd22ec9dd3a063f964fdfea"
+    },
+    {
+      "label": "release-native-dark-cad-",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.9801008210051805,
+      "log": "tmp/phase23/release-logs/release-native-dark-cad-.log",
+      "log_sha256": "b8d46e812d1e2befafa80a3e388ecc0eeb1af2f0a2b6192294e5d9757723b935"
+    },
+    {
+      "label": "release-native-dark-mechanics-",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.720153072848916,
+      "log": "tmp/phase23/release-logs/release-native-dark-mechanics-.log",
+      "log_sha256": "19af0af068c53182f5f818e6f6d556438cfc2a8dec3b4b4773daa83d290f605a"
+    },
+    {
+      "label": "release-native-dark-electrical-",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.8572495740372688,
+      "log": "tmp/phase23/release-logs/release-native-dark-electrical-.log",
+      "log_sha256": "1adb3522030e9a4e3545c9ee74d83067fa74dd7bfd601f18b3a0848a12db0650"
+    },
+    {
+      "label": "release-native-dark-agent-",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.909422165947035,
+      "log": "tmp/phase23/release-logs/release-native-dark-agent-.log",
+      "log_sha256": "d7b860a54d26c2100b08e8ecb50529a8ac86729cabf97e6a28d2dba273043ddc"
+    },
+    {
+      "label": "release-native-dark-thermal-",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.7855217650067061,
+      "log": "tmp/phase23/release-logs/release-native-dark-thermal-.log",
+      "log_sha256": "a03b99a4512a2ae8f3df0f3359df92535d383c406e177f9df74380ae0cd3f00c"
+    },
+    {
+      "label": "release-native-dark-structural-",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 5.70012859092094,
+      "log": "tmp/phase23/release-logs/release-native-dark-structural-.log",
+      "log_sha256": "f5a695fe7c9ed94bd3f400197b3e212aedbeab90c869ff128ba4e1a8aa3fbf41"
+    },
+    {
+      "label": "release-native-dark-fluid-",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 2.8260054141283035,
+      "log": "tmp/phase23/release-logs/release-native-dark-fluid-.log",
+      "log_sha256": "ca901b88a38597047c3ca26674f559bf7ffa3e1aa441ba30242cc365a0429d79"
+    },
+    {
+      "label": "release-native-light-foundation",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.7172771191690117,
+      "log": "tmp/phase23/release-logs/release-native-light-foundation.log",
+      "log_sha256": "b16a39c19111a8296c79a4e01dc57e88a216d9f16e42fb3e95877e2f37f8aef6"
+    },
+    {
+      "label": "release-native-light-cad-",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.9557122450787574,
+      "log": "tmp/phase23/release-logs/release-native-light-cad-.log",
+      "log_sha256": "62280f6890476ef7923082dd16f99201af4a702dfdf3540b7d3ee2e926f7fa9e"
+    },
+    {
+      "label": "release-native-light-mechanics-",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.7058451008051634,
+      "log": "tmp/phase23/release-logs/release-native-light-mechanics-.log",
+      "log_sha256": "251b19b2a11f7b84c60547b4a0a1d03a02f95f7f2e83ee1c0c8809163b58388d"
+    },
+    {
+      "label": "release-native-light-electrical-",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.8550409059971571,
+      "log": "tmp/phase23/release-logs/release-native-light-electrical-.log",
+      "log_sha256": "819b754601e174898b8b82ef407cd31f5dcc191d2f33f480ee687a72a505f852"
+    },
+    {
+      "label": "release-native-light-agent-",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.8788753149565309,
+      "log": "tmp/phase23/release-logs/release-native-light-agent-.log",
+      "log_sha256": "ed0a56b3ac181677e3e122609985889b184f8aa25536d3c56c632219351a86c3"
+    },
+    {
+      "label": "release-native-light-thermal-",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.8188899699598551,
+      "log": "tmp/phase23/release-logs/release-native-light-thermal-.log",
+      "log_sha256": "f657bdd374da4f4bc9311654bcee0de46b6d28113b431f879415487f03196145"
+    },
+    {
+      "label": "release-native-light-structural-",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 5.817816506838426,
+      "log": "tmp/phase23/release-logs/release-native-light-structural-.log",
+      "log_sha256": "f5a695fe7c9ed94bd3f400197b3e212aedbeab90c869ff128ba4e1a8aa3fbf41"
+    },
+    {
+      "label": "release-native-light-fluid-",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 2.819821703946218,
+      "log": "tmp/phase23/release-logs/release-native-light-fluid-.log",
+      "log_sha256": "04109209e311b08764d42d5973e6e1b8288ed44582a18347a4900edebdd7bf24"
+    },
+    {
+      "label": "check_portability",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.03790769190527499,
+      "log": "tmp/phase23/release-logs/check_portability.log",
+      "log_sha256": "f8cd1621e9f83719ba9209246c3947b0030e0fb713730fcf469f84afa40e647f"
+    },
+    {
+      "label": "verify_vendor",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.03337804204784334,
+      "log": "tmp/phase23/release-logs/verify_vendor.log",
+      "log_sha256": "3f16efe81074cf756df180a2d784a8cacdc52efdb296ba1673c773af1535efa6"
+    },
+    {
+      "label": "generate_shaders",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.02664907998405397,
+      "log": "tmp/phase23/release-logs/generate_shaders.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "generate_thermal_records",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.025464696111157537,
+      "log": "tmp/phase23/release-logs/generate_thermal_records.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "generate_structural_records",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.014976565027609468,
+      "log": "tmp/phase23/release-logs/generate_structural_records.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "generate_fluid_records",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.02603021590039134,
+      "log": "tmp/phase23/release-logs/generate_fluid_records.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "generate_thermal_fem_records",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.024392359890043736,
+      "log": "tmp/phase23/release-logs/generate_thermal_fem_records.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "generate_verification_records",
+      "passed": true,
+      "source_digest": "64c33edb0f628a461e4a0d1334195c33045a5af2556e4498e9395bc064c47fc2",
+      "seconds": 0.02426874404773116,
+      "log": "tmp/phase23/release-logs/generate_verification_records.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "asan_ubsan_core": {
+    "label": "sanitize-core",
+    "passed": true,
+    "exit_code": 0,
+    "executables": [
+      "test_agent",
+      "test_agent_failures",
+      "test_agent_runtime",
+      "test_boundary_submodel",
+      "test_broadphase",
+      "test_cad_failures",
+      "test_cad_geometry",
+      "test_cad_model",
+      "test_cad_parts",
+      "test_cfd",
+      "test_cfd3",
+      "test_cfd_validation",
+      "test_compressible",
+      "test_compute",
+      "test_compute_domains",
+      "test_compute_failures",
+      "test_constraints",
+      "test_contact_stability",
+      "test_controller",
+      "test_core",
+      "test_design",
+      "test_electrical",
+      "test_electrical_failures",
+      "test_experiments",
+      "test_failures",
+      "test_fluid_coupling",
+      "test_fluid_failures",
+      "test_fluid_network",
+      "test_fluid_transfer",
+      "test_fluid_transfer_fault",
+      "test_formats",
+      "test_general",
+      "test_geometry_ui",
+      "test_materials",
+      "test_mechanics",
+      "test_mechanics_accuracy",
+      "test_mechanics_assemblies",
+      "test_mechanics_failures",
+      "test_mode_tracking",
+      "test_motor",
+      "test_multiphysics",
+      "test_nonlinear",
+      "test_nonlinear_failures",
+      "test_numerical_failures",
+      "test_open_section",
+      "test_parameters",
+      "test_plasticity",
+      "test_platform",
+      "test_platform_mock",
+      "test_profiles",
+      "test_radiation",
+      "test_reduced_compute",
+      "test_reduced_elements",
+      "test_reduced_failures",
+      "test_reduced_structural",
+      "test_shell_verification",
+      "test_sketch",
+      "test_sparse_circuit",
+      "test_spd",
+      "test_sst",
+      "test_strong_coupling",
+      "test_structural",
+      "test_structural_failures",
+      "test_submodel_closure",
+      "test_t10",
+      "test_thermal",
+      "test_thermal_coupling",
+      "test_thermal_failures",
+      "test_thermal_fem",
+      "test_transport_accuracy",
+      "test_verification",
+      "test_verification_run"
+    ],
+    "sanitizer_diagnostics": [],
+    "command": "make -j4 BUILD=build/sanitize CC=<existing Clang18 runtime> CFLAGS=\"-std=c17 -g -Wall -Wextra -Wpedantic -Werror -O1 -fno-omit-frame-pointer -fsanitize=address,undefined\" all test build/sanitize/bench_phase22",
+    "configuration": {
+      "ASAN_OPTIONS": "detect_stack_use_after_return=1:halt_on_error=1",
+      "UBSAN_OPTIONS": "halt_on_error=1"
+    },
+    "source_scope": "full core after strict-indentation fix; final mapping-test backend wrapper, model-card and UI text rebuilt and checked separately",
+    "log": "tmp/phase23/sanitize-core.log"
+  },
+  "asan_ubsan_workflows_native_and_checks": [
+    {
+      "label": "sanitize-workflow-build",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.08639807906001806,
+      "log": "build/current-final-sanitize-workflow-build.log",
+      "log_sha256": "68c5f548009ee20966e380682cc0b78f39bea9c8895af0403577a7204fef2e99"
+    },
+    {
+      "label": "sanitize-agent_protocol",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.42128765606321394,
+      "log": "build/current-final-sanitize-agent_protocol.log",
+      "log_sha256": "a1adf2450db7b867454a3f2c157b81ac0258a633d77779a675393984a07fec62"
+    },
+    {
+      "label": "sanitize-agent_schema",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.0723594028968364,
+      "log": "build/current-final-sanitize-agent_schema.log",
+      "log_sha256": "99ada28e7bdf1f557f0e810e9b928169f0347ebb11ff99ac6feaa6410459aa51"
+    },
+    {
+      "label": "sanitize-agent_providers",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.8800857600290328,
+      "log": "build/current-final-sanitize-agent_providers.log",
+      "log_sha256": "2d08f8b21e2ef9abb58154414a2f207a1f965413001fcb237ffa67653845a8d4"
+    },
+    {
+      "label": "sanitize-portable_golden",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.1532973200082779,
+      "log": "build/current-final-sanitize-portable_golden.log",
+      "log_sha256": "30bc8c3efa5331e3e0d9282e87277a76b89ba105d380ffed4a8234a79cdf7054"
+    },
+    {
+      "label": "sanitize-thermal_agent",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 4.147269492968917,
+      "log": "build/current-final-sanitize-thermal_agent.log",
+      "log_sha256": "350f890cba3dde234dcd736e861bf0e4dddb32b82e8bb99f8175ec97b34a34cb"
+    },
+    {
+      "label": "sanitize-structural_agent",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.8714187878649682,
+      "log": "build/current-final-sanitize-structural_agent.log",
+      "log_sha256": "84c39ac285893874961e08d093aa1c61e53a3a9f940e032b1a3595cd46ea62d0"
+    },
+    {
+      "label": "sanitize-fluid_agent",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 12.278642853954807,
+      "log": "build/current-final-sanitize-fluid_agent.log",
+      "log_sha256": "bb570e51a060aed0fed96c93daa287f797738d24cf6cc53dd7a9590aabc659fd"
+    },
+    {
+      "label": "sanitize-thermal_fem_agent",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.11758734215982258,
+      "log": "build/current-final-sanitize-thermal_fem_agent.log",
+      "log_sha256": "1cfa447bb6a2e231d4ec51ded637d4397e3ce1cb222990ad537dda4f2a961051"
+    },
+    {
+      "label": "sanitize-verification_agent",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 9.2738464390859,
+      "log": "build/current-final-sanitize-verification_agent.log",
+      "log_sha256": "46b331478ba18fae01c9789869d9ebc4757fb0d2edba7238bcf4b8bad59dad3a"
+    },
+    {
+      "label": "sanitize-compute_agent",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 20.437576641095802,
+      "log": "build/current-final-sanitize-compute_agent.log",
+      "log_sha256": "9fe934288b6240eaaafa51159e5d90dc69a3308fbe4e9e205e0d184d26ab8d23"
+    },
+    {
+      "label": "sanitize-nonlinear_agent",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 11.812782867113128,
+      "log": "build/current-final-sanitize-nonlinear_agent.log",
+      "log_sha256": "3729460b50a2920ce1ae48dbd50ff70a0c3dbd3cda1561beac67153cad60bc36"
+    },
+    {
+      "label": "sanitize-advanced_fluid_agent",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.12122355913743377,
+      "log": "build/current-final-sanitize-advanced_fluid_agent.log",
+      "log_sha256": "4db04cd1dc1d67f29cfa4d40ae7c7bc0a51377a21d5424b93be018ae9ae9ac64"
+    },
+    {
+      "label": "sanitize-fluid_transfer_agent",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 135.02191045391373,
+      "log": "build/current-final-sanitize-fluid_transfer_agent.log",
+      "log_sha256": "6723667c3e319468db41e783f6108f3510c97fc889a47574089300d90a25a46e"
+    },
+    {
+      "label": "sanitize-autodesign",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 3.3097700611688197,
+      "log": "build/current-final-sanitize-autodesign.log",
+      "log_sha256": "beb48b3bd24b1936aa88e9275f4a0452f701823914fa0667e74ad04909549223"
+    },
+    {
+      "label": "sanitize-autodesign_campaign",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.46222059498541057,
+      "log": "build/current-final-sanitize-autodesign_campaign.log",
+      "log_sha256": "94f0c73db8867bf39cebd239f1eb48a2b805f562ff07a1252291af6fed79bb34"
+    },
+    {
+      "label": "sanitize-autodesign_driver",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 920.1782618630677,
+      "log": "build/current-final-sanitize-autodesign_driver.log",
+      "log_sha256": "5268a4c8702f81f46146bc95d1527cd4e90456ef0ba6a5d47fd9474f86949c3e"
+    },
+    {
+      "label": "sanitize-autodesign_pool",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 78.79228687100112,
+      "log": "build/current-final-sanitize-autodesign_pool.log",
+      "log_sha256": "5d820c3e9cb9a09f5d5602d96624cf4dda5e249a3606a82bf78d6fbcd3b05c44"
+    },
+    {
+      "label": "sanitize-reduced_agent",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 6.788448116974905,
+      "log": "build/current-final-sanitize-reduced_agent.log",
+      "log_sha256": "dc6bc0445bb2ad601a0d5c08aa5c64513aba0cf3fabf70f2a2e6825425288088"
+    },
+    {
+      "label": "sanitize-fidelity_agent",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 41.668065504170954,
+      "log": "build/current-final-sanitize-fidelity_agent.log",
+      "log_sha256": "96146934f86a02da2afc0ad0327c1a1ab763b448a0bc53916758414f907c8bc8"
+    },
+    {
+      "label": "sanitize-open_section_agent",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 17.925281326053664,
+      "log": "build/current-final-sanitize-open_section_agent.log",
+      "log_sha256": "23a0368d18ed864ffad1e545ae397856dedc8160e2ab4472b99277ca00b0ed9e"
+    },
+    {
+      "label": "sanitize-local_verification",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.019872147124260664,
+      "log": "build/current-final-sanitize-local_verification.log",
+      "log_sha256": "1c2daa48b4d10aa6622b4919697c380e2a0667e0e623cb6c9944a7eb80c56f40"
+    },
+    {
+      "label": "sanitize-submodel_validation",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.028372104978188872,
+      "log": "build/current-final-sanitize-submodel_validation.log",
+      "log_sha256": "bca903701fc3d359d04cb8559d21e9739f049b6c3c87efbb7ae5e34618c6b44e"
+    },
+    {
+      "label": "sanitize-boundary_agent",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 42.73581895418465,
+      "log": "build/current-final-sanitize-boundary_agent.log",
+      "log_sha256": "5a05832c0752b1757a63e0d7d1208353d9f8bc71cf7d497eac485c4734fa6d6d"
+    },
+    {
+      "label": "sanitize-native-dark-foundation",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.8270979020744562,
+      "log": "build/current-final-sanitize-native-dark-foundation.log",
+      "log_sha256": "de07452e92786f989577ed6b3730a371a0159c4b2bd22ec9dd3a063f964fdfea"
+    },
+    {
+      "label": "sanitize-native-dark-cad-",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 1.154429259011522,
+      "log": "build/current-final-sanitize-native-dark-cad-.log",
+      "log_sha256": "b8d46e812d1e2befafa80a3e388ecc0eeb1af2f0a2b6192294e5d9757723b935"
+    },
+    {
+      "label": "sanitize-native-dark-mechanics-",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.8023086260072887,
+      "log": "build/current-final-sanitize-native-dark-mechanics-.log",
+      "log_sha256": "19af0af068c53182f5f818e6f6d556438cfc2a8dec3b4b4773daa83d290f605a"
+    },
+    {
+      "label": "sanitize-native-dark-electrical-",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 1.056434519123286,
+      "log": "build/current-final-sanitize-native-dark-electrical-.log",
+      "log_sha256": "1adb3522030e9a4e3545c9ee74d83067fa74dd7bfd601f18b3a0848a12db0650"
+    },
+    {
+      "label": "sanitize-native-dark-agent-",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 1.0724921189248562,
+      "log": "build/current-final-sanitize-native-dark-agent-.log",
+      "log_sha256": "d7b860a54d26c2100b08e8ecb50529a8ac86729cabf97e6a28d2dba273043ddc"
+    },
+    {
+      "label": "sanitize-native-dark-thermal-",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 1.0193754478823394,
+      "log": "build/current-final-sanitize-native-dark-thermal-.log",
+      "log_sha256": "a03b99a4512a2ae8f3df0f3359df92535d383c406e177f9df74380ae0cd3f00c"
+    },
+    {
+      "label": "sanitize-native-dark-structural-",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 17.53162765316665,
+      "log": "build/current-final-sanitize-native-dark-structural-.log",
+      "log_sha256": "4b3b2ce1f54ecc371c28036632b0585e044c1ba6b819085456e86aebb6d53008"
+    },
+    {
+      "label": "sanitize-native-dark-fluid-",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 3.6374263900797814,
+      "log": "build/current-final-sanitize-native-dark-fluid-.log",
+      "log_sha256": "dbfbcecb7a2fb7ae79d5957c71f0809b32ecf51c1140d40bfeb3f28191b0be19"
+    },
+    {
+      "label": "check_portability",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.03646419011056423,
+      "log": "build/current-final-check_portability.log",
+      "log_sha256": "f8cd1621e9f83719ba9209246c3947b0030e0fb713730fcf469f84afa40e647f"
+    },
+    {
+      "label": "verify_vendor",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.016390740871429443,
+      "log": "build/current-final-verify_vendor.log",
+      "log_sha256": "3f16efe81074cf756df180a2d784a8cacdc52efdb296ba1673c773af1535efa6"
+    },
+    {
+      "label": "generate_shaders",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.01252040104009211,
+      "log": "build/current-final-generate_shaders.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "generate_thermal_records",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.012672769837081432,
+      "log": "build/current-final-generate_thermal_records.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "generate_structural_records",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.012880867114290595,
+      "log": "build/current-final-generate_structural_records.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "generate_fluid_records",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.012292575789615512,
+      "log": "build/current-final-generate_fluid_records.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "generate_thermal_fem_records",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.011730205034837127,
+      "log": "build/current-final-generate_thermal_fem_records.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "generate_verification_records",
+      "passed": true,
+      "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+      "seconds": 0.011659180978313088,
+      "log": "build/current-final-generate_verification_records.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "cuda": [
+    {
+      "label": "build",
+      "passed": true,
+      "seconds": 3.4487755740992725,
+      "log": "build/current-cuda-build.log",
+      "log_sha256": "cfaf10f1d74a328cfaa103f82486e8720ed665ead0c0f80d459a4e357c2c8a1d"
+    },
+    {
+      "label": "spd",
+      "passed": true,
+      "seconds": 0.2933873268775642,
+      "log": "build/current-cuda-spd.log",
+      "log_sha256": "34b38663f5d2da0d1e6799baf3f8fe8557eaa56b74a436c3dc62f8da045a3a28"
+    },
+    {
+      "label": "structural",
+      "passed": true,
+      "seconds": 13.067758950870484,
+      "log": "build/current-cuda-structural.log",
+      "log_sha256": "3d85c9a6b69d7ffd27f1b3af62d3aa49bfb74b66c062b4c74ac5d412419ea042"
+    },
+    {
+      "label": "t10",
+      "passed": true,
+      "seconds": 174.46421687491238,
+      "log": "build/current-cuda-t10.log",
+      "log_sha256": "216d0ba19c883bbb8b1f9dfbb5ce887eda450c79c00a561c0e3620c0326370af"
+    },
+    {
+      "label": "boundary_submodel",
+      "passed": true,
+      "seconds": 9.399200632004067,
+      "log": "build/current-cuda-boundary_submodel.log",
+      "log_sha256": "09d007eaefb0f517327813ebc930a280e67b407281cdc6f41a772355610a7bcc"
+    },
+    {
+      "label": "submodel_closure",
+      "passed": true,
+      "seconds": 0.30774810584262013,
+      "log": "build/current-cuda-submodel_closure.log",
+      "log_sha256": "f3ec1ecf674bf727d178ca85e353c36945bb87c62adb155e9b646dc42d324a46"
+    },
+    {
+      "label": "thermal_fem",
+      "passed": true,
+      "seconds": 2.3645808349829167,
+      "log": "build/current-cuda-thermal_fem.log",
+      "log_sha256": "9501bf2ddfa00f5306d05e74ce1bc2656757d8423a99363d98b6d76ab7d99dd0"
+    },
+    {
+      "label": "cfd",
+      "passed": true,
+      "seconds": 10.23828161507845,
+      "log": "build/current-cuda-cfd.log",
+      "log_sha256": "2a4c3b7d5c5caf3aebdebdf13d7ccf0c739bbab3a43b28619ed145a9ff0445df"
+    },
+    {
+      "label": "cfd3",
+      "passed": true,
+      "seconds": 4.178120234981179,
+      "log": "build/current-cuda-cfd3.log",
+      "log_sha256": "a32abeceebb5c21776b9ca42ac251fd18ed47c5c669eb320f2a8aa8537b751c2"
+    },
+    {
+      "label": "cfd_validation",
+      "passed": true,
+      "seconds": 330.39153511216864,
+      "log": "build/current-cuda-cfd_validation.log",
+      "log_sha256": "730caf132af66aee93e3d478bdfac64c811a6cd4fe8e3a2151bbe064e9302e44"
+    },
+    {
+      "label": "transport_accuracy",
+      "passed": true,
+      "seconds": 0.8465635878965259,
+      "log": "build/current-cuda-transport_accuracy.log",
+      "log_sha256": "867d2c9e043bf2ae6373bdb57ce8406225afba062cbb41c91359ff1573df6347"
+    },
+    {
+      "label": "sst-equivalence",
+      "passed": true,
+      "seconds": 2.2986967749893665,
+      "log": "build/current-cuda-sst-equivalence.log",
+      "log_sha256": "f8dec0e43358aad4860c198c36df644c0ff881f73d417de3534305c03d8860a0"
+    },
+    {
+      "label": "invalid-launch",
+      "passed": true,
+      "seconds": 0.360798227135092,
+      "log": "build/current-cuda-invalid-launch.log",
+      "log_sha256": "418aff75197a3b4d618fc74ff671b77fb76197c9aa7d12325e5a7c70fb055bb8"
+    },
+    {
+      "label": "refinement",
+      "passed": true,
+      "seconds": 14.582625302951783,
+      "log": "build/current-cuda-refinement.log",
+      "log_sha256": "522f6bd5a0c3190549aa77834fe5065d62f839bfa100765bcb52e880b923c707"
+    },
+    {
+      "label": "agent",
+      "passed": true,
+      "seconds": 3.3899616089183837,
+      "log": "build/current-cuda-agent.log",
+      "log_sha256": "9fe934288b6240eaaafa51159e5d90dc69a3308fbe4e9e205e0d184d26ab8d23"
+    },
+    {
+      "label": "memcheck-spd",
+      "passed": true,
+      "seconds": 0.5550337659660727,
+      "log": "build/current-cuda-memcheck-spd.log",
+      "log_sha256": "db85ae0cc59cbca0f06ee3fb4100143e8f2324bc6432678b63fb87165e765863"
+    },
+    {
+      "label": "memcheck-compute",
+      "passed": true,
+      "seconds": 0.5550376870669425,
+      "log": "build/current-cuda-memcheck-compute.log",
+      "log_sha256": "3bd7833ef2f886de57ef080e901ab604b460273e5c1f5bead61519cca2a261dd"
+    },
+    {
+      "label": "memcheck-compute_domains",
+      "passed": true,
+      "seconds": 5.105467064073309,
+      "log": "build/current-cuda-memcheck-compute_domains.log",
+      "log_sha256": "8e1eb5d5a8492a612992bc8e5b16e734780fae48d5a3d38febb82027a75727c5"
+    },
+    {
+      "label": "memcheck-sst_cuda",
+      "passed": true,
+      "seconds": 9.26316424808465,
+      "log": "build/current-cuda-memcheck-sst_cuda.log",
+      "log_sha256": "1ea164888504c4c923298242d9e853e97c4909875f16906d01da06a47eaff0c6"
+    },
+    {
+      "label": "racecheck-spd",
+      "passed": true,
+      "seconds": 1.3341439708601683,
+      "log": "build/current-cuda-racecheck-spd.log",
+      "log_sha256": "4754a711f3d4ae01fbbe36cd9f5cb7cd125e1b1e688b728dc96551f33510954a"
+    },
+    {
+      "label": "racecheck-compute",
+      "passed": true,
+      "seconds": 1.4466482040006667,
+      "log": "build/current-cuda-racecheck-compute.log",
+      "log_sha256": "f41a239b5294dd14b2d888a47ede4d3a725b60fff3f67392b3dc00092926a44c"
+    },
+    {
+      "label": "racecheck-compute_domains",
+      "passed": true,
+      "seconds": 305.29649949492887,
+      "log": "build/current-cuda-racecheck-compute_domains.log",
+      "log_sha256": "79b8ef9845c37c2d61824dd0ba39d7183168d9120e5631cfb46a0b60266cbb99"
+    },
+    {
+      "label": "racecheck-sst_cuda",
+      "passed": true,
+      "seconds": 741.2123646941036,
+      "log": "build/current-cuda-racecheck-sst_cuda.log",
+      "log_sha256": "82bad7804ff4d65faff9abbaa0af1a588b69bfad1660133b260fae28b49b0420"
+    },
+    {
+      "label": "initcheck-spd",
+      "passed": true,
+      "seconds": 0.5578004529234022,
+      "log": "build/current-cuda-initcheck-spd.log",
+      "log_sha256": "db85ae0cc59cbca0f06ee3fb4100143e8f2324bc6432678b63fb87165e765863"
+    },
+    {
+      "label": "initcheck-compute",
+      "passed": true,
+      "seconds": 0.568975122878328,
+      "log": "build/current-cuda-initcheck-compute.log",
+      "log_sha256": "3bd7833ef2f886de57ef080e901ab604b460273e5c1f5bead61519cca2a261dd"
+    },
+    {
+      "label": "initcheck-compute_domains",
+      "passed": true,
+      "seconds": 3.4295530901290476,
+      "log": "build/current-cuda-initcheck-compute_domains.log",
+      "log_sha256": "716e76096670e54ff3409dabb5ceebe158e6c4d32f0125ce7fe13aaa3d3a1066"
+    },
+    {
+      "label": "initcheck-sst_cuda",
+      "passed": true,
+      "seconds": 6.225427264813334,
+      "log": "build/current-cuda-initcheck-sst_cuda.log",
+      "log_sha256": "1ea164888504c4c923298242d9e853e97c4909875f16906d01da06a47eaff0c6"
+    },
+    {
+      "label": "synccheck-spd",
+      "passed": true,
+      "seconds": 0.5470056098420173,
+      "log": "build/current-cuda-synccheck-spd.log",
+      "log_sha256": "db85ae0cc59cbca0f06ee3fb4100143e8f2324bc6432678b63fb87165e765863"
+    },
+    {
+      "label": "synccheck-compute",
+      "passed": true,
+      "seconds": 0.5437065351288766,
+      "log": "build/current-cuda-synccheck-compute.log",
+      "log_sha256": "3bd7833ef2f886de57ef080e901ab604b460273e5c1f5bead61519cca2a261dd"
+    },
+    {
+      "label": "synccheck-compute_domains",
+      "passed": true,
+      "seconds": 4.251642455114052,
+      "log": "build/current-cuda-synccheck-compute_domains.log",
+      "log_sha256": "c67bf44f9f929bab80b4af56460410717fba435ea2ebd06cbb4275a2a1f387e9"
+    },
+    {
+      "label": "synccheck-sst_cuda",
+      "passed": true,
+      "seconds": 9.740082513075322,
+      "log": "build/current-cuda-synccheck-sst_cuda.log",
+      "log_sha256": "1ea164888504c4c923298242d9e853e97c4909875f16906d01da06a47eaff0c6"
+    },
+    {
+      "label": "debug-build",
+      "passed": true,
+      "seconds": 3.166799647035077,
+      "log": "build/current-cuda-debug-build.log",
+      "log_sha256": "10d49dcb819ebc182a68428d61b76ec265eb9abb7d945c452eeead9d76410b38"
+    },
+    {
+      "label": "debug-agent",
+      "passed": true,
+      "seconds": 12.486738589126617,
+      "log": "build/current-cuda-debug-agent.log",
+      "log_sha256": "9fe934288b6240eaaafa51159e5d90dc69a3308fbe4e9e205e0d184d26ab8d23"
+    },
+    {
+      "label": "native-dark-structural",
+      "passed": true,
+      "seconds": 4.586848262930289,
+      "log": "build/current-cuda-native-dark-structural.log",
+      "log_sha256": "f5a695fe7c9ed94bd3f400197b3e212aedbeab90c869ff128ba4e1a8aa3fbf41"
+    },
+    {
+      "label": "native-dark-fluid",
+      "passed": true,
+      "seconds": 2.9705366459675133,
+      "log": "build/current-cuda-native-dark-fluid.log",
+      "log_sha256": "538d9e0e99b682f4a0999621fc959908286d7fafdfac27ef35dfeec250187f2b"
+    },
+    {
+      "label": "native-light-structural",
+      "passed": true,
+      "seconds": 4.425784030929208,
+      "log": "build/current-cuda-native-light-structural.log",
+      "log_sha256": "f5a695fe7c9ed94bd3f400197b3e212aedbeab90c869ff128ba4e1a8aa3fbf41"
+    },
+    {
+      "label": "native-light-fluid",
+      "passed": true,
+      "seconds": 2.9845149191096425,
+      "log": "build/current-cuda-native-light-fluid.log",
+      "log_sha256": "d3e178845b60f8a3ceee4a1ff0ec671e9f915107751a9f52f414785e7f059b55"
+    }
+  ],
+  "canonical_and_kinematics": {
+    "release": true,
+    "asan_ubsan": true,
+    "canonical_relative_stress_discrepancy": 0.00749127,
+    "guard": 0.0075
+  },
+  "part_a_scientific_gate": "NO",
+  "part_b": "NOT_STARTED",
+  "scheduling": "Sanitized workflows used an otherwise identical copy of tools/validate.py with a wait before native appearance tests; CPU API work ran concurrently with CUDA, native UI runs were serialized."
+}

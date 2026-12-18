@@ -1,0 +1,26 @@
+increment 0.1 load 0.1 accepted 1 iterations 5 residual 3.51208736e-15 correction 1.49594315e-12
+increment 0.1 load 0.2 accepted 1 iterations 4 residual 3.28029671e-15 correction 4.59861641e-10
+increment 0.1 load 0.3 accepted 1 iterations 4 residual 1.53880411e-14 correction 2.69540312e-09
+increment 0.1 load 0.4 accepted 1 iterations 4 residual 1.10604598e-14 correction 4.2912786e-09
+increment 0.1 load 0.5 accepted 1 iterations 4 residual 7.73512535e-15 correction 3.58563367e-09
+increment 0.1 load 0.6 accepted 1 iterations 4 residual 3.04729588e-14 correction 2.17043441e-09
+increment 0.1 load 0.7 accepted 1 iterations 4 residual 1.57309891e-14 correction 1.13101181e-09
+increment 0.1 load 0.8 accepted 1 iterations 4 residual 2.57786114e-14 correction 5.56048842e-10
+increment 0.1 load 0.9 accepted 1 iterations 4 residual 3.24473335e-14 correction 2.70528371e-10
+increment 0.1 load 1 accepted 1 iterations 4 residual 3.67068904e-14 correction 1.33436659e-10
+increment 0.1 load 0.1 accepted 1 iterations 5 residual 1.71079566e-14 correction 5.55618218e-10
+increment 0.1 load 0.2 accepted 1 iterations 5 residual 2.7492192e-14 correction 1.4260147e-15
+increment 0.1 load 0.3 accepted 1 iterations 5 residual 5.62502835e-14 correction 8.92502498e-15
+increment 0.1 load 0.4 accepted 1 iterations 5 residual 4.89097887e-14 correction 4.4662841e-15
+increment 0.1 load 0.5 accepted 1 iterations 5 residual 7.19241456e-14 correction 1.58906207e-15
+increment 0.1 load 0.6 accepted 1 iterations 5 residual 5.64166346e-14 correction 1.02763489e-15
+increment 0.1 load 0.7 accepted 1 iterations 4 residual 9.64957172e-14 correction 4.97038554e-09
+increment 0.1 load 0.8 accepted 1 iterations 4 residual 1.25692392e-13 correction 1.84974317e-09
+increment 0.1 load 0.9 accepted 1 iterations 4 residual 1.16502699e-13 correction 7.34363429e-10
+increment 0.1 load 1 accepted 1 iterations 4 residual 1.01494342e-13 correction 3.11647645e-10
+Levy NACA740 table5 plate n 4 p*a^4/(E*h^4) 134.9 w/h 1.26679775 reference 1.121 error 0.130060436
+plate dof 150 accepted 10 rejected 0 Newton 41 assembly 9.79328 solve 0.0159236 total 9.81046 energy 0.367693105 work 0.368233659 residual 0.000540554235
+energy parts membrane 0.0607231654 bending 0.305436257 shear 0.00152726457 drilling 6.41827276e-06 normalized work error 0.00147012339
+Levy NACA740 table5 plate n 8 p*a^4/(E*h^4) 134.9 w/h 1.14020792 reference 1.121 error 0.0171346286
+plate dof 486 accepted 10 rejected 0 Newton 46 assembly 45.3858 solve 0.178724 total 45.5669 energy 0.404941724 work 0.405645318 residual 0.000703593941
+energy parts membrane 0.077153485 bending 0.326347616 shear 0.0014391945 drilling 1.42783066e-06 normalized work error 0.00173751901

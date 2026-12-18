@@ -1,0 +1,729 @@
+{
+ "description": "Phase 23F development runs: the thin-wall recipe and the ladder were chosen on development sections only (never on an audited design). Zone: support, lateral load, 72 (box) / 90 (I-beam) grid SCLs; cost = tetrahedra, T10 nodes, nonzeros, CPU seconds, peak resident set of labctl. status counts: the classification (signed order, Phase 23F rules) of the membrane+bending series on the ladder given.",
+ "runs": {
+  "dbox_A": {
+   "design": "box 40x30x3x3",
+   "recipe": {
+    "growth": 1.2,
+    "min": 1.0,
+    "max": 6.0,
+    "flat_axial": 3.0,
+    "flat_plane": 1.5
+   },
+   "levels": {
+    "2": {
+     "elements": 14256,
+     "nodes": 24420,
+     "nonzeros": 5469552,
+     "seconds": 3.779666986083612,
+     "rss_MiB": 336.02734375
+    },
+    "3": {
+     "elements": 43200,
+     "nodes": 68544,
+     "nonzeros": 16023744,
+     "seconds": 20.339604300213978,
+     "rss_MiB": 996.15625
+    },
+    "4": {
+     "elements": 89088,
+     "nodes": 135720,
+     "nonzeros": 32472576,
+     "seconds": 101.04394499701448,
+     "rss_MiB": 1509.0703125
+    }
+   },
+   "ladders": {
+    "[2, 3, 4]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 58,
+      "UNVERIFIED": 5,
+      "HOTSPOT_SENSITIVE": 9
+     },
+     "both_series_converged": 30,
+     "lines": 72
+    }
+   }
+  },
+  "dbox_B": {
+   "design": "box 40x30x3x3",
+   "recipe": {
+    "growth": 1.3,
+    "min": 2.0,
+    "max": 8.0,
+    "flat_axial": 1.5,
+    "flat_plane": 1.0
+   },
+   "levels": {
+    "2": {
+     "elements": 4104,
+     "nodes": 7220,
+     "nonzeros": 1591668,
+     "seconds": 0.5032560019753873,
+     "rss_MiB": 146.359375
+    },
+    "3": {
+     "elements": 12096,
+     "nodes": 19600,
+     "nonzeros": 4524912,
+     "seconds": 2.9753453449811786,
+     "rss_MiB": 339.6015625
+    },
+    "4": {
+     "elements": 23040,
+     "nodes": 35712,
+     "nonzeros": 8456832,
+     "seconds": 7.766716100974008,
+     "rss_MiB": 517.8203125
+    },
+    "6": {
+     "elements": 68040,
+     "nodes": 100620,
+     "nonzeros": 24486300,
+     "seconds": 98.247075001942,
+     "rss_MiB": 1371.44921875
+    }
+   },
+   "ladders": {
+    "[2, 3, 4]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 46,
+      "HOTSPOT_SENSITIVE": 14,
+      "UNVERIFIED": 7,
+      "SINGULARITY_SUSPECTED": 5
+     },
+     "both_series_converged": 39,
+     "lines": 72
+    },
+    "[3, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "HOTSPOT_SENSITIVE": 15,
+      "UNVERIFIED": 23,
+      "CONVERGED": 32,
+      "SINGULARITY_SUSPECTED": 2
+     },
+     "both_series_converged": 26,
+     "lines": 72
+    },
+    "[2, 3, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "HOTSPOT_SENSITIVE": 15,
+      "UNVERIFIED": 24,
+      "CONVERGED": 32,
+      "SINGULARITY_SUSPECTED": 1
+     },
+     "both_series_converged": 26,
+     "lines": 72
+    },
+    "[2, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 63,
+      "HOTSPOT_SENSITIVE": 5,
+      "UNVERIFIED": 4
+     },
+     "both_series_converged": 43,
+     "lines": 72
+    }
+   }
+  },
+  "dbox_C": {
+   "design": "box 40x30x3x3",
+   "recipe": {
+    "growth": 1.25,
+    "min": 1.5,
+    "max": 8.0,
+    "flat_axial": 2.0,
+    "flat_plane": 1.0
+   },
+   "levels": {
+    "2": {
+     "elements": 6336,
+     "nodes": 11000,
+     "nonzeros": 2444112,
+     "seconds": 1.081483834888786,
+     "rss_MiB": 199.94921875
+    },
+    "3": {
+     "elements": 18432,
+     "nodes": 29568,
+     "nonzeros": 6867072,
+     "seconds": 5.802077905042097,
+     "rss_MiB": 445.984375
+    },
+    "4": {
+     "elements": 39360,
+     "nodes": 60516,
+     "nonzeros": 14399856,
+     "seconds": 18.268215765012428,
+     "rss_MiB": 898.35546875
+    },
+    "6": {
+     "elements": 108864,
+     "nodes": 160056,
+     "nonzeros": 39086064,
+     "seconds": 149.65411088778637,
+     "rss_MiB": 1607.76171875
+    },
+    "8": {
+     "elements": 231552,
+     "nodes": 332588,
+     "nonzeros": 82336032,
+     "seconds": 372.06651240214705,
+     "rss_MiB": 2177.77734375
+    }
+   },
+   "ladders": {
+    "[2, 3, 4]": {
+     "membrane_bending_status_counts": {
+      "UNVERIFIED": 32,
+      "CONVERGED": 33,
+      "HOTSPOT_SENSITIVE": 6,
+      "SINGULARITY_SUSPECTED": 1
+     },
+     "both_series_converged": 29,
+     "lines": 72
+    },
+    "[3, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 61,
+      "UNVERIFIED": 8,
+      "HOTSPOT_SENSITIVE": 3
+     },
+     "both_series_converged": 54,
+     "lines": 72
+    },
+    "[2, 3, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 61,
+      "UNVERIFIED": 8,
+      "HOTSPOT_SENSITIVE": 3
+     },
+     "both_series_converged": 54,
+     "lines": 72
+    },
+    "[2, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "UNVERIFIED": 10,
+      "CONVERGED": 60,
+      "SINGULARITY_SUSPECTED": 1,
+      "HOTSPOT_SENSITIVE": 1
+     },
+     "both_series_converged": 39,
+     "lines": 72
+    },
+    "[2, 4, 8]": {
+     "membrane_bending_status_counts": {
+      "SINGULARITY_SUSPECTED": 8,
+      "CONVERGED": 44,
+      "HOTSPOT_SENSITIVE": 12,
+      "UNVERIFIED": 8
+     },
+     "both_series_converged": 29,
+     "lines": 72
+    },
+    "[4, 6, 8]": {
+     "membrane_bending_status_counts": {
+      "UNVERIFIED": 51,
+      "HOTSPOT_SENSITIVE": 1,
+      "CONVERGED": 20
+     },
+     "both_series_converged": 12,
+     "lines": 72
+    },
+    "[2, 3, 4, 6, 8]": {
+     "membrane_bending_status_counts": {
+      "UNVERIFIED": 51,
+      "HOTSPOT_SENSITIVE": 1,
+      "CONVERGED": 20
+     },
+     "both_series_converged": 12,
+     "lines": 72
+    }
+   }
+  },
+  "dbox_D": {
+   "design": "box 40x30x3x3",
+   "recipe": {
+    "growth": 1.3,
+    "min": 1.0,
+    "max": 8.0,
+    "flat_axial": 1.5,
+    "flat_plane": 1.0
+   },
+   "levels": {
+    "2": {
+     "elements": 10080,
+     "nodes": 17360,
+     "nonzeros": 3875760,
+     "seconds": 2.110806655138731,
+     "rss_MiB": 299.79296875
+    },
+    "3": {
+     "elements": 28728,
+     "nodes": 45752,
+     "nonzeros": 10671768,
+     "seconds": 10.728964999085292,
+     "rss_MiB": 660.8046875
+    },
+    "4": {
+     "elements": 57600,
+     "nodes": 88128,
+     "nonzeros": 21031488,
+     "seconds": 70.10613535204902,
+     "rss_MiB": 1322.015625
+    }
+   },
+   "ladders": {
+    "[2, 3, 4]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 46,
+      "UNVERIFIED": 23,
+      "HOTSPOT_SENSITIVE": 3
+     },
+     "both_series_converged": 24,
+     "lines": 72
+    }
+   }
+  },
+  "dbox_E": {
+   "design": "box 40x30x3x3",
+   "recipe": {
+    "growth": 1.2,
+    "min": 1.5,
+    "max": 8.0,
+    "flat_axial": 2.0,
+    "flat_plane": 1.0
+   },
+   "levels": {
+    "2": {
+     "elements": 6912,
+     "nodes": 12000,
+     "nonzeros": 2666304,
+     "seconds": 1.2233242969959974,
+     "rss_MiB": 230.57421875
+    },
+    "3": {
+     "elements": 20196,
+     "nodes": 32340,
+     "nonzeros": 7518852,
+     "seconds": 6.688398500904441,
+     "rss_MiB": 475.1640625
+    },
+    "4": {
+     "elements": 43344,
+     "nodes": 66564,
+     "nonzeros": 15849972,
+     "seconds": 20.860183289041743,
+     "rss_MiB": 997.23046875
+    },
+    "5": {
+     "elements": 73500,
+     "nodes": 109956,
+     "nonzeros": 26581716,
+     "seconds": 96.60792706208304,
+     "rss_MiB": 1368.4921875
+    },
+    "6": {
+     "elements": 119016,
+     "nodes": 174876,
+     "nonzeros": 42720588,
+     "seconds": 161.60195373604074,
+     "rss_MiB": 1667.16796875
+    },
+    "7": {
+     "elements": 180180,
+     "nodes": 261300,
+     "nonzeros": 64324260,
+     "seconds": 268.4003206300549,
+     "rss_MiB": 1983.625
+    },
+    "8": {
+     "elements": 241920,
+     "nodes": 347480,
+     "nonzeros": 86022720,
+     "seconds": 391.05995278107,
+     "rss_MiB": 2437.7265625
+    }
+   },
+   "ladders": {
+    "[2, 3, 4]": {
+     "membrane_bending_status_counts": {
+      "UNVERIFIED": 28,
+      "CONVERGED": 36,
+      "HOTSPOT_SENSITIVE": 8
+     },
+     "both_series_converged": 26,
+     "lines": 72
+    },
+    "[3, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 62,
+      "UNVERIFIED": 9,
+      "HOTSPOT_SENSITIVE": 1
+     },
+     "both_series_converged": 58,
+     "lines": 72
+    },
+    "[2, 3, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 62,
+      "UNVERIFIED": 9,
+      "HOTSPOT_SENSITIVE": 1
+     },
+     "both_series_converged": 58,
+     "lines": 72
+    },
+    "[2, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "UNVERIFIED": 12,
+      "CONVERGED": 54,
+      "HOTSPOT_SENSITIVE": 6
+     },
+     "both_series_converged": 44,
+     "lines": 72
+    },
+    "[4, 5, 6, 7]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 69,
+      "UNVERIFIED": 3
+     },
+     "both_series_converged": 68,
+     "lines": 72
+    },
+    "[2, 4, 8]": {
+     "membrane_bending_status_counts": {
+      "SINGULARITY_SUSPECTED": 4,
+      "UNVERIFIED": 9,
+      "HOTSPOT_SENSITIVE": 10,
+      "CONVERGED": 49
+     },
+     "both_series_converged": 35,
+     "lines": 72
+    },
+    "[4, 6, 8]": {
+     "membrane_bending_status_counts": {
+      "UNVERIFIED": 27,
+      "CONVERGED": 43,
+      "HOTSPOT_SENSITIVE": 1,
+      "SINGULARITY_SUSPECTED": 1
+     },
+     "both_series_converged": 33,
+     "lines": 72
+    },
+    "[2, 3, 4, 6, 8]": {
+     "membrane_bending_status_counts": {
+      "UNVERIFIED": 28,
+      "CONVERGED": 43,
+      "HOTSPOT_SENSITIVE": 1
+     },
+     "both_series_converged": 33,
+     "lines": 72
+    }
+   }
+  },
+  "dbox_F": {
+   "design": "box 40x30x3x3",
+   "recipe": {
+    "growth": 1.25,
+    "min": 1.5,
+    "max": 6.0,
+    "flat_axial": 3.0,
+    "flat_plane": 1.5
+   },
+   "levels": {
+    "2": {
+     "elements": 7488,
+     "nodes": 12960,
+     "nonzeros": 2884896,
+     "seconds": 1.3673024971503764,
+     "rss_MiB": 215.234375
+    },
+    "3": {
+     "elements": 22680,
+     "nodes": 36260,
+     "nonzeros": 8438220,
+     "seconds": 7.955860592890531,
+     "rss_MiB": 536.53125
+    },
+    "4": {
+     "elements": 45408,
+     "nodes": 69660,
+     "nonzeros": 16597656,
+     "seconds": 22.437836283119395,
+     "rss_MiB": 1057.390625
+    },
+    "6": {
+     "elements": 140544,
+     "nodes": 206180,
+     "nonzeros": 50415768,
+     "seconds": 191.11054241796955,
+     "rss_MiB": 1783.83984375
+    }
+   },
+   "ladders": {
+    "[2, 3, 4]": {
+     "membrane_bending_status_counts": {
+      "UNVERIFIED": 27,
+      "CONVERGED": 40,
+      "HOTSPOT_SENSITIVE": 4,
+      "SINGULARITY_SUSPECTED": 1
+     },
+     "both_series_converged": 35,
+     "lines": 72
+    },
+    "[3, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 45,
+      "UNVERIFIED": 20,
+      "HOTSPOT_SENSITIVE": 6,
+      "SINGULARITY_SUSPECTED": 1
+     },
+     "both_series_converged": 37,
+     "lines": 72
+    },
+    "[2, 3, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 45,
+      "UNVERIFIED": 20,
+      "HOTSPOT_SENSITIVE": 6,
+      "SINGULARITY_SUSPECTED": 1
+     },
+     "both_series_converged": 37,
+     "lines": 72
+    },
+    "[2, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "UNVERIFIED": 14,
+      "CONVERGED": 45,
+      "HOTSPOT_SENSITIVE": 13
+     },
+     "both_series_converged": 33,
+     "lines": 72
+    }
+   }
+  },
+  "ibeam_E": {
+   "design": "I-beam 52x70x2.3x2.2",
+   "recipe": {
+    "growth": 1.2,
+    "min": 1.5,
+    "max": 8.0,
+    "flat_axial": 2.0,
+    "flat_plane": 1.0
+   },
+   "levels": {
+    "2": {
+     "elements": 11880,
+     "nodes": 20615,
+     "nonzeros": 4581513,
+     "seconds": 2.3085698899812996,
+     "rss_MiB": 328.65234375
+    },
+    "3": {
+     "elements": 32040,
+     "nodes": 51373,
+     "nonzeros": 11934171,
+     "seconds": 10.957939571002498,
+     "rss_MiB": 684.73828125
+    },
+    "4": {
+     "elements": 67200,
+     "nodes": 103275,
+     "nonzeros": 24580233,
+     "seconds": 108.75167404278181,
+     "rss_MiB": 1392.51953125
+    },
+    "6": {
+     "elements": 177480,
+     "nodes": 261027,
+     "nonzeros": 63729585,
+     "seconds": 361.10235009505413,
+     "rss_MiB": 2023.75
+    }
+   },
+   "ladders": {
+    "[2, 3, 4]": {
+     "membrane_bending_status_counts": {
+      "UNVERIFIED": 33,
+      "CONVERGED": 38,
+      "SINGULARITY_SUSPECTED": 2,
+      "HOTSPOT_SENSITIVE": 17
+     },
+     "both_series_converged": 27,
+     "lines": 90
+    },
+    "[3, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 67,
+      "UNVERIFIED": 14,
+      "SINGULARITY_SUSPECTED": 2,
+      "HOTSPOT_SENSITIVE": 7
+     },
+     "both_series_converged": 56,
+     "lines": 90
+    },
+    "[2, 3, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 67,
+      "UNVERIFIED": 16,
+      "HOTSPOT_SENSITIVE": 7
+     },
+     "both_series_converged": 56,
+     "lines": 90
+    },
+    "[2, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 59,
+      "UNVERIFIED": 16,
+      "SINGULARITY_SUSPECTED": 1,
+      "HOTSPOT_SENSITIVE": 14
+     },
+     "both_series_converged": 46,
+     "lines": 90
+    }
+   }
+  },
+  "dbox_E_load": {
+   "design": "box 40x30x3x3 (load introduction, lateral)",
+   "recipe": {
+    "growth": 1.2,
+    "min": 1.5,
+    "max": 8.0,
+    "flat_axial": 2.0,
+    "flat_plane": 1.0
+   },
+   "levels": {
+    "2": {
+     "elements": 6336,
+     "nodes": 11040,
+     "nonzeros": 2447712,
+     "seconds": 2.1603868110105395,
+     "rss_MiB": 268.42578125
+    },
+    "3": {
+     "elements": 20196,
+     "nodes": 32340,
+     "nonzeros": 7518852,
+     "seconds": 11.820184855954722,
+     "rss_MiB": 574.9296875
+    },
+    "4": {
+     "elements": 43344,
+     "nodes": 66564,
+     "nonzeros": 15849972,
+     "seconds": 33.838308395119384,
+     "rss_MiB": 1176.46484375
+    },
+    "6": {
+     "elements": 119016,
+     "nodes": 174876,
+     "nonzeros": 42720588,
+     "seconds": 488.8225670319516,
+     "rss_MiB": 1666.6015625
+    }
+   },
+   "ladders": {
+    "[2, 3, 4]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 65,
+      "HOTSPOT_SENSITIVE": 2,
+      "UNVERIFIED": 5
+     },
+     "both_series_converged": 64,
+     "lines": 72
+    },
+    "[3, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 64,
+      "UNVERIFIED": 8
+     },
+     "both_series_converged": 63,
+     "lines": 72
+    },
+    "[2, 3, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 64,
+      "UNVERIFIED": 8
+     },
+     "both_series_converged": 63,
+     "lines": 72
+    },
+    "[2, 4, 6]": {
+     "membrane_bending_status_counts": {
+      "CONVERGED": 61,
+      "UNVERIFIED": 10,
+      "HOTSPOT_SENSITIVE": 1
+     },
+     "both_series_converged": 59,
+     "lines": 72
+    }
+   }
+  }
+ },
+ "memory_measurements": {
+  "cuda_box139_support_lateral_sizes_mm": [
+   {
+    "size_mm": 12.0,
+    "elements": 4608,
+    "dofs": 22848,
+    "nodes": 7616,
+    "nonzeros": 1737792,
+    "seconds": 0.6428190369624645,
+    "rss_parent_MiB": 201.56640625,
+    "rss_peak_MiB": 285.32421875
+   },
+   {
+    "size_mm": 6.0,
+    "elements": 36864,
+    "dofs": 164736,
+    "nodes": 54912,
+    "nonzeros": 13305600,
+    "seconds": 24.88578015100211,
+    "rss_parent_MiB": 201.62890625,
+    "rss_peak_MiB": 1003.16015625
+   },
+   {
+    "size_mm": 4.0,
+    "elements": 55296,
+    "dofs": 240768,
+    "nodes": 80256,
+    "nonzeros": 19744128,
+    "seconds": 54.175938626984134,
+    "rss_parent_MiB": 201.23828125,
+    "rss_peak_MiB": 1527.8515625
+   }
+  ],
+  "cpu_box139_support_lateral_sizes_mm": [
+   {
+    "size_mm": 12.0,
+    "elements": 4608,
+    "dofs": 22848,
+    "nodes": 7616,
+    "nonzeros": 1737792,
+    "seconds": 0.771059205988422,
+    "rss_parent_MiB": 83.56640625,
+    "rss_peak_MiB": 145.171875
+   },
+   {
+    "size_mm": 6.0,
+    "elements": 36864,
+    "dofs": 164736,
+    "nodes": 54912,
+    "nonzeros": 13305600,
+    "seconds": 29.376393132843077,
+    "rss_parent_MiB": 83.44921875,
+    "rss_peak_MiB": 728.76171875
+   },
+   {
+    "size_mm": 4.0,
+    "elements": 55296,
+    "dofs": 240768,
+    "nodes": 80256,
+    "nonzeros": 19744128,
+    "seconds": 62.41328044887632,
+    "rss_parent_MiB": 83.59375,
+    "rss_peak_MiB": 1179.7578125
+   }
+  ]
+ }
+}

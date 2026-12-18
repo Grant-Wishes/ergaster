@@ -1,0 +1,9 @@
+family 1 shell/native area 9.6e-05 / 9.6e-05 m2; shell/native Iy 2.888e-09 / 2.944e-09 m4 (dimensional model difference, not transfer error)
+family 2 shell/native area 7.2e-05 / 7.2e-05 m2; shell/native Iy 2.656e-09 / 2.656e-09 m4 (dimensional model difference, not transfer error)
+incompatible I flange gradient fit residual 0.000816496580928 (retained, not certified)
+family 3 shell/native area 7.2e-05 / 7.2e-05 m2; shell/native Iy 2.628e-09 / 2.656e-09 m4 (dimensional model difference, not transfer error)
+Box/I/Channel junction patch fields: translation, rotation, combined, membrane, bending, shear, torsion-like; max error 4.47028007668e-19 m; order error 0 m
+rigid corner mapping error 0 m; strain 6.66133814775e-16; competing-wall difference 4.33680868994e-19 m
+uniform axial Poisson field: competing-wall difference 2.12132034356e-07 m; one-sided jump 8.48528134512e-14 m; exact 2.12132034356e-07 m; JUNCTION_PROJECTED
+flat translation/bending/combined through-thickness kinematics: PASS
+Phase 23 closure diagnostics: PASS (original disagreement retained; compatible corner trace)

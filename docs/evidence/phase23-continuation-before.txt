@@ -1,0 +1,6 @@
+rigid corner mapping error 4.47028007668e-19 m; strain 4.4408920985e-16; competing-wall difference 4.33680868994e-19 m
+wall 1 trace [2.9999999999999997e-05, -1.4999999999999996e-06, -2.2499999999999996e-06] m
+wall 2 trace [3.0000000000000001e-05, -1.6499999999999997e-06, -2.0999999999999998e-06] m
+uniform axial Poisson field: competing-wall difference 2.12132034356e-07 m; one-sided jump 2.12132076782e-07 m; exact 2.12132034356e-07 m; JUNCTION_MAPPING_UNVERIFIED
+flat translation/bending/combined through-thickness kinematics: PASS
+Phase 23 closure diagnostics: PASS (scientific junction counterexample retained)

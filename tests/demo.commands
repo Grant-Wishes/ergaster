@@ -1,0 +1,20 @@
+# labctl acceptance on a blank project; IDs are returned by create.
+entity.create box "Box A"
+entity.create box "Box B"
+entity.rename 1 "Bracket A"
+entity.move 1 -1.25 0 0.5
+entity.reparent 2 1
+entity.delete 2
+undo
+redo
+begin
+entity.rename 1 "Grouped"
+entity.move 1 4 2 1
+commit
+undo
+entity.create box "Persisted child" 1
+entity.move 3 1.7 0 0
+save "build/cli-demo.lab"
+load "build/cli-demo.lab"
+inspect 1
+list

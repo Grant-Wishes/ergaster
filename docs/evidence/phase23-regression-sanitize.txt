@@ -1,0 +1,81 @@
+START sanitize-workflow-build
+PASS sanitize-workflow-build (0.1s)
+START sanitize-agent_protocol
+PASS sanitize-agent_protocol (0.4s)
+START sanitize-agent_schema
+PASS sanitize-agent_schema (0.1s)
+START sanitize-agent_providers
+PASS sanitize-agent_providers (0.9s)
+START sanitize-portable_golden
+PASS sanitize-portable_golden (0.2s)
+START sanitize-thermal_agent
+PASS sanitize-thermal_agent (4.1s)
+START sanitize-structural_agent
+PASS sanitize-structural_agent (0.9s)
+START sanitize-fluid_agent
+PASS sanitize-fluid_agent (12.3s)
+START sanitize-thermal_fem_agent
+PASS sanitize-thermal_fem_agent (0.1s)
+START sanitize-verification_agent
+PASS sanitize-verification_agent (9.3s)
+START sanitize-compute_agent
+PASS sanitize-compute_agent (20.4s)
+START sanitize-nonlinear_agent
+PASS sanitize-nonlinear_agent (11.8s)
+START sanitize-advanced_fluid_agent
+PASS sanitize-advanced_fluid_agent (0.1s)
+START sanitize-fluid_transfer_agent
+PASS sanitize-fluid_transfer_agent (135.0s)
+START sanitize-autodesign
+PASS sanitize-autodesign (3.3s)
+START sanitize-autodesign_campaign
+PASS sanitize-autodesign_campaign (0.5s)
+START sanitize-autodesign_driver
+PASS sanitize-autodesign_driver (920.2s)
+START sanitize-autodesign_pool
+PASS sanitize-autodesign_pool (78.8s)
+START sanitize-reduced_agent
+PASS sanitize-reduced_agent (6.8s)
+START sanitize-fidelity_agent
+PASS sanitize-fidelity_agent (41.7s)
+START sanitize-open_section_agent
+PASS sanitize-open_section_agent (17.9s)
+START sanitize-local_verification
+PASS sanitize-local_verification (0.0s)
+START sanitize-submodel_validation
+PASS sanitize-submodel_validation (0.0s)
+START sanitize-boundary_agent
+PASS sanitize-boundary_agent (42.7s)
+START sanitize-native-dark-foundation
+PASS sanitize-native-dark-foundation (0.8s)
+START sanitize-native-dark-cad-
+PASS sanitize-native-dark-cad- (1.2s)
+START sanitize-native-dark-mechanics-
+PASS sanitize-native-dark-mechanics- (0.8s)
+START sanitize-native-dark-electrical-
+PASS sanitize-native-dark-electrical- (1.1s)
+START sanitize-native-dark-agent-
+PASS sanitize-native-dark-agent- (1.1s)
+START sanitize-native-dark-thermal-
+PASS sanitize-native-dark-thermal- (1.0s)
+START sanitize-native-dark-structural-
+PASS sanitize-native-dark-structural- (17.5s)
+START sanitize-native-dark-fluid-
+PASS sanitize-native-dark-fluid- (3.6s)
+START check_portability
+PASS check_portability (0.0s)
+START verify_vendor
+PASS verify_vendor (0.0s)
+START generate_shaders
+PASS generate_shaders (0.0s)
+START generate_thermal_records
+PASS generate_thermal_records (0.0s)
+START generate_structural_records
+PASS generate_structural_records (0.0s)
+START generate_fluid_records
+PASS generate_fluid_records (0.0s)
+START generate_thermal_fem_records
+PASS generate_thermal_fem_records (0.0s)
+START generate_verification_records
+PASS generate_verification_records (0.0s)
+PASS Current regression matrix; Linux, native macOS not tested

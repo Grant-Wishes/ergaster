@@ -1,0 +1,17 @@
+# the nonlinear path chart and its other views (L4, L5)
+wait 10
+theme light
+click "Study"
+click "Structural"
+click "Strip perfect, arc length, both secondary branches"
+click "Solve FEM"
+wait 30
+click "Result"
+wait 10
+click "Strip perfect, arc length, both secondary branches"
+wait 6
+shot c01-chart
+click "Other views"
+wait 4
+shot c02-other-views
+quit

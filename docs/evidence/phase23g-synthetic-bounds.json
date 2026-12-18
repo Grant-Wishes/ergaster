@@ -1,0 +1,209 @@
+{
+ "series": 24132,
+ "families": {
+  "convergent": 7776,
+  "hump": 2688,
+  "same_sign_D": 512,
+  "slow_order": 480,
+  "noise_beyond_eta": 5760,
+  "h_jitter": 2160,
+  "oscillating:alternating": 864,
+  "oscillating:trend_plus_osc": 864,
+  "oscillating:random_scatter": 864,
+  "oscillating:log_cos": 864,
+  "oscillating:masked_trend": 864,
+  "divergent": 112,
+  "three_levels": 324
+ },
+ "violations": 0,
+ "divergent_with_bound": 0,
+ "by_family": {
+  "convergent": {
+   "no_bound": 6831,
+   "ORDER_OUT_OF_RANGE": 2235,
+   "OSCILLATORY": 1253,
+   "ORDERS_INCOHERENT": 1722,
+   "bound": 945,
+   "BAND_TOO_WIDE": 1621
+  },
+  "hump": {
+   "no_bound": 2632,
+   "ORDER_OUT_OF_RANGE": 850,
+   "OSCILLATORY": 1244,
+   "ORDERS_INCOHERENT": 431,
+   "BAND_TOO_WIDE": 107,
+   "bound": 56
+  },
+  "same_sign_D": {
+   "no_bound": 385,
+   "ORDERS_INCOHERENT": 33,
+   "bound": 127,
+   "BAND_TOO_WIDE": 350,
+   "ORDER_OUT_OF_RANGE": 2
+  },
+  "slow_order": {
+   "no_bound": 420,
+   "ORDER_OUT_OF_RANGE": 144,
+   "ORDERS_INCOHERENT": 106,
+   "BAND_TOO_WIDE": 114,
+   "bound": 60,
+   "OSCILLATORY": 56
+  },
+  "noise_beyond_eta": {
+   "no_bound": 5360,
+   "ORDER_OUT_OF_RANGE": 1859,
+   "OSCILLATORY": 2216,
+   "ORDERS_INCOHERENT": 550,
+   "bound": 400,
+   "BAND_TOO_WIDE": 735
+  },
+  "h_jitter": {
+   "no_bound": 1991,
+   "ORDER_OUT_OF_RANGE": 875,
+   "ORDERS_INCOHERENT": 440,
+   "OSCILLATORY": 472,
+   "BAND_TOO_WIDE": 204,
+   "bound": 169
+  },
+  "oscillating:alternating": {
+   "no_bound": 864,
+   "OSCILLATORY": 864
+  },
+  "oscillating:trend_plus_osc": {
+   "no_bound": 864,
+   "OSCILLATORY": 864
+  },
+  "oscillating:random_scatter": {
+   "no_bound": 864,
+   "OSCILLATORY": 828,
+   "ORDER_OUT_OF_RANGE": 36
+  },
+  "oscillating:log_cos": {
+   "no_bound": 864,
+   "ORDER_OUT_OF_RANGE": 126,
+   "OSCILLATORY": 738
+  },
+  "oscillating:masked_trend": {
+   "no_bound": 822,
+   "OSCILLATORY": 162,
+   "ORDER_OUT_OF_RANGE": 636,
+   "bound": 42,
+   "ORDERS_INCOHERENT": 24
+  },
+  "divergent": {
+   "no_bound": 112,
+   "ORDER_OUT_OF_RANGE": 112
+  },
+  "three_levels": {
+   "no_bound": 324,
+   "TOO_FEW_LEVELS": 324
+  }
+ },
+ "utility_per_ladder": {
+  "layers_2346": [
+   45,
+   972
+  ],
+  "ratio2": [
+   242,
+   972
+  ],
+  "ratio1.5": [
+   100,
+   972
+  ],
+  "layers_4567": [
+   0,
+   972
+  ],
+  "random_a": [
+   159,
+   972
+  ],
+  "random_b": [
+   241,
+   972
+  ],
+  "random_c": [
+   138,
+   972
+  ],
+  "random_d": [
+   20,
+   972
+  ]
+ },
+ "utility_per_p": {
+  "0.3": [
+   127,
+   1296
+  ],
+  "0.5": [
+   152,
+   1296
+  ],
+  "0.65": [
+   180,
+   1296
+  ],
+  "1.0": [
+   174,
+   1296
+  ],
+  "1.5": [
+   171,
+   1296
+  ],
+  "2.0": [
+   141,
+   1296
+  ]
+ },
+ "utility_per_D": {
+  "0.0": [
+   128,
+   864
+  ],
+  "0.1": [
+   174,
+   864
+  ],
+  "-0.1": [
+   81,
+   864
+  ],
+  "0.5": [
+   213,
+   864
+  ],
+  "-0.5": [
+   0,
+   864
+  ],
+  "1.0": [
+   215,
+   864
+  ],
+  "-1.0": [
+   0,
+   864
+  ],
+  "2.0": [
+   123,
+   864
+  ],
+  "-2.0": [
+   11,
+   864
+  ]
+ },
+ "constants": {
+  "P_MIN": 0.3,
+  "P_FORMAL": 2.0,
+  "P_MAX": 3.0,
+  "ORDER_DELTA": 0.5,
+  "FS": 1.25,
+  "ETA": 0.0003,
+  "BAND_LIMIT": 0.25
+ }
+}

@@ -1,0 +1,11 @@
+# circuit and code hosted under the Model chapter, and the way back
+wait 10
+theme light
+shot h01-model
+click "Motor0"
+wait 4
+shot h02-circuit
+click "‹ Shape · Circuit"
+wait 4
+shot h03-back
+quit

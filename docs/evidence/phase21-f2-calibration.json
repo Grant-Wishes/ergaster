@@ -1,0 +1,601 @@
+{
+ "version": 2,
+ "scope": "Shell F2 (family policy mesh) against the finest static shell level of the certification ladder, 2.5 mm; one-sided split-conformal bands, alpha = 0.1",
+ "alpha": 0.1,
+ "reference": "shell 2.5 mm",
+ "datasets": {
+  "calibration": {
+   "file": "docs/evidence/phase20-f2-calibration.json",
+   "digest": "fa72d980c6189b69",
+   "seed": 20,
+   "role": "fit"
+  },
+  "heldout_designs": {
+   "file": "docs/evidence/phase21-holdout-designs.json",
+   "digest": "fdc8f429c744d3dc",
+   "fingerprint": "bd01bec4b1e99f25",
+   "roles": {
+    "generic, near_active, thin_light": "fit",
+    "optimiser": "audit (never fitted)"
+   }
+  },
+  "heldout_measure": {
+   "file": "docs/evidence/phase21-holdout.json",
+   "digest": "0bfb35b2b3f6bee7"
+  }
+ },
+ "families": {
+  "ibeam": {
+   "n_fit": 166,
+   "n_calibration": 46,
+   "n_generic_heldout": 120,
+   "n_audit": 47,
+   "bands": {
+    "disp_v": {
+     "n": 166,
+     "alpha": 0.1,
+     "order_statistic": 151,
+     "higher": 0.0,
+     "lower": 0.00427016,
+     "mean": -0.00214453,
+     "min": -0.011669,
+     "max": 0.000131371,
+     "pessimism": 0.000131371,
+     "optimism": 0.011669,
+     "worse_direction": "higher",
+     "observed_pessimism_max": 0.000131371,
+     "observed_optimism_max": 0.011669
+    },
+    "disp_l": {
+     "n": 166,
+     "alpha": 0.1,
+     "order_statistic": 151,
+     "higher": 0.0,
+     "lower": 0.0136302,
+     "mean": -0.00859893,
+     "min": -0.0160276,
+     "max": 0.0,
+     "pessimism": 0.0,
+     "optimism": 0.0160276,
+     "worse_direction": "higher",
+     "observed_pessimism_max": 0.0,
+     "observed_optimism_max": 0.0160276
+    },
+    "stress_v": {
+     "n": 166,
+     "alpha": 0.1,
+     "order_statistic": 151,
+     "higher": 0.0,
+     "lower": 0.0033606,
+     "mean": -0.00155359,
+     "min": -0.00754694,
+     "max": 0.0,
+     "pessimism": 0.0,
+     "optimism": 0.00754694,
+     "worse_direction": "higher",
+     "observed_pessimism_max": 0.0,
+     "observed_optimism_max": 0.00754694
+    },
+    "stress_l": {
+     "n": 166,
+     "alpha": 0.1,
+     "order_statistic": 151,
+     "higher": 0.0,
+     "lower": 0.133109,
+     "mean": -0.0839519,
+     "min": -0.141543,
+     "max": 0.0,
+     "pessimism": 0.0,
+     "optimism": 0.141543,
+     "worse_direction": "higher",
+     "observed_pessimism_max": 0.0,
+     "observed_optimism_max": 0.141543
+    },
+    "f1": {
+     "n": 166,
+     "alpha": 0.1,
+     "order_statistic": 151,
+     "higher": 0.00722316,
+     "lower": 0.0,
+     "mean": 0.00445852,
+     "min": 0.0,
+     "max": 0.0133366,
+     "pessimism": 0.0,
+     "optimism": 0.0133366,
+     "worse_direction": "lower",
+     "observed_pessimism_max": 0.0,
+     "observed_optimism_max": 0.0133366
+    }
+   },
+   "domain": {
+    "H": [
+     20.0,
+     70.0
+    ],
+    "bf": [
+     15.0,
+     60.0
+    ],
+    "tf": [
+     1.2,
+     6.0
+    ],
+    "tw": [
+     1.2,
+     6.0
+    ],
+    "f2_size_mm": [
+     2.5,
+     10.0
+    ],
+    "size_over_tmin": [
+     0.416667,
+     8.33333
+    ],
+    "web_slenderness": [
+     1.33333,
+     56.3333
+    ],
+    "flange_slenderness": [
+     0.75,
+     24.5
+    ],
+    "t_min": [
+     1.2,
+     6.0
+    ]
+   },
+   "phase20_bands": {
+    "disp_v": {
+     "pessimism": 0.0,
+     "optimism": 0.00476867,
+     "n": 46
+    },
+    "disp_l": {
+     "pessimism": 0.0,
+     "optimism": 0.0146315,
+     "n": 46
+    },
+    "stress_v": {
+     "pessimism": 0.0,
+     "optimism": 0.00289935,
+     "n": 46
+    },
+    "stress_l": {
+     "pessimism": 0.0,
+     "optimism": 0.141131,
+     "n": 46
+    },
+    "f1": {
+     "pessimism": 0.0,
+     "optimism": 0.00772349,
+     "n": 46
+    }
+   },
+   "audit_with_frozen_bands": {
+    "disp_v": {
+     "n": 47,
+     "pessimism_band": 0.000131371,
+     "misses_material": 0,
+     "misses_strict": 0,
+     "coverage": 1.0,
+     "coverage_strict": 1.0,
+     "max_excess_over_band": -0.00136888,
+     "optimism_band": 0.011669,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 0,
+     "signed_min": -0.00505811,
+     "signed_max": -0.00123751,
+     "abs_mean": 0.00297896,
+     "abs_max": 0.00505811
+    },
+    "disp_l": {
+     "n": 47,
+     "pessimism_band": 0.0,
+     "misses_material": 0,
+     "misses_strict": 0,
+     "coverage": 1.0,
+     "coverage_strict": 1.0,
+     "max_excess_over_band": -0.00165718,
+     "optimism_band": 0.0160276,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 0,
+     "signed_min": -0.0147877,
+     "signed_max": -0.00165718,
+     "abs_mean": 0.0127389,
+     "abs_max": 0.0147877
+    },
+    "stress_v": {
+     "n": 47,
+     "pessimism_band": 0.0,
+     "misses_material": 0,
+     "misses_strict": 0,
+     "coverage": 1.0,
+     "coverage_strict": 1.0,
+     "max_excess_over_band": -0.000637154,
+     "optimism_band": 0.00754694,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 0,
+     "signed_min": -0.00484219,
+     "signed_max": -0.000637154,
+     "abs_mean": 0.0021609,
+     "abs_max": 0.00484219
+    },
+    "stress_l": {
+     "n": 47,
+     "pessimism_band": 0.0,
+     "misses_material": 0,
+     "misses_strict": 0,
+     "coverage": 1.0,
+     "coverage_strict": 1.0,
+     "max_excess_over_band": -0.0228438,
+     "optimism_band": 0.141543,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 0,
+     "signed_min": -0.141348,
+     "signed_max": -0.0228438,
+     "abs_mean": 0.124611,
+     "abs_max": 0.141348
+    },
+    "f1": {
+     "n": 47,
+     "pessimism_band": 0.0,
+     "misses_material": 0,
+     "misses_strict": 0,
+     "coverage": 1.0,
+     "coverage_strict": 1.0,
+     "max_excess_over_band": -0.000513358,
+     "optimism_band": 0.0133366,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 0,
+     "signed_min": 0.000513358,
+     "signed_max": 0.0085167,
+     "abs_mean": 0.00673366,
+     "abs_max": 0.0085167
+    },
+    "_decisions": {
+     "rejections": 16,
+     "false_rejections": 0,
+     "binomial_tail": 1.0
+    }
+   },
+   "audit_with_phase20_bands": {
+    "disp_v": {
+     "misses_material": 0,
+     "misses_strict": 0,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 3
+    },
+    "disp_l": {
+     "misses_material": 0,
+     "misses_strict": 0,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 4
+    },
+    "stress_v": {
+     "misses_material": 0,
+     "misses_strict": 0,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 11
+    },
+    "stress_l": {
+     "misses_material": 0,
+     "misses_strict": 0,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 2
+    },
+    "f1": {
+     "misses_material": 0,
+     "misses_strict": 0,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 15
+    },
+    "_decisions": {
+     "rejections": 16,
+     "false_rejections": 0,
+     "binomial_tail": 1.0
+    }
+   },
+   "out_of_range": {
+    "behaviour": "SCREENING_OUT_OF_CALIBRATION_RANGE: no F2 rejection, never PROMOTE_LIKELY, promoted by mass order",
+    "features": [
+     "H",
+     "bf",
+     "f2_size_mm",
+     "flange_slenderness",
+     "size_over_tmin",
+     "t_min",
+     "tf",
+     "tw",
+     "web_slenderness"
+    ]
+   }
+  },
+  "channel": {
+   "n_fit": 166,
+   "n_calibration": 46,
+   "n_generic_heldout": 120,
+   "n_audit": 47,
+   "bands": {
+    "disp_v": {
+     "n": 166,
+     "alpha": 0.1,
+     "order_statistic": 151,
+     "higher": 0.0,
+     "lower": 0.0152227,
+     "mean": -0.00870181,
+     "min": -0.0191903,
+     "max": 0.000121059,
+     "pessimism": 0.000121059,
+     "optimism": 0.0191903,
+     "worse_direction": "higher",
+     "observed_pessimism_max": 0.000121059,
+     "observed_optimism_max": 0.0191903
+    },
+    "disp_l": {
+     "n": 166,
+     "alpha": 0.1,
+     "order_statistic": 151,
+     "higher": 0.0,
+     "lower": 0.00863303,
+     "mean": -0.00507524,
+     "min": -0.0136039,
+     "max": 0.0,
+     "pessimism": 0.0,
+     "optimism": 0.0136039,
+     "worse_direction": "higher",
+     "observed_pessimism_max": 0.0,
+     "observed_optimism_max": 0.0136039
+    },
+    "stress_v": {
+     "n": 166,
+     "alpha": 0.1,
+     "order_statistic": 151,
+     "higher": 0.0,
+     "lower": 0.0812464,
+     "mean": -0.0403208,
+     "min": -0.103785,
+     "max": 0.0451073,
+     "pessimism": 0.0451073,
+     "optimism": 0.103785,
+     "worse_direction": "higher",
+     "observed_pessimism_max": 0.0451073,
+     "observed_optimism_max": 0.103785
+    },
+    "stress_l": {
+     "n": 166,
+     "alpha": 0.1,
+     "order_statistic": 151,
+     "higher": 0.0,
+     "lower": 0.0980001,
+     "mean": -0.0598033,
+     "min": -0.127124,
+     "max": 0.0,
+     "pessimism": 0.0,
+     "optimism": 0.127124,
+     "worse_direction": "higher",
+     "observed_pessimism_max": 0.0,
+     "observed_optimism_max": 0.127124
+    },
+    "f1": {
+     "n": 166,
+     "alpha": 0.1,
+     "order_statistic": 151,
+     "higher": 0.00794607,
+     "lower": 0.0,
+     "mean": 0.00461675,
+     "min": 0.0,
+     "max": 0.00975547,
+     "pessimism": 0.0,
+     "optimism": 0.00975547,
+     "worse_direction": "lower",
+     "observed_pessimism_max": 0.0,
+     "observed_optimism_max": 0.00975547
+    }
+   },
+   "domain": {
+    "H": [
+     20.0,
+     70.0
+    ],
+    "bf": [
+     15.0,
+     60.0
+    ],
+    "tf": [
+     1.2,
+     6.0
+    ],
+    "tw": [
+     1.2,
+     6.0
+    ],
+    "f2_size_mm": [
+     2.5,
+     10.0
+    ],
+    "size_over_tmin": [
+     0.416667,
+     8.33333
+    ],
+    "web_slenderness": [
+     1.33333,
+     56.3333
+    ],
+    "flange_slenderness": [
+     1.5,
+     49.0
+    ],
+    "t_min": [
+     1.2,
+     6.0
+    ]
+   },
+   "phase20_bands": {
+    "disp_v": {
+     "pessimism": 0.000121699,
+     "optimism": 0.0166647,
+     "n": 46
+    },
+    "disp_l": {
+     "pessimism": 0.0,
+     "optimism": 0.00948158,
+     "n": 46
+    },
+    "stress_v": {
+     "pessimism": 0.0451069,
+     "optimism": 0.0883581,
+     "n": 46
+    },
+    "stress_l": {
+     "pessimism": 0.0,
+     "optimism": 0.103386,
+     "n": 46
+    },
+    "f1": {
+     "pessimism": 0.0,
+     "optimism": 0.00803705,
+     "n": 46
+    }
+   },
+   "audit_with_frozen_bands": {
+    "disp_v": {
+     "n": 47,
+     "pessimism_band": 0.000121059,
+     "misses_material": 0,
+     "misses_strict": 0,
+     "coverage": 1.0,
+     "coverage_strict": 1.0,
+     "max_excess_over_band": -0.00587947,
+     "optimism_band": 0.0191903,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 0,
+     "signed_min": -0.0166623,
+     "signed_max": -0.00575841,
+     "abs_mean": 0.0097341,
+     "abs_max": 0.0166623
+    },
+    "disp_l": {
+     "n": 47,
+     "pessimism_band": 0.0,
+     "misses_material": 0,
+     "misses_strict": 0,
+     "coverage": 1.0,
+     "coverage_strict": 1.0,
+     "max_excess_over_band": -0.00463931,
+     "optimism_band": 0.0136039,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 0,
+     "signed_min": -0.00974868,
+     "signed_max": -0.00463931,
+     "abs_mean": 0.00554126,
+     "abs_max": 0.00974868
+    },
+    "stress_v": {
+     "n": 47,
+     "pessimism_band": 0.0451073,
+     "misses_material": 0,
+     "misses_strict": 0,
+     "coverage": 1.0,
+     "coverage_strict": 1.0,
+     "max_excess_over_band": -0.0757006,
+     "optimism_band": 0.103785,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 0,
+     "signed_min": -0.0790419,
+     "signed_max": -0.0305933,
+     "abs_mean": 0.0506048,
+     "abs_max": 0.0790419
+    },
+    "stress_l": {
+     "n": 47,
+     "pessimism_band": 0.0,
+     "misses_material": 0,
+     "misses_strict": 0,
+     "coverage": 1.0,
+     "coverage_strict": 1.0,
+     "max_excess_over_band": -0.0578444,
+     "optimism_band": 0.127124,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 0,
+     "signed_min": -0.105357,
+     "signed_max": -0.0578444,
+     "abs_mean": 0.0671942,
+     "abs_max": 0.105357
+    },
+    "f1": {
+     "n": 47,
+     "pessimism_band": 0.0,
+     "misses_material": 0,
+     "misses_strict": 0,
+     "coverage": 1.0,
+     "coverage_strict": 1.0,
+     "max_excess_over_band": -0.00252901,
+     "optimism_band": 0.00975547,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 0,
+     "signed_min": 0.00252901,
+     "signed_max": 0.0080615,
+     "abs_mean": 0.00430862,
+     "abs_max": 0.0080615
+    },
+    "_decisions": {
+     "rejections": 15,
+     "false_rejections": 0,
+     "binomial_tail": 1.0
+    }
+   },
+   "audit_with_phase20_bands": {
+    "disp_v": {
+     "misses_material": 0,
+     "misses_strict": 0,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 0
+    },
+    "disp_l": {
+     "misses_material": 0,
+     "misses_strict": 0,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 1
+    },
+    "stress_v": {
+     "misses_material": 0,
+     "misses_strict": 0,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 0
+    },
+    "stress_l": {
+     "misses_material": 0,
+     "misses_strict": 0,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 1
+    },
+    "f1": {
+     "misses_material": 0,
+     "misses_strict": 0,
+     "optimism_misses": 0,
+     "optimism_misses_strict": 1
+    },
+    "_decisions": {
+     "rejections": 15,
+     "false_rejections": 0,
+     "binomial_tail": 1.0
+    }
+   },
+   "out_of_range": {
+    "behaviour": "SCREENING_OUT_OF_CALIBRATION_RANGE: no F2 rejection, never PROMOTE_LIKELY, promoted by mass order",
+    "features": [
+     "H",
+     "bf",
+     "f2_size_mm",
+     "flange_slenderness",
+     "size_over_tmin",
+     "t_min",
+     "tf",
+     "tw",
+     "web_slenderness"
+    ]
+   }
+  }
+ }
+}

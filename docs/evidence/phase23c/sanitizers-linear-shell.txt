@@ -1,0 +1,12 @@
+strip element top 315000 bottom -315000 expected 315000 Q -10 0.00226024 M 5.25
+conventions: top 315000 Pa bottom -315000 Pa mid 0 Pa expected +/-315000; M 5.25 N, Q -10 N/m
+constant membrane patch: sigma 1000000 Pa (expected 1e6), recovery indicator 9.3e-10
+PASS verification definition validation and persistence
+raw global peak: POOR trend DIVERGING status SINGULARITY_SUSPECTED origin SUPPORT ratio 1.390
+free-field axial maximum 37.6989 MPa at x=16.25 mm, beam theory there 37.5380 MPa, status CONVERGED
+nominal support stress 40.1767 MPa (beam theory root 40.1476 MPa) status CONVERGED ratio 0.395
+support band maximum: SINGULARITY_SUSPECTED ratio 1.208; support band mean: CONVERGED ratio -0.221 (29.6393 MPa)
+section displacement -0.161536 mm confidence GOOD; strain energy 0.0807429 J confidence GOOD
+evidence roundtrip PASS; 63/63 mutations rejected
+direct nodal tip loading: raw peak status SINGULARITY_SUSPECTED origin LOAD_INTRODUCTION values 101.958 135.423 164.992 MPa
+PASS shell stress semantics, raw vs recovered, singularity-aware verification evidence

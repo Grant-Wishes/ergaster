@@ -1,0 +1,27 @@
+[
+  {
+    "test": "test_nonlinear",
+    "returncode": 0,
+    "seconds": 348.60548294102773
+  },
+  {
+    "test": "test_general",
+    "returncode": 0,
+    "seconds": 0.016165315872058272
+  },
+  {
+    "test": "test_boundary_submodel",
+    "returncode": 0,
+    "seconds": 21.532880265964195
+  },
+  {
+    "test": "test_submodel_transfer",
+    "returncode": 0,
+    "seconds": 1.075162871973589
+  },
+  {
+    "test": "test_shell_offsets",
+    "returncode": 0,
+    "seconds": 4.312441022135317
+  }
+]

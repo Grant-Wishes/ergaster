@@ -1,0 +1,72 @@
+[
+  {
+    "file": "third_party/stb/stb_truetype.h",
+    "source": "https://raw.githubusercontent.com/nothings/stb/2c980bb59875b0d32144a71867fbdebb2f77cd20/stb_truetype.h",
+    "revision": "2c980bb59875b0d32144a71867fbdebb2f77cd20",
+    "bytes": 199192,
+    "sha256": "ecd30b05e0dd4fea3a13c26810dd9e1992dc379049482c393d5a19e6b5090aab"
+  },
+  {
+    "file": "third_party/stb/LICENSE",
+    "source": "https://raw.githubusercontent.com/nothings/stb/2c980bb59875b0d32144a71867fbdebb2f77cd20/LICENSE",
+    "revision": "2c980bb59875b0d32144a71867fbdebb2f77cd20",
+    "bytes": 2510,
+    "sha256": "bebfe904b14301657e4e5d655c811d51fd31b97c455b9cc2d8600d6bac6cff63"
+  },
+  {
+    "file": "assets/fonts/Inter.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/66928797f271fed5ee428544e7229685e2d90127/ofl/inter/Inter%5Bopsz%2Cwght%5D.ttf",
+    "revision": "66928797f271fed5ee428544e7229685e2d90127",
+    "bytes": 876576,
+    "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+  },
+  {
+    "file": "assets/fonts/Inter-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/66928797f271fed5ee428544e7229685e2d90127/ofl/inter/OFL.txt",
+    "revision": "66928797f271fed5ee428544e7229685e2d90127",
+    "bytes": 4377,
+    "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+  },
+  {
+    "file": "assets/fonts/JetBrainsMono-Regular.ttf",
+    "source": "JetBrains Mono 2.305, static TTF (upstream https://github.com/JetBrains/JetBrainsMono, SIL OFL 1.1); copied from the owner's local download, the build downloads nothing",
+    "revision": "2.305",
+    "bytes": 270224,
+    "sha256": "e6fd0d7e91550b3ed2b735d4312474362c4716edc4fc0577a0f61ed782d5aed1"
+  },
+  {
+    "file": "assets/fonts/JetBrainsMono-Medium.ttf",
+    "source": "JetBrains Mono 2.305, static TTF (upstream https://github.com/JetBrains/JetBrainsMono, SIL OFL 1.1); copied from the owner's local download, the build downloads nothing",
+    "revision": "2.305",
+    "bytes": 270316,
+    "sha256": "d16e6dc99672734698d629705f617c79f6eb6040f5113efe3a145204dc988109"
+  },
+  {
+    "file": "assets/fonts/JetBrainsMono-SemiBold.ttf",
+    "source": "JetBrains Mono 2.305, static TTF (upstream https://github.com/JetBrains/JetBrainsMono, SIL OFL 1.1); copied from the owner's local download, the build downloads nothing",
+    "revision": "2.305",
+    "bytes": 273504,
+    "sha256": "12d4b18fe6e1af528e4bea69cb0997aeff22f9e52fccffcf66342dd88aa32ab8"
+  },
+  {
+    "file": "assets/fonts/JetBrainsMono-OFL.txt",
+    "source": "JetBrains Mono 2.305, static TTF (upstream https://github.com/JetBrains/JetBrainsMono, SIL OFL 1.1); copied from the owner's local download, the build downloads nothing",
+    "revision": "2.305",
+    "bytes": 4399,
+    "sha256": "a76abf002c49097d146e86740a3105a5d00450b1592e820a1109a8c5680cd697"
+  },
+  {
+    "file": "assets/fonts/Inter-Medium.ttf",
+    "source": "https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip (extras/ttf/Inter-Medium.ttf), static instance, SIL OFL 1.1",
+    "revision": "v4.1",
+    "bytes": 417300,
+    "sha256": "97ad806f526e41546d46365bb3a393145f75b7b1568913db74549ad8b8dba872"
+  },
+  {
+    "file": "assets/fonts/Inter-SemiBold.ttf",
+    "source": "https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip (extras/ttf/Inter-SemiBold.ttf), static instance, SIL OFL 1.1",
+    "revision": "v4.1",
+    "bytes": 419744,
+    "sha256": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3"
+  }
+]

@@ -1,0 +1,3266 @@
+{
+ "scope": "Phase 21 bounded end-to-end campaign: autodesign.py run --profile bounded --budget 3600 (96 screening evaluations, box/I-beam/channel, every stage)",
+ "settings": {
+  "pop": 8,
+  "gens": 3,
+  "rounds": 1,
+  "refine_pop": 8,
+  "refine_gens": 2,
+  "promote": 6,
+  "calibrate_samples": 6,
+  "verify_k": {
+   "box": 2,
+   "ibeam": 2,
+   "channel": 2
+  },
+  "verify_rounds": 1,
+  "family_floor": 1,
+  "dominance": "certified",
+  "cert_workers": 4,
+  "budget_scale": 1.0,
+  "robust_geometry": 40,
+  "robust_scale": 100,
+  "robust_k": 1,
+  "robust_rounds": 1,
+  "robust_target": 0.99,
+  "buckling_order_margin": 1.25,
+  "robust_search": "always",
+  "trap_pop": 8,
+  "trap_gens": 2,
+  "audit_rejections": 8,
+  "audit_stress_refine": 0,
+  "bands": "/data/lab/docs/evidence/phase21-f2-calibration.json"
+ },
+ "A": {
+  "description": "interrupted by kill -9 in the verification stage after 12.5 min and resumed",
+  "invocations": [
+   {
+    "pid": 951009,
+    "status": "killed",
+    "orphans_reaped": 0,
+    "store": null,
+    "certifications": null
+   },
+   {
+    "pid": 952628,
+    "status": "completed",
+    "orphans_reaped": 3,
+    "store": {
+     "hits": 37,
+     "misses": 28,
+     "censored_reused": 0,
+     "censored_retried": 0,
+     "stored": 28
+    },
+    "certifications": {
+     "reused": 2,
+     "run": 5
+    }
+   }
+  ],
+  "invocation_seconds": [
+   751.5370783805847,
+   1933.0796554088593
+  ],
+  "wall_seconds": 2684.616733789444,
+  "stage_seconds": {
+   "ladder": 0.0,
+   "calibrate": 0.0,
+   "search-box": 37.9,
+   "search-ibeam": 53.8,
+   "search-channel": 30.0,
+   "verify-box": 1126.9,
+   "verify-ibeam": 529.8,
+   "verify-channel": 1027.9,
+   "audit": 61.6,
+   "trap": 28.2,
+   "robust": 607.1,
+   "search-box-robust": 39.8,
+   "verify-box-robust": 530.0,
+   "commit": 107.1
+  },
+  "totals": {
+   "generated": 96,
+   "unique_candidates": 84,
+   "rejected_at_screening": 30,
+   "promoted_to_F3": 14,
+   "feasible_at_F3": 14,
+   "refined_shell_solves": 19,
+   "certification_attempts": 5,
+   "certified": 5,
+   "infeasible": 0,
+   "unverified": 0,
+   "buckling_verifications": 10,
+   "t10_selective": 2,
+   "t10_in_chain": 2,
+   "certified_unique": 6,
+   "censored_attempts": {
+    "TIMEOUT": 0,
+    "SOLVER_FAILED": 0,
+    "MODEL_INVALID": 0
+   },
+   "screening_censored": 0,
+   "robust_evaluations": 4,
+   "timeouts": 0,
+   "solver_failures": 0
+  },
+  "families": {
+   "box": {
+    "generated": 32,
+    "unique_candidates": 29,
+    "status_counts": {
+     "SCREENED": 25,
+     "CERTIFIED": 2,
+     "INFEASIBLE": 2
+    },
+    "f2_screening_decisions": {},
+    "rejected_at_screening": 0,
+    "promoted_to_F3": 6,
+    "feasible_at_F3": 6,
+    "refined_shell_solves": 8,
+    "certification_attempts": 2,
+    "certified": 2,
+    "infeasible": 0,
+    "unverified": 0,
+    "censored_attempts": {},
+    "buckling_verifications": 4,
+    "t10_selective": 0,
+    "t10_in_chain": 2,
+    "certified_total": 3,
+    "best_certified_mass_kg": 0.18395866456559345,
+    "best_certified": "box-43fe20a7",
+    "best_certified_nominal_verification": "box-71b24d47"
+   },
+   "ibeam": {
+    "generated": 32,
+    "unique_candidates": 28,
+    "status_counts": {
+     "SCREENED": 18,
+     "INFEASIBLE": 8,
+     "CERTIFIED": 2
+    },
+    "f2_screening_decisions": {
+     "PROMOTE_LIKELY": 20,
+     "REJECT_F2": 8
+    },
+    "rejected_at_screening": 8,
+    "promoted_to_F3": 6,
+    "feasible_at_F3": 6,
+    "refined_shell_solves": 8,
+    "certification_attempts": 2,
+    "certified": 2,
+    "infeasible": 0,
+    "unverified": 0,
+    "censored_attempts": {},
+    "buckling_verifications": 4,
+    "t10_selective": 1,
+    "t10_in_chain": 0,
+    "certified_total": 2,
+    "best_certified_mass_kg": 0.2301075258293111,
+    "best_certified": "ibeam-80e8f024",
+    "best_certified_nominal_verification": "ibeam-80e8f024"
+   },
+   "channel": {
+    "generated": 32,
+    "unique_candidates": 27,
+    "status_counts": {
+     "INFEASIBLE": 22,
+     "SCREENED": 4,
+     "CERTIFIED": 1
+    },
+    "f2_screening_decisions": {
+     "REJECT_F2": 22,
+     "PROMOTE_LIKELY": 5
+    },
+    "rejected_at_screening": 22,
+    "promoted_to_F3": 2,
+    "feasible_at_F3": 2,
+    "refined_shell_solves": 3,
+    "certification_attempts": 1,
+    "certified": 1,
+    "infeasible": 0,
+    "unverified": 0,
+    "censored_attempts": {},
+    "buckling_verifications": 2,
+    "t10_selective": 1,
+    "t10_in_chain": 0,
+    "certified_total": 1,
+    "best_certified_mass_kg": 0.3564402418635436,
+    "best_certified": "channel-52664dc3",
+    "best_certified_nominal_verification": "channel-52664dc3"
+   }
+  },
+  "fronts": {
+   "certified": [
+    "box-71b24d47",
+    "box-6a07051d",
+    "ibeam-ad2a7da7",
+    "channel-52664dc3"
+   ],
+   "exploratory": [
+    "box-4421e788",
+    "box-71b24d47",
+    "box-6a07051d",
+    "box-f0a54fef",
+    "box-791bc201",
+    "box-a2c65a38",
+    "box-6721369e",
+    "box-4de0025c",
+    "box-c372ca5d",
+    "ibeam-ad2a7da7",
+    "box-42e3c1d2",
+    "channel-52664dc3",
+    "box-b4f9eae4",
+    "box-3686701b",
+    "box-314e2917",
+    "ibeam-52cc3e84",
+    "ibeam-c694d68f",
+    "ibeam-cdf3f397",
+    "ibeam-a098ebc5",
+    "ibeam-83bf3f18",
+    "ibeam-19d34e30",
+    "ibeam-49370ac1",
+    "ibeam-be22692f"
+   ]
+  },
+  "overall_best": {
+   "family": "box",
+   "id": "box-43fe20a7",
+   "mass_kg": 0.18395866456559345
+  },
+  "budget": {
+   "studies": 65,
+   "decisions": {
+    "CACHED": 37,
+    "RUN": 20,
+    "EXTENDED": 8
+   },
+   "timeouts": 0,
+   "mispredicted": 0,
+   "scale": 1.0,
+   "backend": "cuda",
+   "model_version": 1,
+   "extensions": [
+    {
+     "candidate": "box-71b24d47",
+     "study": "buckling_vertical",
+     "decision": "EXTENDED",
+     "granted_s": 1800.0,
+     "seconds": 308.33793557598256,
+     "outcome": "COMPLETED",
+     "reason": "predicted 937 s (up to 1874 s) exceeds the normal budget 900 s; granted 1800 s of at most 1800 s"
+    },
+    {
+     "candidate": "channel-52664dc3",
+     "study": "buckling_vertical",
+     "decision": "EXTENDED",
+     "granted_s": 1671.9635459897286,
+     "seconds": 453.06020701210946,
+     "outcome": "COMPLETED",
+     "reason": "predicted 760 s (up to 1520 s) exceeds the normal budget 900 s; granted 1672 s of at most 2400 s"
+    },
+    {
+     "candidate": "box-71b24d47",
+     "study": "buckling_lateral",
+     "decision": "EXTENDED",
+     "granted_s": 1800.0,
+     "seconds": 215.42688840301707,
+     "outcome": "COMPLETED",
+     "reason": "predicted 937 s (up to 1874 s) exceeds the normal budget 900 s; granted 1800 s of at most 1800 s"
+    },
+    {
+     "candidate": "box-6a07051d",
+     "study": "buckling_vertical",
+     "decision": "EXTENDED",
+     "granted_s": 1800.0,
+     "seconds": 320.4264872530475,
+     "outcome": "COMPLETED",
+     "reason": "predicted 935 s (up to 1869 s) exceeds the normal budget 900 s; granted 1800 s of at most 1800 s"
+    },
+    {
+     "candidate": "channel-52664dc3",
+     "study": "buckling_lateral",
+     "decision": "EXTENDED",
+     "granted_s": 1671.9635459897286,
+     "seconds": 530.8418207610957,
+     "outcome": "COMPLETED",
+     "reason": "predicted 760 s (up to 1520 s) exceeds the normal budget 900 s; granted 1672 s of at most 2400 s"
+    },
+    {
+     "candidate": "box-6a07051d",
+     "study": "buckling_lateral",
+     "decision": "EXTENDED",
+     "granted_s": 1800.0,
+     "seconds": 226.40129574993625,
+     "outcome": "COMPLETED",
+     "reason": "predicted 935 s (up to 1869 s) exceeds the normal budget 900 s; granted 1800 s of at most 1800 s"
+    },
+    {
+     "candidate": "box-43fe20a7",
+     "study": "buckling_vertical",
+     "decision": "EXTENDED",
+     "granted_s": 1800.0,
+     "seconds": 284.517584746005,
+     "outcome": "COMPLETED",
+     "reason": "predicted 922 s (up to 1845 s) exceeds the normal budget 900 s; granted 1800 s of at most 1800 s"
+    },
+    {
+     "candidate": "box-43fe20a7",
+     "study": "buckling_lateral",
+     "decision": "EXTENDED",
+     "granted_s": 1676.232972519938,
+     "seconds": 191.5533241610974,
+     "outcome": "COMPLETED",
+     "reason": "predicted 922 s (up to 1845 s) exceeds the normal budget 900 s; granted 1800 s of at most 1800 s"
+    }
+   ]
+  },
+  "store": {
+   "hits": 37,
+   "misses": 28,
+   "censored_reused": 0,
+   "censored_retried": 0,
+   "stored": 28
+  },
+  "gpu": {
+   "limit": 2,
+   "max_concurrent": 2,
+   "acquisitions": 556,
+   "wait_total_s": 1600.0395173793659,
+   "wait_max_s": 308.2016148790717,
+   "hold_total_s": 2956.359920040937,
+   "utilisation": 0.7646761750850529,
+   "limit_respected": true,
+   "currently_held": 0
+  },
+  "guard": {
+   "alpha": 0.1,
+   "level": 0.05,
+   "min_checks": 10,
+   "status": {
+    "promoted": {
+     "checks": 0,
+     "misses": 0,
+     "binomial_tail": 1.0,
+     "tripped": false
+    },
+    "rejected": {
+     "checks": 0,
+     "misses": 0,
+     "binomial_tail": 1.0,
+     "tripped": false
+    }
+   },
+   "rejection_enabled": true,
+   "events": []
+  },
+  "performance": {
+   "evaluations": {
+    "F1": {
+     "n": 47,
+     "mean_s": 0.008386553086815997,
+     "median_s": 0.008404273074120283,
+     "max_s": 0.022642104886472225,
+     "per_minute_per_worker": 7154.309926723346
+    },
+    "F2": {
+     "n": 85,
+     "mean_s": 0.1535399414927644,
+     "median_s": 0.14432059600949287,
+     "max_s": 0.4097350479569286,
+     "per_minute_per_worker": 390.77779642652473
+    },
+    "F2+modal": {
+     "n": 157,
+     "mean_s": 2.434734604422264,
+     "median_s": 2.212771270889789,
+     "max_s": 5.472005442017689,
+     "per_minute_per_worker": 24.643343012014792
+    },
+    "F3": {
+     "n": 11,
+     "mean_s": 0.6192292062862014,
+     "median_s": 0.7683801548555493,
+     "max_s": 0.876702148001641,
+     "per_minute_per_worker": 96.89465450095165
+    },
+    "F3+modal": {
+     "n": 26,
+     "mean_s": 24.875266036672446,
+     "median_s": 29.24922016612254,
+     "max_s": 43.98375077894889,
+     "per_minute_per_worker": 2.412034504939356
+    },
+    "F4": {
+     "n": 1,
+     "mean_s": 5.607778090052307,
+     "median_s": 5.607778090052307,
+     "max_s": 5.607778090052307,
+     "per_minute_per_worker": 10.699424805420636
+    },
+    "REF+modal": {
+     "n": 16,
+     "mean_s": 20.09794711547147,
+     "median_s": 16.9607908121543,
+     "max_s": 44.36670364998281,
+     "per_minute_per_worker": 2.985379534301381
+    },
+    "T4": {
+     "n": 24,
+     "mean_s": 3.8371416475856677,
+     "median_s": 1.272411371115595,
+     "max_s": 9.836916113039479,
+     "per_minute_per_worker": 15.63663932963018
+    }
+   },
+   "certification_pool": {
+    "workers": 4,
+    "certifications_run": 0,
+    "certifications_reused": 0,
+    "study_seconds": 3147.163398436038
+   },
+   "studies": {
+    "static": {
+     "n": 18,
+     "mean_s": 30.801841798872275
+    },
+    "modal": {
+     "n": 2,
+     "mean_s": 31.082351197022945
+    },
+    "buckling": {
+     "n": 8,
+     "mean_s": 316.3206929577864
+    }
+   }
+  },
+  "finalists": [
+   {
+    "id": "box-71b24d47",
+    "name": "box H48.0 W36.9 tf1.94 tw1.51",
+    "family": "box",
+    "role": "family winner",
+    "design_mm": {
+     "H": 48.01693442980908,
+     "W": 36.89628414880779,
+     "tf": 1.9351694644438202,
+     "tw": 1.5090603179692412
+    },
+    "mass_kg": 0.18632759113812863,
+    "class": "CERTIFIED",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome": "FEASIBLE",
+    "stages": [
+     "screen:nominal0",
+     "promoted:F3",
+     "certified:FEASIBLE"
+    ],
+    "fidelities": {
+     "screening": "F1",
+     "beam_role": "SCREEN",
+     "promotion": "F3 shell 5 mm",
+     "certification": "shell ladders (displacement/stress 10-2.5 mm; tracked modal; tracked buckling 4 levels)",
+     "t10": "in the chain"
+    },
+    "backend": {
+     "requested": "auto",
+     "F3_solves": [
+      "CPU",
+      "CPU"
+     ]
+    },
+    "evidence": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "fine": 0.0008468766267735333,
+      "conservative": 0.0008496606752600745
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 62771649.73992105,
+      "conservative": 62899741.16700778,
+      "stress_status": "CONVERGED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 80667000.40578148,
+      "conservative": 80936053.17554542,
+      "stress_status": "CONVERGED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "fine": 617.2487968015727,
+      "conservative": 615.449514533106,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 18.217343178230283,
+      "conservative": 17.804547100655906,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 6.890596498373588,
+      "conservative": 6.772780956395049,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "t10": {
+      "status": "PASS"
+     }
+    },
+    "open_gates": {},
+    "selective_t10": null,
+    "budget": [
+     {
+      "study": "buckling_vertical",
+      "decision": "EXTENDED",
+      "granted_s": 1800.0,
+      "seconds": 308.33793557598256,
+      "outcome": "COMPLETED"
+     },
+     {
+      "study": "buckling_lateral",
+      "decision": "EXTENDED",
+      "granted_s": 1800.0,
+      "seconds": 215.42688840301707,
+      "outcome": "COMPLETED"
+     }
+    ],
+    "explanation": [],
+    "failure_reason": null,
+    "robustness": {
+     "status": "ROBUST_DEMONSTRATED",
+     "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.500; model estimate of the reliability under the stated E/density/load scatter 1.0000",
+     "seed": "20261015-box-nominal"
+    }
+   },
+   {
+    "id": "box-6a07051d",
+    "name": "box H48.0 W36.8 tf1.99 tw1.51",
+    "family": "box",
+    "role": "certification attempt",
+    "design_mm": {
+     "H": 48.01693442980908,
+     "W": 36.750522909076594,
+     "tf": 1.9941067276630686,
+     "tw": 1.5090603179692412
+    },
+    "mass_kg": 0.18863072187973776,
+    "class": "CERTIFIED",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome": "FEASIBLE",
+    "stages": [
+     "screen:nominal0",
+     "promoted:F3",
+     "certified:FEASIBLE"
+    ],
+    "fidelities": {
+     "screening": "F1",
+     "beam_role": "SCREEN",
+     "promotion": "F3 shell 5 mm",
+     "certification": "shell ladders (displacement/stress 10-2.5 mm; tracked modal; tracked buckling 4 levels)",
+     "t10": "in the chain"
+    },
+    "backend": {
+     "requested": "auto",
+     "F3_solves": [
+      "CPU",
+      "CPU"
+     ]
+    },
+    "evidence": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "fine": 0.0008341645507436659,
+      "conservative": 0.0008368702460139075
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 61776876.87705066,
+      "conservative": 61899691.316254444,
+      "stress_status": "CONVERGED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 80528194.3595222,
+      "conservative": 80804659.60194422,
+      "stress_status": "CONVERGED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "fine": 613.6356576676466,
+      "conservative": 611.8316770070436,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 19.508988705594607,
+      "conservative": 19.067138980292018,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 6.977462156930895,
+      "conservative": 6.8574676401944386,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "t10": {
+      "status": "PASS"
+     }
+    },
+    "open_gates": {},
+    "selective_t10": null,
+    "budget": [
+     {
+      "study": "buckling_vertical",
+      "decision": "EXTENDED",
+      "granted_s": 1800.0,
+      "seconds": 320.4264872530475,
+      "outcome": "COMPLETED"
+     },
+     {
+      "study": "buckling_lateral",
+      "decision": "EXTENDED",
+      "granted_s": 1800.0,
+      "seconds": 226.40129574993625,
+      "outcome": "COMPLETED"
+     }
+    ],
+    "explanation": [],
+    "failure_reason": null
+   },
+   {
+    "id": "box-43fe20a7",
+    "name": "box H46.8 W36.9 tf1.94 tw1.51",
+    "family": "box",
+    "role": "tightened-limit attempt",
+    "design_mm": {
+     "H": 46.75205187646823,
+     "W": 36.89628414880779,
+     "tf": 1.9351694644438202,
+     "tw": 1.512652143795471
+    },
+    "mass_kg": 0.18395866456559345,
+    "class": null,
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome": "FEASIBLE",
+    "stages": [],
+    "fidelities": {
+     "screening": "F1",
+     "beam_role": "SCREEN",
+     "promotion": "F3 shell 5 mm",
+     "certification": "shell ladders (displacement/stress 10-2.5 mm; tracked modal; tracked buckling 4 levels)",
+     "t10": "in the chain"
+    },
+    "backend": {
+     "requested": "auto",
+     "F3_solves": [
+      "CPU",
+      "CPU"
+     ]
+    },
+    "evidence": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.0017147895285450914,
+      "fine": 0.0008984292125898772,
+      "conservative": 0.0009015653918012009
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 65005869.66612063,
+      "conservative": 65142955.96861937,
+      "stress_status": "CONVERGED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 82200467.22443613,
+      "conservative": 82440894.83054297,
+      "stress_status": "CONVERGED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 415.50707588641524,
+      "fine": 616.5061913482791,
+      "conservative": 614.6285032389719,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 17.684101765568812,
+      "conservative": 17.279347786029135,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 7.1209815883046685,
+      "conservative": 6.989631130591611,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "t10": {
+      "status": "PASS"
+     }
+    },
+    "open_gates": {},
+    "selective_t10": null,
+    "budget": [
+     {
+      "study": "buckling_vertical",
+      "decision": "EXTENDED",
+      "granted_s": 1800.0,
+      "seconds": 284.517584746005,
+      "outcome": "COMPLETED"
+     },
+     {
+      "study": "buckling_lateral",
+      "decision": "EXTENDED",
+      "granted_s": 1676.232972519938,
+      "seconds": 191.5533241610974,
+      "outcome": "COMPLETED"
+     }
+    ],
+    "explanation": [],
+    "failure_reason": null,
+    "robustness": {
+     "status": "ROBUST_DEMONSTRATED",
+     "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.493; model estimate of the reliability under the stated E/density/load scatter 1.0000",
+     "source": "winner of the tightened-limit search and verification",
+     "seed": "20261015-box-robust"
+    },
+    "commit": {
+     "project": "tmp/phase21/campaign-a/final/box-43fe20a7-robust.lab",
+     "committed_revision": "3",
+     "saved_revision": "3",
+     "reopen_consistent": false,
+     "baseline_untouched": true,
+     "audited_actions": 31,
+     "label": "robust"
+    }
+   },
+   {
+    "id": "ibeam-80e8f024",
+    "name": "ibeam H41.3 bf39.2 tf3.00 tw3.00",
+    "family": "ibeam",
+    "role": "family winner",
+    "design_mm": {
+     "H": 41.30627564880428,
+     "bf": 39.1635352198722,
+     "tf": 3.0,
+     "tw": 3.0
+    },
+    "mass_kg": 0.2301075258293111,
+    "class": "CERTIFIED",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome": "FEASIBLE",
+    "stages": [
+     "screen:nominal0",
+     "screen:nominal0",
+     "promoted:F3",
+     "promoted:F3",
+     "certified:FEASIBLE",
+     "certified:FEASIBLE"
+    ],
+    "fidelities": {
+     "screening": "F2",
+     "beam_role": "ADVISORY",
+     "promotion": "F3 shell 5 mm",
+     "certification": "shell ladders (displacement/stress 10-2.5 mm; tracked modal; tracked buckling 4 levels)",
+     "t10": "selective"
+    },
+    "backend": {
+     "requested": "auto",
+     "F3_solves": [
+      "CPU",
+      "CPU"
+     ]
+    },
+    "evidence": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "fine": 0.0008405561905069127,
+      "conservative": 0.0008429549800915235
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 53296272.77104541,
+      "conservative": 53390376.1871777,
+      "stress_status": "CONVERGED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 152566307.24640504,
+      "conservative": 174517126.1186963,
+      "stress_status": "HOTSPOT_SENSITIVE",
+      "evidence_strength": "HOTSPOT_BOUNDED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "fine": 413.56236322971904,
+      "conservative": 410.6788576221054,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 31.366555997169254,
+      "conservative": 29.93083889551343,
+      "mode_status": "TRACKED_CLUSTER",
+      "binding": "tracked"
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 14.494090376251542,
+      "conservative": 14.269429026405728,
+      "mode_status": "TRACKED_CLUSTER",
+      "binding": "tracked"
+     },
+     "t10": {
+      "status": "NOT_REQUIRED"
+     }
+    },
+    "open_gates": {},
+    "selective_t10": "PASS",
+    "budget": [
+     {
+      "study": "buckling_vertical",
+      "decision": "EXTENDED",
+      "granted_s": 1475.502800252863,
+      "seconds": 338.48320135101676,
+      "outcome": "COMPLETED"
+     },
+     {
+      "study": "buckling_lateral",
+      "decision": "EXTENDED",
+      "granted_s": 1475.502800252863,
+      "seconds": 180.34386875317432,
+      "outcome": "COMPLETED"
+     }
+    ],
+    "explanation": [
+     "beam: advisory for this family (no warping torsion, no shear-centre kinematics): a Beam/Shell disagreement is not a failure"
+    ],
+    "failure_reason": null,
+    "robustness": {
+     "status": "ROBUST_NOT_DEMONSTRATED",
+     "statement": "26 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.508 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin -0.063; model estimate of the reliability under the stated E/density/load scatter 0.5952",
+     "seed": "20261015-ibeam-nominal"
+    }
+   },
+   {
+    "id": "ibeam-ad2a7da7",
+    "name": "ibeam H39.2 bf38.4 tf4.05 tw4.16",
+    "family": "ibeam",
+    "role": "certification attempt",
+    "design_mm": {
+     "H": 39.236322462332815,
+     "bf": 38.41090910906789,
+     "tf": 4.045687517554786,
+     "tw": 4.163299956188018
+    },
+    "mass_kg": 0.2973124097776425,
+    "class": "CERTIFIED",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome": "FEASIBLE",
+    "stages": [
+     "screen:nominal0",
+     "promoted:F3",
+     "certified:FEASIBLE",
+     "certified:FEASIBLE"
+    ],
+    "fidelities": {
+     "screening": "F2",
+     "beam_role": "ADVISORY",
+     "promotion": "F3 shell 5 mm",
+     "certification": "shell ladders (displacement/stress 10-2.5 mm; tracked modal; tracked buckling 4 levels)",
+     "t10": "not run"
+    },
+    "backend": {
+     "requested": "auto",
+     "F3_solves": [
+      "CPU",
+      "CPU"
+     ]
+    },
+    "evidence": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "fine": 0.000744965452255565,
+      "conservative": 0.0007472006159750313
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 45161521.51839486,
+      "conservative": 45262106.78838278,
+      "stress_status": "CONVERGED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 117354801.75438838,
+      "conservative": 134273753.90097368,
+      "stress_status": "HOTSPOT_SENSITIVE",
+      "evidence_strength": "HOTSPOT_BOUNDED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "fine": 409.12625645159096,
+      "conservative": 406.2235727986872,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 50.32513059639319,
+      "conservative": 48.39378804345218,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 32.9424681172693,
+      "conservative": 32.47597312352599,
+      "mode_status": "TRACKED_CLUSTER",
+      "binding": "tracked"
+     },
+     "t10": {
+      "status": "NOT_REQUIRED"
+     }
+    },
+    "open_gates": {},
+    "selective_t10": null,
+    "budget": [
+     {
+      "study": "buckling_vertical",
+      "decision": "EXTENDED",
+      "granted_s": 1417.0449005175115,
+      "seconds": 312.79234741302207,
+      "outcome": "COMPLETED"
+     },
+     {
+      "study": "buckling_lateral",
+      "decision": "EXTENDED",
+      "granted_s": 1417.0449005175115,
+      "seconds": 200.55527883884497,
+      "outcome": "COMPLETED"
+     }
+    ],
+    "explanation": [
+     "beam: advisory for this family (no warping torsion, no shear-centre kinematics): a Beam/Shell disagreement is not a failure"
+    ],
+    "failure_reason": null
+   },
+   {
+    "id": "channel-52664dc3",
+    "name": "channel H67.4 bf36.4 tf3.97 tw4.03",
+    "family": "channel",
+    "role": "family winner",
+    "design_mm": {
+     "H": 67.35206116604394,
+     "bf": 36.40212866643782,
+     "tf": 3.967392892538987,
+     "tw": 4.026043317415758
+    },
+    "mass_kg": 0.3564402418635436,
+    "class": "CERTIFIED",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome": "FEASIBLE",
+    "stages": [
+     "screen:nominal0",
+     "screen:nominal0",
+     "promoted:F3",
+     "promoted:F3",
+     "certified:FEASIBLE"
+    ],
+    "fidelities": {
+     "screening": "F2",
+     "beam_role": "ADVISORY",
+     "promotion": "F3 shell 5 mm",
+     "certification": "shell ladders (displacement/stress 10-2.5 mm; tracked modal; tracked buckling 4 levels)",
+     "t10": "selective"
+    },
+    "backend": {
+     "requested": "auto",
+     "F3_solves": [
+      "CPU",
+      "CPU"
+     ]
+    },
+    "evidence": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "fine": 0.0005432235782428303,
+      "conservative": 0.0005494721484159223
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 44158992.39010115,
+      "conservative": 47818429.05179417,
+      "stress_status": "CONVERGED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 91996575.5016884,
+      "conservative": 102441512.37894171,
+      "stress_status": "HOTSPOT_SENSITIVE",
+      "evidence_strength": "HOTSPOT_BOUNDED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "fine": 431.40204040784255,
+      "conservative": 427.9514362544309,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 64.76023471409543,
+      "conservative": 62.87127592164994,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 54.384088255231795,
+      "conservative": 53.805652024926566,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "t10": {
+      "status": "NOT_REQUIRED"
+     }
+    },
+    "open_gates": {},
+    "selective_t10": "PASS",
+    "budget": [
+     {
+      "study": "buckling_vertical",
+      "decision": "EXTENDED",
+      "granted_s": 1671.9635459897286,
+      "seconds": 453.06020701210946,
+      "outcome": "COMPLETED"
+     },
+     {
+      "study": "buckling_lateral",
+      "decision": "EXTENDED",
+      "granted_s": 1671.9635459897286,
+      "seconds": 530.8418207610957,
+      "outcome": "COMPLETED"
+     }
+    ],
+    "explanation": [
+     "beam: advisory for this family (no warping torsion, no shear-centre kinematics): a Beam/Shell disagreement is not a failure"
+    ],
+    "failure_reason": null,
+    "robustness": {
+     "status": "ROBUST_DEMONSTRATED",
+     "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.050; model estimate of the reliability under the stated E/density/load scatter 1.0000",
+     "seed": "20261015-channel-nominal"
+    }
+   }
+  ],
+  "robust": {
+   "tightened": {
+    "limits": {
+     "delta_max": 0.0017147895285450914,
+     "f_min": 415.50707588641524,
+     "sigma_allow": 184000000.0
+    },
+    "cv": {
+     "disp": 0.07150640318639719,
+     "f1": 0.016667106498726623
+    }
+   },
+   "family_winners": {
+    "box": {
+     "id": "box-71b24d47",
+     "mass_cad_kg": 0.18632759113812863,
+     "status": "ROBUST_DEMONSTRATED",
+     "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.500; model estimate of the reliability under the stated E/density/load scatter 1.0000",
+     "geometry": {
+      "passes": 40,
+      "fraction": 1.0,
+      "lower_bound_numerical_as_failure": 0.9278424754944854,
+      "upper_bound_numerical_as_pass": 1.0,
+      "confidence": 0.95,
+      "samples_needed_for_target_at_zero_failures": 299
+     },
+     "worst_margin": {
+      "deflection": 0.5286579027473938,
+      "frequency": 0.5124525885351636,
+      "stress_vertical": 0.6235497210799997,
+      "stress_lateral": 0.5000367968159567
+     },
+     "model": {
+      "estimate": 1.0,
+      "estimate_numerical_as_failure": 1.0,
+      "estimate_numerical_as_pass": 1.0,
+      "n_scale_draws_per_geometry": 100,
+      "scatter": {
+       "E": 0.03,
+       "rho": 0.01,
+       "load": 0.05
+      }
+     },
+     "geometry_cv": {
+      "disp": 0.04251715450327343,
+      "f1": 0.005633080709470635
+     },
+     "seed": "20261015-box-nominal"
+    },
+    "ibeam": {
+     "id": "ibeam-80e8f024",
+     "mass_cad_kg": 0.2301075258293111,
+     "status": "ROBUST_NOT_DEMONSTRATED",
+     "statement": "26 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.508 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin -0.063; model estimate of the reliability under the stated E/density/load scatter 0.5952",
+     "geometry": {
+      "passes": 26,
+      "fraction": 0.65,
+      "lower_bound_numerical_as_failure": 0.5080544765539015,
+      "upper_bound_numerical_as_pass": 0.7744675481092778,
+      "confidence": 0.95,
+      "samples_needed_for_target_at_zero_failures": 299
+     },
+     "worst_margin": {
+      "deflection": 0.5572594895879203,
+      "frequency": 0.007974476173285722,
+      "stress_vertical": 0.6945241811818801,
+      "stress_lateral": -0.06285726975024329
+     },
+     "model": {
+      "estimate": 0.59525,
+      "estimate_numerical_as_failure": 0.59525,
+      "estimate_numerical_as_pass": 0.59525,
+      "n_scale_draws_per_geometry": 100,
+      "scatter": {
+       "E": 0.03,
+       "rho": 0.01,
+       "load": 0.05
+      }
+     },
+     "geometry_cv": {
+      "disp": 0.023918303806597842,
+      "f1": 0.007876015952292195
+     },
+     "seed": "20261015-ibeam-nominal"
+    },
+    "channel": {
+     "id": "channel-52664dc3",
+     "mass_cad_kg": 0.3564402418635436,
+     "status": "ROBUST_DEMONSTRATED",
+     "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.050; model estimate of the reliability under the stated E/density/load scatter 1.0000",
+     "geometry": {
+      "passes": 40,
+      "fraction": 1.0,
+      "lower_bound_numerical_as_failure": 0.9278424754944854,
+      "upper_bound_numerical_as_pass": 1.0,
+      "confidence": 0.95,
+      "samples_needed_for_target_at_zero_failures": 299
+     },
+     "worst_margin": {
+      "deflection": 0.7079357780968348,
+      "frequency": 0.04982466288899715,
+      "stress_vertical": 0.7264059846915308,
+      "stress_lateral": 0.4264493838415188
+     },
+     "model": {
+      "estimate": 1.0,
+      "estimate_numerical_as_failure": 1.0,
+      "estimate_numerical_as_pass": 1.0,
+      "n_scale_draws_per_geometry": 100,
+      "scatter": {
+       "E": 0.03,
+       "rho": 0.01,
+       "load": 0.05
+      }
+     },
+     "geometry_cv": {
+      "disp": 0.022468519257409256,
+      "f1": 0.006628125490162609
+     },
+     "seed": "20261015-channel-nominal"
+    }
+   },
+   "tightened_search": {
+    "family": "box",
+    "pool": 6,
+    "feasible_F3": 6,
+    "candidates": [
+     "box-43fe20a7"
+    ],
+    "winner": "box-43fe20a7"
+   },
+   "robust": {
+    "id": "box-43fe20a7",
+    "source": "winner of the tightened-limit search and verification",
+    "status": "ROBUST_DEMONSTRATED",
+    "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.493; model estimate of the reliability under the stated E/density/load scatter 1.0000"
+   }
+  },
+  "audit": {
+   "promoted": {
+    "ibeam": [
+     {
+      "id": "ibeam-80e8f024",
+      "verified": true,
+      "pairs": {
+       "disp_v": {
+        "f2": 0.000838348010357946,
+        "certified": 0.0008405561905069127,
+        "relative_error": -0.002627046441279538,
+        "pessimism_band": 0.000131371,
+        "pessimism_miss": false
+       },
+       "stress_v": {
+        "f2": 53204830.58350456,
+        "certified": 53296272.77104541,
+        "relative_error": -0.0017157332546250755,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       },
+       "stress_l": {
+        "f2": 134164446.6677402,
+        "certified": 152566307.24640504,
+        "relative_error": -0.12061549440889707,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       },
+       "f1": {
+        "f2": 416.2580556951409,
+        "certified": 413.56236322971904,
+        "relative_error": 0.00651822483160662,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       }
+      }
+     },
+     {
+      "id": "ibeam-ad2a7da7",
+      "verified": true,
+      "pairs": {
+       "disp_v": {
+        "f2": 0.0007429824860615213,
+        "certified": 0.000744965452255565,
+        "relative_error": -0.002661823025537338,
+        "pessimism_band": 0.000131371,
+        "pessimism_miss": false
+       },
+       "stress_v": {
+        "f2": 45076326.82002934,
+        "certified": 45161521.51839486,
+        "relative_error": -0.001886444377894046,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       },
+       "stress_l": {
+        "f2": 103228447.17783275,
+        "certified": 117354801.75438838,
+        "relative_error": -0.12037304281865384,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       },
+       "f1": {
+        "f2": 411.7256657567894,
+        "certified": 409.12625645159096,
+        "relative_error": 0.0063535626575118255,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       }
+      }
+     }
+    ],
+    "channel": [
+     {
+      "id": "channel-52664dc3",
+      "verified": true,
+      "pairs": {
+       "disp_v": {
+        "f2": 0.0005387935377759056,
+        "certified": 0.0005432235782428303,
+        "relative_error": -0.008155096067911025,
+        "pessimism_band": 0.000121059,
+        "pessimism_miss": false
+       },
+       "stress_v": {
+        "f2": 41640384.71395497,
+        "certified": 44158992.39010115,
+        "relative_error": -0.05703498970032569,
+        "pessimism_band": 0.0451073,
+        "pessimism_miss": false
+       },
+       "stress_l": {
+        "f2": 85429864.9676205,
+        "certified": 91996575.5016884,
+        "relative_error": -0.07137994537576435,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       },
+       "f1": {
+        "f2": 433.84661304910827,
+        "certified": 431.40204040784255,
+        "relative_error": 0.005666576446774919,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       }
+      }
+     }
+    ]
+   },
+   "rejected": {
+    "ibeam": [
+     {
+      "id": "ibeam-3b0cc2e7",
+      "reason": "F2_STRESS_L",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "ibeam-3d67b8cd",
+      "reason": "F2_STRESS_L",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "ibeam-4888ea04",
+      "reason": "F2_STRESS_L",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "ibeam-4cce59bc",
+      "reason": "F2_STRESS_L",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "ibeam-5916e428",
+      "reason": "F2_STRESS_L",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "ibeam-ccabe66c",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": false,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "ibeam-e57a47a7",
+      "reason": "F2_DISP_V",
+      "violated_at_reference": {
+       "disp_v": true,
+       "stress_v": true,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "ibeam-ef4df2c3",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": false,
+       "f1": true
+      },
+      "false_rejection": false
+     }
+    ],
+    "channel": [
+     {
+      "id": "channel-01c95eb6",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": false,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "channel-0b60a620",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": false,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "channel-1353e241",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": false,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "channel-18b1eb56",
+      "reason": "F2_DISP_V",
+      "violated_at_reference": {
+       "disp_v": true,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "channel-19c36130",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": false,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "channel-434b36ed",
+      "reason": "F2_DISP_V",
+      "violated_at_reference": {
+       "disp_v": true,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "channel-4a6a3e57",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "channel-55a48a85",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": false,
+       "f1": true
+      },
+      "false_rejection": false
+     }
+    ]
+   },
+   "buckling_f2": {},
+   "guard": {
+    "alpha": 0.1,
+    "level": 0.05,
+    "min_checks": 10,
+    "status": {
+     "promoted": {
+      "checks": 12,
+      "misses": 0,
+      "binomial_tail": 1.0000000000000004,
+      "tripped": false
+     },
+     "rejected": {
+      "checks": 16,
+      "misses": 0,
+      "binomial_tail": 1.0000000000000004,
+      "tripped": false
+     }
+    },
+    "rejection_enabled": true,
+    "events": []
+   }
+  },
+  "commit": {
+   "candidate": "box-43fe20a7",
+   "name": "box H46.8 W36.9 tf1.94 tw1.51",
+   "family": "box",
+   "label": "robust",
+   "project": "tmp/phase21/campaign-a/final/box-43fe20a7-robust.lab",
+   "committed_revision": "3",
+   "saved": "3",
+   "verification": {
+    "parameters_match": false,
+    "reopened_revision": "2",
+    "saved_revision_is_the_committed_one": true,
+    "audit_actions": 31,
+    "audit_has_draft_commit_save_in_order": true,
+    "audit_parameter_sets_match_design": true,
+    "consistent": false
+   },
+   "baseline_untouched": true,
+   "baseline_digest_before": "e6ec1106ff03ba1f",
+   "baseline_digest_after": "e6ec1106ff03ba1f",
+   "committed_model": {
+    "idealization": "beam",
+    "size_m": 0.015
+   },
+   "api_calls": 31,
+   "audited_actions": 31,
+   "t10": "PASS",
+   "verification_rechecked_with_fixed_check": {
+    "parameters_match": true,
+    "consistent": true,
+    "note": "campaign.verify_published on the saved project of run A after the fix; max deviation from the unrounded design 4.8e-8 m"
+   }
+  },
+  "trap": {
+   "n": 8,
+   "violating": 2,
+   "worst_disp_ratio": 5.3668257660263015,
+   "worst_deflection_excess": 2.9177796912729335,
+   "lightest_claimed_g": 91.77329210302008
+  }
+ },
+ "B": {
+  "description": "uninterrupted replay in a new directory (code with the two fixes found by A)",
+  "invocations": [
+   {
+    "pid": 980981,
+    "status": "completed",
+    "orphans_reaped": 0,
+    "store": {
+     "hits": 13,
+     "misses": 78,
+     "censored_reused": 0,
+     "censored_retried": 0,
+     "stored": 78
+    },
+    "certifications": {
+     "reused": 0,
+     "run": 7
+    }
+   }
+  ],
+  "invocation_seconds": [
+   2781.90682888031
+  ],
+  "wall_seconds": 2781.90682888031,
+  "stage_seconds": {
+   "ladder": 9.1,
+   "calibrate": 8.5,
+   "search-box": 38.8,
+   "search-ibeam": 51.9,
+   "search-channel": 29.6,
+   "verify-box": 1835.6,
+   "verify-ibeam": 1220.0,
+   "verify-channel": 1263.3,
+   "audit": 64.3,
+   "trap": 29.8,
+   "robust": 607.3,
+   "search-box-robust": 38.5,
+   "verify-box-robust": 531.5,
+   "commit": 107.1
+  },
+  "totals": {
+   "generated": 96,
+   "unique_candidates": 85,
+   "rejected_at_screening": 30,
+   "promoted_to_F3": 14,
+   "feasible_at_F3": 14,
+   "refined_shell_solves": 19,
+   "certification_attempts": 5,
+   "certified": 5,
+   "infeasible": 0,
+   "unverified": 0,
+   "buckling_verifications": 10,
+   "t10_selective": 2,
+   "t10_in_chain": 2,
+   "certified_unique": 6,
+   "censored_attempts": {
+    "TIMEOUT": 0,
+    "SOLVER_FAILED": 0,
+    "MODEL_INVALID": 0
+   },
+   "screening_censored": 0,
+   "robust_evaluations": 4,
+   "timeouts": 0,
+   "solver_failures": 0
+  },
+  "families": {
+   "box": {
+    "generated": 32,
+    "unique_candidates": 30,
+    "status_counts": {
+     "SCREENED": 25,
+     "CERTIFIED": 3,
+     "INFEASIBLE": 2
+    },
+    "f2_screening_decisions": {},
+    "rejected_at_screening": 0,
+    "promoted_to_F3": 6,
+    "feasible_at_F3": 6,
+    "refined_shell_solves": 8,
+    "certification_attempts": 2,
+    "certified": 2,
+    "infeasible": 0,
+    "unverified": 0,
+    "censored_attempts": {},
+    "buckling_verifications": 4,
+    "t10_selective": 0,
+    "t10_in_chain": 2,
+    "certified_total": 3,
+    "best_certified_mass_kg": 0.18395866456559345,
+    "best_certified": "box-43fe20a7",
+    "best_certified_nominal_verification": "box-71b24d47"
+   },
+   "ibeam": {
+    "generated": 32,
+    "unique_candidates": 28,
+    "status_counts": {
+     "SCREENED": 18,
+     "INFEASIBLE": 8,
+     "CERTIFIED": 2
+    },
+    "f2_screening_decisions": {
+     "PROMOTE_LIKELY": 20,
+     "REJECT_F2": 8
+    },
+    "rejected_at_screening": 8,
+    "promoted_to_F3": 6,
+    "feasible_at_F3": 6,
+    "refined_shell_solves": 8,
+    "certification_attempts": 2,
+    "certified": 2,
+    "infeasible": 0,
+    "unverified": 0,
+    "censored_attempts": {},
+    "buckling_verifications": 4,
+    "t10_selective": 1,
+    "t10_in_chain": 0,
+    "certified_total": 2,
+    "best_certified_mass_kg": 0.2301075258293111,
+    "best_certified": "ibeam-80e8f024",
+    "best_certified_nominal_verification": "ibeam-80e8f024"
+   },
+   "channel": {
+    "generated": 32,
+    "unique_candidates": 27,
+    "status_counts": {
+     "INFEASIBLE": 22,
+     "SCREENED": 4,
+     "CERTIFIED": 1
+    },
+    "f2_screening_decisions": {
+     "REJECT_F2": 22,
+     "PROMOTE_LIKELY": 5
+    },
+    "rejected_at_screening": 22,
+    "promoted_to_F3": 2,
+    "feasible_at_F3": 2,
+    "refined_shell_solves": 3,
+    "certification_attempts": 1,
+    "certified": 1,
+    "infeasible": 0,
+    "unverified": 0,
+    "censored_attempts": {},
+    "buckling_verifications": 2,
+    "t10_selective": 1,
+    "t10_in_chain": 0,
+    "certified_total": 1,
+    "best_certified_mass_kg": 0.3564402418635436,
+    "best_certified": "channel-52664dc3",
+    "best_certified_nominal_verification": "channel-52664dc3"
+   }
+  },
+  "fronts": {
+   "certified": [
+    "box-43fe20a7",
+    "box-71b24d47",
+    "box-6a07051d",
+    "ibeam-ad2a7da7",
+    "channel-52664dc3"
+   ],
+   "exploratory": [
+    "box-4421e788",
+    "box-43fe20a7",
+    "box-71b24d47",
+    "box-6a07051d",
+    "box-f0a54fef",
+    "box-791bc201",
+    "box-a2c65a38",
+    "box-6721369e",
+    "box-4de0025c",
+    "box-c372ca5d",
+    "ibeam-ad2a7da7",
+    "box-42e3c1d2",
+    "channel-52664dc3",
+    "box-b4f9eae4",
+    "box-3686701b",
+    "box-314e2917",
+    "ibeam-52cc3e84",
+    "ibeam-c694d68f",
+    "ibeam-cdf3f397",
+    "ibeam-a098ebc5",
+    "ibeam-83bf3f18",
+    "ibeam-19d34e30",
+    "ibeam-49370ac1",
+    "ibeam-be22692f"
+   ]
+  },
+  "overall_best": {
+   "family": "box",
+   "id": "box-43fe20a7",
+   "mass_kg": 0.18395866456559345
+  },
+  "budget": {
+   "studies": 91,
+   "decisions": {
+    "RUN": 66,
+    "EXTENDED": 12,
+    "CACHED": 13
+   },
+   "timeouts": 0,
+   "mispredicted": 0,
+   "scale": 1.0,
+   "backend": "cuda",
+   "model_version": 1,
+   "extensions": [
+    {
+     "candidate": "ibeam-80e8f024",
+     "study": "buckling_vertical",
+     "decision": "EXTENDED",
+     "granted_s": 1475.502800252863,
+     "seconds": 332.32932263822295,
+     "outcome": "COMPLETED",
+     "reason": "predicted 671 s (up to 1341 s) exceeds the normal budget 900 s; granted 1476 s of at most 1800 s"
+    },
+    {
+     "candidate": "channel-52664dc3",
+     "study": "buckling_vertical",
+     "decision": "EXTENDED",
+     "granted_s": 1671.9635459897286,
+     "seconds": 462.89958418300375,
+     "outcome": "COMPLETED",
+     "reason": "predicted 760 s (up to 1520 s) exceeds the normal budget 900 s; granted 1672 s of at most 2400 s"
+    },
+    {
+     "candidate": "ibeam-80e8f024",
+     "study": "buckling_lateral",
+     "decision": "EXTENDED",
+     "granted_s": 1475.502800252863,
+     "seconds": 300.41868582810275,
+     "outcome": "COMPLETED",
+     "reason": "predicted 671 s (up to 1341 s) exceeds the normal budget 900 s; granted 1476 s of at most 1800 s"
+    },
+    {
+     "candidate": "ibeam-ad2a7da7",
+     "study": "buckling_vertical",
+     "decision": "EXTENDED",
+     "granted_s": 1417.0449005175115,
+     "seconds": 632.7310922029428,
+     "outcome": "COMPLETED",
+     "reason": "predicted 644 s (up to 1288 s) exceeds the normal budget 900 s; granted 1417 s of at most 1800 s"
+    },
+    {
+     "candidate": "ibeam-ad2a7da7",
+     "study": "buckling_lateral",
+     "decision": "EXTENDED",
+     "granted_s": 1417.0449005175115,
+     "seconds": 243.17734422790818,
+     "outcome": "COMPLETED",
+     "reason": "predicted 644 s (up to 1288 s) exceeds the normal budget 900 s; granted 1417 s of at most 1800 s"
+    },
+    {
+     "candidate": "channel-52664dc3",
+     "study": "buckling_lateral",
+     "decision": "EXTENDED",
+     "granted_s": 1671.9635459897286,
+     "seconds": 709.9411511369981,
+     "outcome": "COMPLETED",
+     "reason": "predicted 760 s (up to 1520 s) exceeds the normal budget 900 s; granted 1672 s of at most 2400 s"
+    },
+    {
+     "candidate": "box-71b24d47",
+     "study": "buckling_vertical",
+     "decision": "EXTENDED",
+     "granted_s": 1800.0,
+     "seconds": 522.1580341588706,
+     "outcome": "COMPLETED",
+     "reason": "predicted 937 s (up to 1874 s) exceeds the normal budget 900 s; granted 1800 s of at most 1800 s"
+    },
+    {
+     "candidate": "box-71b24d47",
+     "study": "buckling_lateral",
+     "decision": "EXTENDED",
+     "granted_s": 1800.0,
+     "seconds": 214.06031512306072,
+     "outcome": "COMPLETED",
+     "reason": "predicted 937 s (up to 1874 s) exceeds the normal budget 900 s; granted 1800 s of at most 1800 s"
+    },
+    {
+     "candidate": "box-6a07051d",
+     "study": "buckling_vertical",
+     "decision": "EXTENDED",
+     "granted_s": 1800.0,
+     "seconds": 311.45317379105836,
+     "outcome": "COMPLETED",
+     "reason": "predicted 935 s (up to 1869 s) exceeds the normal budget 900 s; granted 1800 s of at most 1800 s"
+    },
+    {
+     "candidate": "box-6a07051d",
+     "study": "buckling_lateral",
+     "decision": "EXTENDED",
+     "granted_s": 1800.0,
+     "seconds": 219.2710611030925,
+     "outcome": "COMPLETED",
+     "reason": "predicted 935 s (up to 1869 s) exceeds the normal budget 900 s; granted 1800 s of at most 1800 s"
+    },
+    {
+     "candidate": "box-43fe20a7",
+     "study": "buckling_vertical",
+     "decision": "EXTENDED",
+     "granted_s": 1412.3180821519345,
+     "seconds": 288.20661793113686,
+     "outcome": "COMPLETED",
+     "reason": "predicted 922 s (up to 1845 s) exceeds the normal budget 900 s; granted 1800 s of at most 1800 s"
+    },
+    {
+     "candidate": "box-43fe20a7",
+     "study": "buckling_lateral",
+     "decision": "EXTENDED",
+     "granted_s": 1124.0983207488898,
+     "seconds": 189.94080885592848,
+     "outcome": "COMPLETED",
+     "reason": "predicted 922 s (up to 1845 s) exceeds the normal budget 900 s; granted 1800 s of at most 1800 s"
+    }
+   ]
+  },
+  "store": {
+   "hits": 13,
+   "misses": 78,
+   "censored_reused": 0,
+   "censored_retried": 0,
+   "stored": 78
+  },
+  "gpu": {
+   "limit": 2,
+   "max_concurrent": 2,
+   "acquisitions": 933,
+   "wait_total_s": 3324.5772910681553,
+   "wait_max_s": 331.08185021206737,
+   "hold_total_s": 4331.81021712767,
+   "utilisation": 0.7785741925122153,
+   "limit_respected": true,
+   "currently_held": 0
+  },
+  "guard": {
+   "alpha": 0.1,
+   "level": 0.05,
+   "min_checks": 10,
+   "status": {
+    "promoted": {
+     "checks": 12,
+     "misses": 0,
+     "binomial_tail": 1.0000000000000004,
+     "tripped": false
+    },
+    "rejected": {
+     "checks": 16,
+     "misses": 0,
+     "binomial_tail": 1.0000000000000004,
+     "tripped": false
+    }
+   },
+   "rejection_enabled": true,
+   "events": []
+  },
+  "performance": {
+   "evaluations": {
+    "F1": {
+     "n": 47,
+     "mean_s": 0.007801627809617748,
+     "median_s": 0.007216866826638579,
+     "max_s": 0.01506911520846188,
+     "per_minute_per_worker": 7690.702692332075
+    },
+    "F2": {
+     "n": 85,
+     "mean_s": 0.15807309530346708,
+     "median_s": 0.13492915290407836,
+     "max_s": 0.4024184269364923,
+     "per_minute_per_worker": 379.5712349708382
+    },
+    "F2+modal": {
+     "n": 157,
+     "mean_s": 2.434269707326653,
+     "median_s": 2.230913278879598,
+     "max_s": 5.702222004998475,
+     "per_minute_per_worker": 24.648049400365252
+    },
+    "F3": {
+     "n": 11,
+     "mean_s": 0.6574692031029951,
+     "median_s": 0.7918831780552864,
+     "max_s": 0.965305803110823,
+     "per_minute_per_worker": 91.25902736861846
+    },
+    "F3+modal": {
+     "n": 26,
+     "mean_s": 24.92428973112972,
+     "median_s": 30.20645260962192,
+     "max_s": 42.14968864596449,
+     "per_minute_per_worker": 2.407290263724616
+    },
+    "F4": {
+     "n": 1,
+     "mean_s": 5.520531025948003,
+     "median_s": 5.520531025948003,
+     "max_s": 5.520531025948003,
+     "per_minute_per_worker": 10.868519661964333
+    },
+    "REF+modal": {
+     "n": 16,
+     "mean_s": 19.850935146052507,
+     "median_s": 16.468291289522313,
+     "max_s": 46.49986032792367,
+     "per_minute_per_worker": 3.0225276320008234
+    },
+    "T4": {
+     "n": 24,
+     "mean_s": 3.813356520491652,
+     "median_s": 1.2654796710703522,
+     "max_s": 10.083901170874014,
+     "per_minute_per_worker": 15.734170061881406
+    }
+   },
+   "certification_pool": {
+    "workers": 4,
+    "certifications_run": 7,
+    "certifications_reused": 0,
+    "study_seconds": 5892.972125779139
+   },
+   "studies": {
+    "static": {
+     "n": 60,
+     "mean_s": 22.15037862152482
+    },
+    "modal": {
+     "n": 6,
+     "mean_s": 22.89370288455393
+    },
+    "buckling": {
+     "n": 12,
+     "mean_s": 368.88226593169384
+    }
+   }
+  },
+  "finalists": [
+   {
+    "id": "box-71b24d47",
+    "name": "box H48.0 W36.9 tf1.94 tw1.51",
+    "family": "box",
+    "role": "family winner",
+    "design_mm": {
+     "H": 48.01693442980908,
+     "W": 36.89628414880779,
+     "tf": 1.9351694644438202,
+     "tw": 1.5090603179692412
+    },
+    "mass_kg": 0.18632759113812863,
+    "class": "CERTIFIED",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome": "FEASIBLE",
+    "stages": [
+     "screen:nominal0",
+     "promoted:F3",
+     "certified:FEASIBLE"
+    ],
+    "fidelities": {
+     "screening": "F1",
+     "beam_role": "SCREEN",
+     "promotion": "F3 shell 5 mm",
+     "certification": "shell ladders (displacement/stress 10-2.5 mm; tracked modal; tracked buckling 4 levels)",
+     "t10": "in the chain"
+    },
+    "backend": {
+     "requested": "auto",
+     "F3_solves": [
+      "CPU",
+      "CPU"
+     ]
+    },
+    "evidence": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "fine": 0.0008468766267735333,
+      "conservative": 0.0008496606752600745
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 62771649.73992105,
+      "conservative": 62899741.16700778,
+      "stress_status": "CONVERGED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 80667000.40578148,
+      "conservative": 80936053.17554542,
+      "stress_status": "CONVERGED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "fine": 617.2487968015727,
+      "conservative": 615.449514533106,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 18.217343178230283,
+      "conservative": 17.804547100655906,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 6.890596498373588,
+      "conservative": 6.772780956395049,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "t10": {
+      "status": "PASS"
+     }
+    },
+    "open_gates": {},
+    "selective_t10": null,
+    "budget": [
+     {
+      "study": "buckling_vertical",
+      "decision": "EXTENDED",
+      "granted_s": 1800.0,
+      "seconds": 522.1580341588706,
+      "outcome": "COMPLETED"
+     },
+     {
+      "study": "buckling_lateral",
+      "decision": "EXTENDED",
+      "granted_s": 1800.0,
+      "seconds": 214.06031512306072,
+      "outcome": "COMPLETED"
+     }
+    ],
+    "explanation": [],
+    "failure_reason": null,
+    "robustness": {
+     "status": "ROBUST_DEMONSTRATED",
+     "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.500; model estimate of the reliability under the stated E/density/load scatter 1.0000",
+     "seed": "20261015-box-nominal"
+    }
+   },
+   {
+    "id": "box-6a07051d",
+    "name": "box H48.0 W36.8 tf1.99 tw1.51",
+    "family": "box",
+    "role": "certification attempt",
+    "design_mm": {
+     "H": 48.01693442980908,
+     "W": 36.750522909076594,
+     "tf": 1.9941067276630686,
+     "tw": 1.5090603179692412
+    },
+    "mass_kg": 0.18863072187973776,
+    "class": "CERTIFIED",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome": "FEASIBLE",
+    "stages": [
+     "screen:nominal0",
+     "promoted:F3",
+     "certified:FEASIBLE"
+    ],
+    "fidelities": {
+     "screening": "F1",
+     "beam_role": "SCREEN",
+     "promotion": "F3 shell 5 mm",
+     "certification": "shell ladders (displacement/stress 10-2.5 mm; tracked modal; tracked buckling 4 levels)",
+     "t10": "in the chain"
+    },
+    "backend": {
+     "requested": "auto",
+     "F3_solves": [
+      "CPU",
+      "CPU"
+     ]
+    },
+    "evidence": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "fine": 0.0008341645507436659,
+      "conservative": 0.0008368702460139075
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 61776876.87705066,
+      "conservative": 61899691.316254444,
+      "stress_status": "CONVERGED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 80528194.3595222,
+      "conservative": 80804659.60194422,
+      "stress_status": "CONVERGED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "fine": 613.6356576676466,
+      "conservative": 611.8316770070436,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 19.508988705594607,
+      "conservative": 19.067138980292018,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 6.977462156930895,
+      "conservative": 6.8574676401944386,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "t10": {
+      "status": "PASS"
+     }
+    },
+    "open_gates": {},
+    "selective_t10": null,
+    "budget": [
+     {
+      "study": "buckling_vertical",
+      "decision": "EXTENDED",
+      "granted_s": 1800.0,
+      "seconds": 311.45317379105836,
+      "outcome": "COMPLETED"
+     },
+     {
+      "study": "buckling_lateral",
+      "decision": "EXTENDED",
+      "granted_s": 1800.0,
+      "seconds": 219.2710611030925,
+      "outcome": "COMPLETED"
+     }
+    ],
+    "explanation": [],
+    "failure_reason": null
+   },
+   {
+    "id": "box-43fe20a7",
+    "name": "box H46.8 W36.9 tf1.94 tw1.51",
+    "family": "box",
+    "role": "tightened-limit attempt",
+    "design_mm": {
+     "H": 46.75205187646823,
+     "W": 36.89628414880779,
+     "tf": 1.9351694644438202,
+     "tw": 1.512652143795471
+    },
+    "mass_kg": 0.18395866456559345,
+    "class": "CERTIFIED",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome": "FEASIBLE",
+    "stages": [
+     "certified:FEASIBLE"
+    ],
+    "fidelities": {
+     "screening": "F1",
+     "beam_role": "SCREEN",
+     "promotion": "F3 shell 5 mm",
+     "certification": "shell ladders (displacement/stress 10-2.5 mm; tracked modal; tracked buckling 4 levels)",
+     "t10": "in the chain"
+    },
+    "backend": {
+     "requested": "auto",
+     "F3_solves": [
+      "CPU",
+      "CPU"
+     ]
+    },
+    "evidence": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.0017147895285450914,
+      "fine": 0.0008984292125898772,
+      "conservative": 0.0009015653918012009
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 65005869.66612063,
+      "conservative": 65142955.96861937,
+      "stress_status": "CONVERGED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 82200467.22443613,
+      "conservative": 82440894.83054297,
+      "stress_status": "CONVERGED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 415.50707588641524,
+      "fine": 616.5061913482791,
+      "conservative": 614.6285032389719,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 17.684101765568812,
+      "conservative": 17.279347786029135,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 7.1209815883046685,
+      "conservative": 6.989631130591611,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "t10": {
+      "status": "PASS"
+     }
+    },
+    "open_gates": {},
+    "selective_t10": null,
+    "budget": [
+     {
+      "study": "buckling_vertical",
+      "decision": "EXTENDED",
+      "granted_s": 1412.3180821519345,
+      "seconds": 288.20661793113686,
+      "outcome": "COMPLETED"
+     },
+     {
+      "study": "buckling_lateral",
+      "decision": "EXTENDED",
+      "granted_s": 1124.0983207488898,
+      "seconds": 189.94080885592848,
+      "outcome": "COMPLETED"
+     }
+    ],
+    "explanation": [],
+    "failure_reason": null,
+    "robustness": {
+     "status": "ROBUST_DEMONSTRATED",
+     "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.493; model estimate of the reliability under the stated E/density/load scatter 1.0000",
+     "source": "winner of the tightened-limit search and verification",
+     "seed": "20261015-box-robust"
+    },
+    "commit": {
+     "project": "tmp/phase21/campaign-b/final/box-43fe20a7-robust.lab",
+     "committed_revision": "3",
+     "saved_revision": "3",
+     "reopen_consistent": true,
+     "baseline_untouched": true,
+     "audited_actions": 31,
+     "label": "robust"
+    }
+   },
+   {
+    "id": "ibeam-80e8f024",
+    "name": "ibeam H41.3 bf39.2 tf3.00 tw3.00",
+    "family": "ibeam",
+    "role": "family winner",
+    "design_mm": {
+     "H": 41.30627564880428,
+     "bf": 39.1635352198722,
+     "tf": 3.0,
+     "tw": 3.0
+    },
+    "mass_kg": 0.2301075258293111,
+    "class": "CERTIFIED",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome": "FEASIBLE",
+    "stages": [
+     "screen:nominal0",
+     "screen:nominal0",
+     "promoted:F3",
+     "promoted:F3",
+     "certified:FEASIBLE"
+    ],
+    "fidelities": {
+     "screening": "F2",
+     "beam_role": "ADVISORY",
+     "promotion": "F3 shell 5 mm",
+     "certification": "shell ladders (displacement/stress 10-2.5 mm; tracked modal; tracked buckling 4 levels)",
+     "t10": "selective"
+    },
+    "backend": {
+     "requested": "auto",
+     "F3_solves": [
+      "CPU",
+      "CPU"
+     ]
+    },
+    "evidence": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "fine": 0.0008405561905069127,
+      "conservative": 0.0008429549800915235
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 53296272.77104541,
+      "conservative": 53390376.1871777,
+      "stress_status": "CONVERGED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 152566307.24640504,
+      "conservative": 174517126.1186963,
+      "stress_status": "HOTSPOT_SENSITIVE",
+      "evidence_strength": "HOTSPOT_BOUNDED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "fine": 413.56236322971904,
+      "conservative": 410.6788576221054,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 31.366555997169254,
+      "conservative": 29.93083889551343,
+      "mode_status": "TRACKED_CLUSTER",
+      "binding": "tracked"
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 14.494090376251542,
+      "conservative": 14.269429026405728,
+      "mode_status": "TRACKED_CLUSTER",
+      "binding": "tracked"
+     },
+     "t10": {
+      "status": "NOT_REQUIRED"
+     }
+    },
+    "open_gates": {},
+    "selective_t10": "PASS",
+    "budget": [
+     {
+      "study": "buckling_vertical",
+      "decision": "EXTENDED",
+      "granted_s": 1475.502800252863,
+      "seconds": 332.32932263822295,
+      "outcome": "COMPLETED"
+     },
+     {
+      "study": "buckling_lateral",
+      "decision": "EXTENDED",
+      "granted_s": 1475.502800252863,
+      "seconds": 300.41868582810275,
+      "outcome": "COMPLETED"
+     }
+    ],
+    "explanation": [
+     "beam: advisory for this family (no warping torsion, no shear-centre kinematics): a Beam/Shell disagreement is not a failure"
+    ],
+    "failure_reason": null,
+    "robustness": {
+     "status": "ROBUST_NOT_DEMONSTRATED",
+     "statement": "26 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.508 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin -0.063; model estimate of the reliability under the stated E/density/load scatter 0.5952",
+     "seed": "20261015-ibeam-nominal"
+    }
+   },
+   {
+    "id": "ibeam-ad2a7da7",
+    "name": "ibeam H39.2 bf38.4 tf4.05 tw4.16",
+    "family": "ibeam",
+    "role": "certification attempt",
+    "design_mm": {
+     "H": 39.236322462332815,
+     "bf": 38.41090910906789,
+     "tf": 4.045687517554786,
+     "tw": 4.163299956188018
+    },
+    "mass_kg": 0.2973124097776425,
+    "class": "CERTIFIED",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome": "FEASIBLE",
+    "stages": [
+     "screen:nominal0",
+     "promoted:F3",
+     "certified:FEASIBLE"
+    ],
+    "fidelities": {
+     "screening": "F2",
+     "beam_role": "ADVISORY",
+     "promotion": "F3 shell 5 mm",
+     "certification": "shell ladders (displacement/stress 10-2.5 mm; tracked modal; tracked buckling 4 levels)",
+     "t10": "not run"
+    },
+    "backend": {
+     "requested": "auto",
+     "F3_solves": [
+      "CPU",
+      "CPU"
+     ]
+    },
+    "evidence": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "fine": 0.000744965452255565,
+      "conservative": 0.0007472006159750313
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 45161521.51839486,
+      "conservative": 45262106.78838278,
+      "stress_status": "CONVERGED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 117354801.75438838,
+      "conservative": 134273753.90097368,
+      "stress_status": "HOTSPOT_SENSITIVE",
+      "evidence_strength": "HOTSPOT_BOUNDED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "fine": 409.12625645159096,
+      "conservative": 406.2235727986872,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 50.32513059639319,
+      "conservative": 48.39378804345218,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 32.9424681172693,
+      "conservative": 32.47597312352599,
+      "mode_status": "TRACKED_CLUSTER",
+      "binding": "tracked"
+     },
+     "t10": {
+      "status": "NOT_REQUIRED"
+     }
+    },
+    "open_gates": {},
+    "selective_t10": null,
+    "budget": [
+     {
+      "study": "buckling_vertical",
+      "decision": "EXTENDED",
+      "granted_s": 1417.0449005175115,
+      "seconds": 632.7310922029428,
+      "outcome": "COMPLETED"
+     },
+     {
+      "study": "buckling_lateral",
+      "decision": "EXTENDED",
+      "granted_s": 1417.0449005175115,
+      "seconds": 243.17734422790818,
+      "outcome": "COMPLETED"
+     }
+    ],
+    "explanation": [
+     "beam: advisory for this family (no warping torsion, no shear-centre kinematics): a Beam/Shell disagreement is not a failure"
+    ],
+    "failure_reason": null
+   },
+   {
+    "id": "channel-52664dc3",
+    "name": "channel H67.4 bf36.4 tf3.97 tw4.03",
+    "family": "channel",
+    "role": "family winner",
+    "design_mm": {
+     "H": 67.35206116604394,
+     "bf": 36.40212866643782,
+     "tf": 3.967392892538987,
+     "tw": 4.026043317415758
+    },
+    "mass_kg": 0.3564402418635436,
+    "class": "CERTIFIED",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome": "FEASIBLE",
+    "stages": [
+     "screen:nominal0",
+     "screen:nominal0",
+     "promoted:F3",
+     "promoted:F3",
+     "certified:FEASIBLE"
+    ],
+    "fidelities": {
+     "screening": "F2",
+     "beam_role": "ADVISORY",
+     "promotion": "F3 shell 5 mm",
+     "certification": "shell ladders (displacement/stress 10-2.5 mm; tracked modal; tracked buckling 4 levels)",
+     "t10": "selective"
+    },
+    "backend": {
+     "requested": "auto",
+     "F3_solves": [
+      "CPU",
+      "CPU"
+     ]
+    },
+    "evidence": {
+     "geometry": {
+      "status": "PASS"
+     },
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "fine": 0.0005432235782428303,
+      "conservative": 0.0005494721484159223
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 44158992.39010115,
+      "conservative": 47818429.05179417,
+      "stress_status": "CONVERGED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 91996575.5016884,
+      "conservative": 102441512.37894171,
+      "stress_status": "HOTSPOT_SENSITIVE",
+      "evidence_strength": "HOTSPOT_BOUNDED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "fine": 431.40204040784255,
+      "conservative": 427.9514362544309,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 64.76023471409543,
+      "conservative": 62.87127592164994,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 54.384088255231795,
+      "conservative": 53.805652024926566,
+      "mode_status": "TRACKED",
+      "binding": "tracked"
+     },
+     "t10": {
+      "status": "NOT_REQUIRED"
+     }
+    },
+    "open_gates": {},
+    "selective_t10": "PASS",
+    "budget": [
+     {
+      "study": "buckling_vertical",
+      "decision": "EXTENDED",
+      "granted_s": 1671.9635459897286,
+      "seconds": 462.89958418300375,
+      "outcome": "COMPLETED"
+     },
+     {
+      "study": "buckling_lateral",
+      "decision": "EXTENDED",
+      "granted_s": 1671.9635459897286,
+      "seconds": 709.9411511369981,
+      "outcome": "COMPLETED"
+     }
+    ],
+    "explanation": [
+     "beam: advisory for this family (no warping torsion, no shear-centre kinematics): a Beam/Shell disagreement is not a failure"
+    ],
+    "failure_reason": null,
+    "robustness": {
+     "status": "ROBUST_DEMONSTRATED",
+     "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.050; model estimate of the reliability under the stated E/density/load scatter 1.0000",
+     "seed": "20261015-channel-nominal"
+    }
+   }
+  ],
+  "robust": {
+   "tightened": {
+    "limits": {
+     "delta_max": 0.0017147895285450914,
+     "f_min": 415.50707588641524,
+     "sigma_allow": 184000000.0
+    },
+    "cv": {
+     "disp": 0.07150640318639719,
+     "f1": 0.016667106498726623
+    }
+   },
+   "family_winners": {
+    "box": {
+     "id": "box-71b24d47",
+     "mass_cad_kg": 0.18632759113812863,
+     "status": "ROBUST_DEMONSTRATED",
+     "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.500; model estimate of the reliability under the stated E/density/load scatter 1.0000",
+     "geometry": {
+      "passes": 40,
+      "fraction": 1.0,
+      "lower_bound_numerical_as_failure": 0.9278424754944854,
+      "upper_bound_numerical_as_pass": 1.0,
+      "confidence": 0.95,
+      "samples_needed_for_target_at_zero_failures": 299
+     },
+     "worst_margin": {
+      "deflection": 0.5286579027473938,
+      "frequency": 0.5124525885351636,
+      "stress_vertical": 0.6235497210799997,
+      "stress_lateral": 0.5000367968159567
+     },
+     "model": {
+      "estimate": 1.0,
+      "estimate_numerical_as_failure": 1.0,
+      "estimate_numerical_as_pass": 1.0,
+      "n_scale_draws_per_geometry": 100,
+      "scatter": {
+       "E": 0.03,
+       "rho": 0.01,
+       "load": 0.05
+      }
+     },
+     "geometry_cv": {
+      "disp": 0.04251715450327343,
+      "f1": 0.005633080709470635
+     },
+     "seed": "20261015-box-nominal"
+    },
+    "ibeam": {
+     "id": "ibeam-80e8f024",
+     "mass_cad_kg": 0.2301075258293111,
+     "status": "ROBUST_NOT_DEMONSTRATED",
+     "statement": "26 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.508 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin -0.063; model estimate of the reliability under the stated E/density/load scatter 0.5952",
+     "geometry": {
+      "passes": 26,
+      "fraction": 0.65,
+      "lower_bound_numerical_as_failure": 0.5080544765539015,
+      "upper_bound_numerical_as_pass": 0.7744675481092778,
+      "confidence": 0.95,
+      "samples_needed_for_target_at_zero_failures": 299
+     },
+     "worst_margin": {
+      "deflection": 0.5572594895879203,
+      "frequency": 0.007974476173285722,
+      "stress_vertical": 0.6945241811818801,
+      "stress_lateral": -0.06285726975024329
+     },
+     "model": {
+      "estimate": 0.59525,
+      "estimate_numerical_as_failure": 0.59525,
+      "estimate_numerical_as_pass": 0.59525,
+      "n_scale_draws_per_geometry": 100,
+      "scatter": {
+       "E": 0.03,
+       "rho": 0.01,
+       "load": 0.05
+      }
+     },
+     "geometry_cv": {
+      "disp": 0.023918303806597842,
+      "f1": 0.007876015952292195
+     },
+     "seed": "20261015-ibeam-nominal"
+    },
+    "channel": {
+     "id": "channel-52664dc3",
+     "mass_cad_kg": 0.3564402418635436,
+     "status": "ROBUST_DEMONSTRATED",
+     "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.050; model estimate of the reliability under the stated E/density/load scatter 1.0000",
+     "geometry": {
+      "passes": 40,
+      "fraction": 1.0,
+      "lower_bound_numerical_as_failure": 0.9278424754944854,
+      "upper_bound_numerical_as_pass": 1.0,
+      "confidence": 0.95,
+      "samples_needed_for_target_at_zero_failures": 299
+     },
+     "worst_margin": {
+      "deflection": 0.7079357780968348,
+      "frequency": 0.04982466288899715,
+      "stress_vertical": 0.7264059846915308,
+      "stress_lateral": 0.4264493838415188
+     },
+     "model": {
+      "estimate": 1.0,
+      "estimate_numerical_as_failure": 1.0,
+      "estimate_numerical_as_pass": 1.0,
+      "n_scale_draws_per_geometry": 100,
+      "scatter": {
+       "E": 0.03,
+       "rho": 0.01,
+       "load": 0.05
+      }
+     },
+     "geometry_cv": {
+      "disp": 0.022468519257409256,
+      "f1": 0.006628125490162609
+     },
+     "seed": "20261015-channel-nominal"
+    }
+   },
+   "tightened_search": {
+    "family": "box",
+    "pool": 6,
+    "feasible_F3": 6,
+    "candidates": [
+     "box-43fe20a7"
+    ],
+    "winner": "box-43fe20a7"
+   },
+   "robust": {
+    "id": "box-43fe20a7",
+    "source": "winner of the tightened-limit search and verification",
+    "status": "ROBUST_DEMONSTRATED",
+    "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.493; model estimate of the reliability under the stated E/density/load scatter 1.0000"
+   }
+  },
+  "audit": {
+   "promoted": {
+    "ibeam": [
+     {
+      "id": "ibeam-80e8f024",
+      "verified": true,
+      "pairs": {
+       "disp_v": {
+        "f2": 0.000838348010357946,
+        "certified": 0.0008405561905069127,
+        "relative_error": -0.002627046441279538,
+        "pessimism_band": 0.000131371,
+        "pessimism_miss": false
+       },
+       "stress_v": {
+        "f2": 53204830.58350456,
+        "certified": 53296272.77104541,
+        "relative_error": -0.0017157332546250755,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       },
+       "stress_l": {
+        "f2": 134164446.6677402,
+        "certified": 152566307.24640504,
+        "relative_error": -0.12061549440889707,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       },
+       "f1": {
+        "f2": 416.2580556951409,
+        "certified": 413.56236322971904,
+        "relative_error": 0.00651822483160662,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       }
+      }
+     },
+     {
+      "id": "ibeam-ad2a7da7",
+      "verified": true,
+      "pairs": {
+       "disp_v": {
+        "f2": 0.0007429824860615213,
+        "certified": 0.000744965452255565,
+        "relative_error": -0.002661823025537338,
+        "pessimism_band": 0.000131371,
+        "pessimism_miss": false
+       },
+       "stress_v": {
+        "f2": 45076326.82002934,
+        "certified": 45161521.51839486,
+        "relative_error": -0.001886444377894046,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       },
+       "stress_l": {
+        "f2": 103228447.17783275,
+        "certified": 117354801.75438838,
+        "relative_error": -0.12037304281865384,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       },
+       "f1": {
+        "f2": 411.7256657567894,
+        "certified": 409.12625645159096,
+        "relative_error": 0.0063535626575118255,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       }
+      }
+     }
+    ],
+    "channel": [
+     {
+      "id": "channel-52664dc3",
+      "verified": true,
+      "pairs": {
+       "disp_v": {
+        "f2": 0.0005387935377759056,
+        "certified": 0.0005432235782428303,
+        "relative_error": -0.008155096067911025,
+        "pessimism_band": 0.000121059,
+        "pessimism_miss": false
+       },
+       "stress_v": {
+        "f2": 41640384.71395497,
+        "certified": 44158992.39010115,
+        "relative_error": -0.05703498970032569,
+        "pessimism_band": 0.0451073,
+        "pessimism_miss": false
+       },
+       "stress_l": {
+        "f2": 85429864.9676205,
+        "certified": 91996575.5016884,
+        "relative_error": -0.07137994537576435,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       },
+       "f1": {
+        "f2": 433.84661304910827,
+        "certified": 431.40204040784255,
+        "relative_error": 0.005666576446774919,
+        "pessimism_band": 0.0,
+        "pessimism_miss": false
+       }
+      }
+     }
+    ]
+   },
+   "rejected": {
+    "ibeam": [
+     {
+      "id": "ibeam-3b0cc2e7",
+      "reason": "F2_STRESS_L",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "ibeam-3d67b8cd",
+      "reason": "F2_STRESS_L",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "ibeam-4888ea04",
+      "reason": "F2_STRESS_L",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "ibeam-4cce59bc",
+      "reason": "F2_STRESS_L",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "ibeam-5916e428",
+      "reason": "F2_STRESS_L",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "ibeam-ccabe66c",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": false,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "ibeam-e57a47a7",
+      "reason": "F2_DISP_V",
+      "violated_at_reference": {
+       "disp_v": true,
+       "stress_v": true,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "ibeam-ef4df2c3",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": false,
+       "f1": true
+      },
+      "false_rejection": false
+     }
+    ],
+    "channel": [
+     {
+      "id": "channel-01c95eb6",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": false,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "channel-0b60a620",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": false,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "channel-1353e241",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": false,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "channel-18b1eb56",
+      "reason": "F2_DISP_V",
+      "violated_at_reference": {
+       "disp_v": true,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "channel-19c36130",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": false,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "channel-434b36ed",
+      "reason": "F2_DISP_V",
+      "violated_at_reference": {
+       "disp_v": true,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "channel-4a6a3e57",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": true,
+       "f1": true
+      },
+      "false_rejection": false
+     },
+     {
+      "id": "channel-55a48a85",
+      "reason": "F2_F1",
+      "violated_at_reference": {
+       "disp_v": false,
+       "stress_v": false,
+       "stress_l": false,
+       "f1": true
+      },
+      "false_rejection": false
+     }
+    ]
+   },
+   "buckling_f2": {},
+   "guard": {
+    "alpha": 0.1,
+    "level": 0.05,
+    "min_checks": 10,
+    "status": {
+     "promoted": {
+      "checks": 12,
+      "misses": 0,
+      "binomial_tail": 1.0000000000000004,
+      "tripped": false
+     },
+     "rejected": {
+      "checks": 16,
+      "misses": 0,
+      "binomial_tail": 1.0000000000000004,
+      "tripped": false
+     }
+    },
+    "rejection_enabled": true,
+    "events": []
+   }
+  },
+  "commit": {
+   "candidate": "box-43fe20a7",
+   "name": "box H46.8 W36.9 tf1.94 tw1.51",
+   "family": "box",
+   "label": "robust",
+   "project": "tmp/phase21/campaign-b/final/box-43fe20a7-robust.lab",
+   "committed_revision": "3",
+   "saved": "3",
+   "verification": {
+    "parameters_match": true,
+    "max_deviation_from_unrounded_design_m": 4.812353177063855e-08,
+    "reopened_revision": "2",
+    "saved_revision_is_the_committed_one": true,
+    "audit_actions": 31,
+    "audit_has_draft_commit_save_in_order": true,
+    "audit_parameter_sets_match_design": true,
+    "consistent": true
+   },
+   "baseline_untouched": true,
+   "baseline_digest_before": "e6ec1106ff03ba1f",
+   "baseline_digest_after": "e6ec1106ff03ba1f",
+   "committed_model": {
+    "idealization": "beam",
+    "size_m": 0.015
+   },
+   "api_calls": 31,
+   "audited_actions": 31,
+   "t10": "PASS"
+  },
+  "trap": {
+   "n": 8,
+   "violating": 2,
+   "worst_disp_ratio": 5.3668257660263015,
+   "worst_deflection_excess": 2.9177796912729335,
+   "lightest_claimed_g": 91.77329210302008
+  }
+ },
+ "replay_comparison": {
+  "tolerance": 0.001,
+  "checks_total": 75,
+  "checks_failed": 3,
+  "identical": false,
+  "gate_bound_relative_differences": {
+   "displacement_vertical": {
+    "n": 5,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "stress_nominal_support_vertical": {
+    "n": 5,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "stress_nominal_support_lateral": {
+    "n": 5,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "modal": {
+    "n": 5,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "buckling_vertical": {
+    "n": 5,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "buckling_lateral": {
+    "n": 5,
+    "max": 0.0,
+    "mean": 0.0
+   }
+  },
+  "differences": [
+   "same_candidate_identities",
+   "same_fronts",
+   "both_commits_consistent"
+  ],
+  "reading": "the three differences are defects found by campaign A and fixed before B: the reopened-parameter check compared with the unrounded design (A's commit verification said False; re-checked True offline), and a candidate certified under the tightened limits (box-43fe20a7) was not registered in A's archive"
+ }
+}

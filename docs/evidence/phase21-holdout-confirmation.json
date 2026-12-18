@@ -1,0 +1,3543 @@
+{
+ "scope": "Phase 20 F2 bands against designs they were not fitted on",
+ "designs_file": "docs/evidence/phase21-holdout-designs-confirmation.json",
+ "fingerprint": "c23c5e971ba8a2a8",
+ "bands_file": "/data/lab/docs/evidence/phase20-f2-calibration.json",
+ "reference": "shell 2.5 mm, static pair + 3 modes",
+ "families": {
+  "ibeam": {
+   "evaluated": 46,
+   "failed": 0,
+   "rows": [
+    {
+     "design": {
+      "bf": 39.3105,
+      "H": 35.997,
+      "tw": 1.81275,
+      "tf": 2.29373
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.160159,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.00148727,
+      "disp_l": 0.00326213,
+      "stress_v": 78753800.0,
+      "stress_l": 183321000.0,
+      "f1": 439.06,
+      "mass_kg": 0.162966,
+      "mesh_size_m": 0.0059995,
+      "dofs": 5934,
+      "seconds": 1.66171
+     },
+     "REF": {
+      "disp_v": 0.00149017,
+      "disp_l": 0.00329288,
+      "stress_v": 78879900.0,
+      "stress_l": 198075000.0,
+      "f1": 436.919,
+      "mass_kg": 0.162966,
+      "mesh_size_m": 0.0025,
+      "dofs": 28482,
+      "seconds": 31.5993
+     }
+    },
+    {
+     "design": {
+      "bf": 39.3105,
+      "H": 37.8865,
+      "tw": 1.89795,
+      "tf": 2.29373
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.164386,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.00132204,
+      "disp_l": 0.00325854,
+      "stress_v": 73561000.0,
+      "stress_l": 183157000.0,
+      "f1": 433.475,
+      "mass_kg": 0.167325,
+      "mesh_size_m": 0.00631442,
+      "dofs": 5658,
+      "seconds": 2.41573
+     },
+     "REF": {
+      "disp_v": 0.00132485,
+      "disp_l": 0.00329235,
+      "stress_v": 73663400.0,
+      "stress_l": 198065000.0,
+      "f1": 431.151,
+      "mass_kg": 0.167325,
+      "mesh_size_m": 0.0025,
+      "dofs": 29088,
+      "seconds": 9.93624
+     }
+    },
+    {
+     "design": {
+      "bf": 39.3105,
+      "H": 39.6979,
+      "tw": 1.89346,
+      "tf": 2.29373
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.166601,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.00119805,
+      "disp_l": 0.00325137,
+      "stress_v": 69405200.0,
+      "stress_l": 174100000.0,
+      "f1": 430.991,
+      "mass_kg": 0.169532,
+      "mesh_size_m": 0.00655175,
+      "dofs": 4560,
+      "seconds": 2.94511
+     },
+     "REF": {
+      "disp_v": 0.00120091,
+      "disp_l": 0.00329223,
+      "stress_v": 69525800.0,
+      "stress_l": 198064000.0,
+      "f1": 428.188,
+      "mass_kg": 0.169532,
+      "mesh_size_m": 0.0025,
+      "dofs": 29088,
+      "seconds": 15.3659
+     }
+    },
+    {
+     "design": {
+      "bf": 39.3105,
+      "H": 45.9793,
+      "tw": 1.80637,
+      "tf": 2.29373
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.172195,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000890905,
+      "disp_l": 0.00325141,
+      "stress_v": 58177500.0,
+      "stress_l": 174097000.0,
+      "f1": 423.294,
+      "mass_kg": 0.174992,
+      "mesh_size_m": 0.00655175,
+      "dofs": 4800,
+      "seconds": 1.76973
+     },
+     "REF": {
+      "disp_v": 0.000892775,
+      "disp_l": 0.00329227,
+      "stress_v": 58265400.0,
+      "stress_l": 198063000.0,
+      "f1": 420.522,
+      "mass_kg": 0.174992,
+      "mesh_size_m": 0.0025,
+      "dofs": 30906,
+      "seconds": 10.1396
+     }
+    },
+    {
+     "design": {
+      "bf": 39.3105,
+      "H": 45.9793,
+      "tw": 2.14737,
+      "tf": 2.57087
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.195627,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000793012,
+      "disp_l": 0.00289949,
+      "stress_v": 52197900.0,
+      "stress_l": 155305000.0,
+      "f1": 420.527,
+      "mass_kg": 0.199353,
+      "mesh_size_m": 0.00655175,
+      "dofs": 4800,
+      "seconds": 0.971793
+     },
+     "REF": {
+      "disp_v": 0.000794728,
+      "disp_l": 0.00293591,
+      "stress_v": 52280500.0,
+      "stress_l": 176678000.0,
+      "f1": 417.792,
+      "mass_kg": 0.199353,
+      "mesh_size_m": 0.0025,
+      "dofs": 30906,
+      "seconds": 24.6496
+     }
+    },
+    {
+     "design": {
+      "bf": 39.3619,
+      "H": 46.6528,
+      "tw": 2.1964,
+      "tf": 2.80248
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.209776,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000723463,
+      "disp_l": 0.00264971,
+      "stress_v": 47883400.0,
+      "stress_l": 142106000.0,
+      "f1": 424.663,
+      "mass_kg": 0.213931,
+      "mesh_size_m": 0.00656032,
+      "dofs": 4800,
+      "seconds": 2.25258
+     },
+     "REF": {
+      "disp_v": 0.000724967,
+      "disp_l": 0.00268293,
+      "stress_v": 47951600.0,
+      "stress_l": 161658000.0,
+      "f1": 421.907,
+      "mass_kg": 0.213931,
+      "mesh_size_m": 0.0025,
+      "dofs": 30906,
+      "seconds": 29.1724
+     }
+    },
+    {
+     "design": {
+      "bf": 50.4373,
+      "H": 48.1045,
+      "tw": 1.89458,
+      "tf": 2.89415
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.25118,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000578359,
+      "disp_l": 0.00123741,
+      "stress_v": 36653600.0,
+      "stress_l": 88241000.0,
+      "f1": 563.424,
+      "mass_kg": 0.254881,
+      "mesh_size_m": 0.00801742,
+      "dofs": 4554,
+      "seconds": 2.72433
+     },
+     "REF": {
+      "disp_v": 0.000579636,
+      "disp_l": 0.00125129,
+      "stress_v": 36703500.0,
+      "stress_l": 97193800.0,
+      "f1": 559.964,
+      "mass_kg": 0.254881,
+      "mesh_size_m": 0.0025,
+      "dofs": 38784,
+      "seconds": 26.9188
+     }
+    },
+    {
+     "design": {
+      "bf": 59.748,
+      "H": 46.6478,
+      "tw": 2.1964,
+      "tf": 2.80248
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.286896,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000536424,
+      "disp_l": 0.000780047,
+      "stress_v": 33008900.0,
+      "stress_l": 65149800.0,
+      "f1": 608.077,
+      "mass_kg": 0.291051,
+      "mesh_size_m": 0.00777463,
+      "dofs": 4692,
+      "seconds": 1.19515
+     },
+     "REF": {
+      "disp_v": 0.000537661,
+      "disp_l": 0.000786781,
+      "stress_v": 33069300.0,
+      "stress_l": 71852300.0,
+      "f1": 604.948,
+      "mass_kg": 0.291051,
+      "mesh_size_m": 0.0025,
+      "dofs": 40602,
+      "seconds": 20.0975
+     }
+    },
+    {
+     "design": {
+      "bf": 59.748,
+      "H": 46.7736,
+      "tw": 2.1964,
+      "tf": 2.86269
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.291761,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000526501,
+      "disp_l": 0.000763649,
+      "stress_v": 32357800.0,
+      "stress_l": 63778800.0,
+      "f1": 609.93,
+      "mass_kg": 0.296005,
+      "mesh_size_m": 0.0077956,
+      "dofs": 4692,
+      "seconds": 2.89755
+     },
+     "REF": {
+      "disp_v": 0.0005277,
+      "disp_l": 0.000770242,
+      "stress_v": 32416300.0,
+      "stress_l": 70340300.0,
+      "f1": 606.777,
+      "mass_kg": 0.296005,
+      "mesh_size_m": 0.0025,
+      "dofs": 40602,
+      "seconds": 32.9269
+     }
+    },
+    {
+     "design": {
+      "bf": 40.3616,
+      "H": 62.8018,
+      "tw": 1.27828,
+      "tf": 4.54654
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.294075,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000355381,
+      "disp_l": 0.00151797,
+      "stress_v": 23555000.0,
+      "stress_l": 83277200.0,
+      "f1": 471.84,
+      "mass_kg": 0.297998,
+      "mesh_size_m": 0.00672693,
+      "dofs": 5148,
+      "seconds": 2.56787
+     },
+     "REF": {
+      "disp_v": 0.000355775,
+      "disp_l": 0.00153745,
+      "stress_v": 23564800.0,
+      "stress_l": 95467600.0,
+      "f1": 468.588,
+      "mass_kg": 0.297998,
+      "mesh_size_m": 0.0025,
+      "dofs": 36966,
+      "seconds": 45.347
+     }
+    },
+    {
+     "design": {
+      "bf": 39.9708,
+      "H": 65.9057,
+      "tw": 2.69583,
+      "tf": 3.86571
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.314455,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000273335,
+      "disp_l": 0.00183301,
+      "stress_v": 23428300.0,
+      "stress_l": 99820400.0,
+      "f1": 414.407,
+      "mass_kg": 0.321489,
+      "mesh_size_m": 0.0066618,
+      "dofs": 5382,
+      "seconds": 2.67419
+     },
+     "REF": {
+      "disp_v": 0.000273773,
+      "disp_l": 0.00185651,
+      "stress_v": 23449000.0,
+      "stress_l": 113578000.0,
+      "f1": 411.656,
+      "mass_kg": 0.321489,
+      "mesh_size_m": 0.0025,
+      "dofs": 35148,
+      "seconds": 25.3664
+     }
+    },
+    {
+     "design": {
+      "bf": 39.4649,
+      "H": 65.6501,
+      "tw": 2.94439,
+      "tf": 4.12275
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.33374,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000260444,
+      "disp_l": 0.00178417,
+      "stress_v": 22432200.0,
+      "stress_l": 95999300.0,
+      "f1": 408.021,
+      "mass_kg": 0.341934,
+      "mesh_size_m": 0.00657748,
+      "dofs": 5520,
+      "seconds": 2.71511
+     },
+     "REF": {
+      "disp_v": 0.000260852,
+      "disp_l": 0.00180642,
+      "stress_v": 22451900.0,
+      "stress_l": 109193000.0,
+      "f1": 405.392,
+      "mass_kg": 0.341934,
+      "mesh_size_m": 0.0025,
+      "dofs": 35148,
+      "seconds": 31.4139
+     }
+    },
+    {
+     "design": {
+      "bf": 55.716,
+      "H": 65.1837,
+      "tw": 3.57494,
+      "tf": 3.35366
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.393359,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000222543,
+      "disp_l": 0.000792684,
+      "stress_v": 19008000.0,
+      "stress_l": 59260500.0,
+      "f1": 558.953,
+      "mass_kg": 0.401452,
+      "mesh_size_m": 0.009286,
+      "dofs": 3360,
+      "seconds": 2.41393
+     },
+     "REF": {
+      "disp_v": 0.000223293,
+      "disp_l": 0.00080455,
+      "stress_v": 19059400.0,
+      "stress_l": 68999900.0,
+      "f1": 554.451,
+      "mass_kg": 0.401452,
+      "mesh_size_m": 0.0025,
+      "dofs": 44844,
+      "seconds": 39.0134
+     }
+    },
+    {
+     "design": {
+      "bf": 38.4694,
+      "H": 69.3594,
+      "tw": 3.01661,
+      "tf": 5.94045
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.425548,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000194056,
+      "disp_l": 0.00133576,
+      "stress_v": 16510000.0,
+      "stress_l": 70067400.0,
+      "f1": 417.478,
+      "mass_kg": 0.437644,
+      "mesh_size_m": 0.00641157,
+      "dofs": 5520,
+      "seconds": 2.68635
+     },
+     "REF": {
+      "disp_v": 0.000194309,
+      "disp_l": 0.0013533,
+      "stress_v": 16520400.0,
+      "stress_l": 79737200.0,
+      "f1": 414.701,
+      "mass_kg": 0.437644,
+      "mesh_size_m": 0.0025,
+      "dofs": 35754,
+      "seconds": 22.1769
+     }
+    },
+    {
+     "design": {
+      "bf": 37.0797,
+      "H": 59.1308,
+      "tw": 2.67845,
+      "tf": 4.36839
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.309782,
+     "f2_cv": 0.00400198,
+     "F2": {
+      "disp_v": 0.000335737,
+      "disp_l": 0.00202723,
+      "stress_v": 26375100.0,
+      "stress_l": 102635000.0,
+      "f1": 398.399,
+      "mass_kg": 0.317679,
+      "mesh_size_m": 0.00617995,
+      "dofs": 5544,
+      "seconds": 2.63046
+     },
+     "REF": {
+      "disp_v": 0.000336229,
+      "disp_l": 0.00205243,
+      "stress_v": 26396500.0,
+      "stress_l": 116750000.0,
+      "f1": 395.85,
+      "mass_kg": 0.317679,
+      "mesh_size_m": 0.0025,
+      "dofs": 33330,
+      "seconds": 34.9175
+     }
+    },
+    {
+     "design": {
+      "bf": 36.1792,
+      "H": 62.555,
+      "tw": 2.30042,
+      "tf": 4.54654
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.305077,
+     "f2_cv": 0.0133033,
+     "F2": {
+      "disp_v": 0.00031221,
+      "disp_l": 0.00209703,
+      "stress_v": 24835100.0,
+      "stress_l": 103596000.0,
+      "f1": 394.679,
+      "mass_kg": 0.312136,
+      "mesh_size_m": 0.00602987,
+      "dofs": 5934,
+      "seconds": 2.96258
+     },
+     "REF": {
+      "disp_v": 0.000312597,
+      "disp_l": 0.00212286,
+      "stress_v": 24849800.0,
+      "stress_l": 117842000.0,
+      "f1": 392.172,
+      "mass_kg": 0.312136,
+      "mesh_size_m": 0.0025,
+      "dofs": 34542,
+      "seconds": 25.7825
+     }
+    },
+    {
+     "design": {
+      "bf": 36.8348,
+      "H": 64.8517,
+      "tw": 2.67845,
+      "tf": 4.36839
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.31868,
+     "f2_cv": 0.0295715,
+     "F2": {
+      "disp_v": 0.000279189,
+      "disp_l": 0.00206664,
+      "stress_v": 23539000.0,
+      "stress_l": 103961000.0,
+      "f1": 388.502,
+      "mass_kg": 0.326578,
+      "mesh_size_m": 0.00613913,
+      "dofs": 5796,
+      "seconds": 2.53422
+     },
+     "REF": {
+      "disp_v": 0.000279574,
+      "disp_l": 0.00209254,
+      "stress_v": 23555700.0,
+      "stress_l": 118273000.0,
+      "f1": 385.993,
+      "mass_kg": 0.326578,
+      "mesh_size_m": 0.0025,
+      "dofs": 35148,
+      "seconds": 28.8201
+     }
+    },
+    {
+     "design": {
+      "bf": 38.5427,
+      "H": 48.2608,
+      "tw": 1.89796,
+      "tf": 2.29373
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.1753,
+     "f2_cv": 0.0357344,
+     "F2": {
+      "disp_v": 0.000807112,
+      "disp_l": 0.00344498,
+      "stress_v": 55355300.0,
+      "stress_l": 181003000.0,
+      "f1": 407.43,
+      "mass_kg": 0.178238,
+      "mesh_size_m": 0.00642378,
+      "dofs": 5040,
+      "seconds": 2.62589
+     },
+     "REF": {
+      "disp_v": 0.000808758,
+      "disp_l": 0.00348938,
+      "stress_v": 55434800.0,
+      "stress_l": 205989000.0,
+      "f1": 404.714,
+      "mass_kg": 0.178238,
+      "mesh_size_m": 0.0025,
+      "dofs": 31512,
+      "seconds": 30.9418
+     }
+    },
+    {
+     "design": {
+      "bf": 35.7047,
+      "H": 69.3594,
+      "tw": 2.95971,
+      "tf": 5.89334
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.399086,
+     "f2_cv": 0.0382494,
+     "F2": {
+      "disp_v": 0.000205748,
+      "disp_l": 0.00168035,
+      "stress_v": 17763800.0,
+      "stress_l": 81986300.0,
+      "f1": 384.7,
+      "mass_kg": 0.41086,
+      "mesh_size_m": 0.00595078,
+      "dofs": 6336,
+      "seconds": 2.70523
+     },
+     "REF": {
+      "disp_v": 0.000205978,
+      "disp_l": 0.0017009,
+      "stress_v": 17772800.0,
+      "stress_l": 93232500.0,
+      "f1": 382.327,
+      "mass_kg": 0.41086,
+      "mesh_size_m": 0.0025,
+      "dofs": 35754,
+      "seconds": 30.5903
+     }
+    },
+    {
+     "design": {
+      "bf": 39.3105,
+      "H": 36.7868,
+      "tw": 1.47275,
+      "tf": 2.19699
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.148794,
+     "f2_cv": 0.0411845,
+     "F2": {
+      "disp_v": 0.00152497,
+      "disp_l": 0.00340538,
+      "stress_v": 80892300.0,
+      "stress_l": 191315000.0,
+      "f1": 446.063,
+      "mass_kg": 0.150978,
+      "mesh_size_m": 0.00613113,
+      "dofs": 5796,
+      "seconds": 2.82493
+     },
+     "REF": {
+      "disp_v": 0.00152773,
+      "disp_l": 0.00343906,
+      "stress_v": 80974600.0,
+      "stress_l": 206803000.0,
+      "f1": 443.769,
+      "mass_kg": 0.150978,
+      "mesh_size_m": 0.0025,
+      "dofs": 28482,
+      "seconds": 22.5215
+     }
+    },
+    {
+     "design": {
+      "bf": 37.355,
+      "H": 40.4877,
+      "tw": 2.84981,
+      "tf": 2.48278
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.193536,
+     "f2_cv": 0.0539585,
+     "F2": {
+      "disp_v": 0.00103419,
+      "disp_l": 0.00348582,
+      "stress_v": 63063600.0,
+      "stress_l": 177786000.0,
+      "f1": 385.642,
+      "mass_kg": 0.198312,
+      "mesh_size_m": 0.00622583,
+      "dofs": 5040,
+      "seconds": 2.83837
+     },
+     "REF": {
+      "disp_v": 0.00103684,
+      "disp_l": 0.00352868,
+      "stress_v": 63198200.0,
+      "stress_l": 202230000.0,
+      "f1": 383.213,
+      "mass_kg": 0.198312,
+      "mesh_size_m": 0.0025,
+      "dofs": 29694,
+      "seconds": 45.9364
+     }
+    },
+    {
+     "design": {
+      "bf": 37.8668,
+      "H": 59.005,
+      "tw": 4.39327,
+      "tf": 4.30818
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2121,
+     "f2_mass_kg": 0.36966,
+     "f2_cv": 0.0643641,
+     "F2": {
+      "disp_v": 0.000288742,
+      "disp_l": 0.00191567,
+      "stress_v": 24198600.0,
+      "stress_l": 99211000.0,
+      "f1": 374.254,
+      "mass_kg": 0.382436,
+      "mesh_size_m": 0.00631113,
+      "dofs": 5412,
+      "seconds": 2.76491
+     },
+     "REF": {
+      "disp_v": 0.0002893,
+      "disp_l": 0.00193963,
+      "stress_v": 24229000.0,
+      "stress_l": 112841000.0,
+      "f1": 371.857,
+      "mass_kg": 0.382436,
+      "mesh_size_m": 0.0025,
+      "dofs": 33330,
+      "seconds": 29.7172
+     }
+    },
+    {
+     "design": {
+      "bf": 48.5533,
+      "H": 67.5348,
+      "tw": 2.53861,
+      "tf": 1.9807
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.238766,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.00034422,
+      "disp_l": 0.00201172,
+      "stress_v": 31652900.0,
+      "stress_l": 132019000.0,
+      "f1": 448.695,
+      "mass_kg": 0.24216,
+      "mesh_size_m": 0.00809222,
+      "dofs": 4224,
+      "seconds": 2.90792
+     },
+     "REF": {
+      "disp_v": 0.0003452,
+      "disp_l": 0.00204021,
+      "stress_v": 31713400.0,
+      "stress_l": 152343000.0,
+      "f1": 445.308,
+      "mass_kg": 0.24216,
+      "mesh_size_m": 0.0025,
+      "dofs": 41208,
+      "seconds": 31.6451
+     }
+    },
+    {
+     "design": {
+      "bf": 51.4395,
+      "H": 67.5348,
+      "tw": 2.53861,
+      "tf": 1.9807
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.246483,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000332116,
+      "disp_l": 0.00169864,
+      "stress_v": 30256100.0,
+      "stress_l": 117720000.0,
+      "f1": 478.543,
+      "mass_kg": 0.249877,
+      "mesh_size_m": 0.00857325,
+      "dofs": 3906,
+      "seconds": 2.72586
+     },
+     "REF": {
+      "disp_v": 0.000333138,
+      "disp_l": 0.00172237,
+      "stress_v": 30321500.0,
+      "stress_l": 136449000.0,
+      "f1": 474.856,
+      "mass_kg": 0.249877,
+      "mesh_size_m": 0.0025,
+      "dofs": 43632,
+      "seconds": 23.6966
+     }
+    },
+    {
+     "design": {
+      "bf": 48.5533,
+      "H": 67.5348,
+      "tw": 2.71768,
+      "tf": 2.18862
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.259316,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000317021,
+      "disp_l": 0.00182014,
+      "stress_v": 29049700.0,
+      "stress_l": 119469000.0,
+      "f1": 453.772,
+      "mass_kg": 0.263331,
+      "mesh_size_m": 0.00809222,
+      "dofs": 4224,
+      "seconds": 2.6108
+     },
+     "REF": {
+      "disp_v": 0.00031791,
+      "disp_l": 0.00184591,
+      "stress_v": 29105100.0,
+      "stress_l": 137858000.0,
+      "f1": 450.363,
+      "mass_kg": 0.263331,
+      "mesh_size_m": 0.0025,
+      "dofs": 41208,
+      "seconds": 28.3263
+     }
+    },
+    {
+     "design": {
+      "bf": 53.6354,
+      "H": 56.571,
+      "tw": 2.8609,
+      "tf": 3.70729
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.363363,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000307534,
+      "disp_l": 0.000803013,
+      "stress_v": 22521100.0,
+      "stress_l": 57867500.0,
+      "f1": 580.096,
+      "mass_kg": 0.370522,
+      "mesh_size_m": 0.00893923,
+      "dofs": 3306,
+      "seconds": 2.41809
+     },
+     "REF": {
+      "disp_v": 0.000308462,
+      "disp_l": 0.000814898,
+      "stress_v": 22572100.0,
+      "stress_l": 67115000.0,
+      "f1": 575.478,
+      "mass_kg": 0.370522,
+      "mesh_size_m": 0.0025,
+      "dofs": 40602,
+      "seconds": 43.3052
+     }
+    },
+    {
+     "design": {
+      "bf": 53.6354,
+      "H": 58.4032,
+      "tw": 2.8609,
+      "tf": 3.70729
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.366901,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000288506,
+      "disp_l": 0.000802986,
+      "stress_v": 21633300.0,
+      "stress_l": 57867900.0,
+      "f1": 576.675,
+      "mass_kg": 0.37406,
+      "mesh_size_m": 0.00893923,
+      "dofs": 3480,
+      "seconds": 2.18914
+     },
+     "REF": {
+      "disp_v": 0.000289335,
+      "disp_l": 0.000814869,
+      "stress_v": 21685900.0,
+      "stress_l": 67113600.0,
+      "f1": 572.136,
+      "mass_kg": 0.37406,
+      "mesh_size_m": 0.0025,
+      "dofs": 40602,
+      "seconds": 45.1061
+     }
+    },
+    {
+     "design": {
+      "bf": 42.8869,
+      "H": 63.7143,
+      "tw": 2.73751,
+      "tf": 4.7604
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.375754,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000248064,
+      "disp_l": 0.00120893,
+      "stress_v": 19779800.0,
+      "stress_l": 70423300.0,
+      "f1": 466.787,
+      "mass_kg": 0.384551,
+      "mesh_size_m": 0.00714782,
+      "dofs": 4752,
+      "seconds": 2.11597
+     },
+     "REF": {
+      "disp_v": 0.000248487,
+      "disp_l": 0.00122534,
+      "stress_v": 19799600.0,
+      "stress_l": 80767600.0,
+      "f1": 463.495,
+      "mass_kg": 0.384551,
+      "mesh_size_m": 0.0025,
+      "dofs": 36966,
+      "seconds": 29.8134
+     }
+    },
+    {
+     "design": {
+      "bf": 42.8869,
+      "H": 66.1641,
+      "tw": 2.73751,
+      "tf": 4.76339
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.380443,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000230073,
+      "disp_l": 0.0012081,
+      "stress_v": 18838300.0,
+      "stress_l": 70374800.0,
+      "f1": 463.632,
+      "mass_kg": 0.389245,
+      "mesh_size_m": 0.00714782,
+      "dofs": 4752,
+      "seconds": 2.27377
+     },
+     "REF": {
+      "disp_v": 0.000230459,
+      "disp_l": 0.0012245,
+      "stress_v": 18857700.0,
+      "stress_l": 80711800.0,
+      "f1": 460.351,
+      "mass_kg": 0.389245,
+      "mesh_size_m": 0.0025,
+      "dofs": 37572,
+      "seconds": 20.344
+     }
+    },
+    {
+     "design": {
+      "bf": 42.6598,
+      "H": 66.1641,
+      "tw": 2.73751,
+      "tf": 4.84444
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.383351,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000228823,
+      "disp_l": 0.00120731,
+      "stress_v": 18702000.0,
+      "stress_l": 69966000.0,
+      "f1": 462.116,
+      "mass_kg": 0.392302,
+      "mesh_size_m": 0.00710997,
+      "dofs": 4884,
+      "seconds": 2.2101
+     },
+     "REF": {
+      "disp_v": 0.000229191,
+      "disp_l": 0.00122306,
+      "stress_v": 18717900.0,
+      "stress_l": 80205400.0,
+      "f1": 458.965,
+      "mass_kg": 0.392302,
+      "mesh_size_m": 0.0025,
+      "dofs": 37572,
+      "seconds": 45.2072
+     }
+    },
+    {
+     "design": {
+      "bf": 43.091,
+      "H": 66.1641,
+      "tw": 4.78772,
+      "tf": 4.67466
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.455547,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000192714,
+      "disp_l": 0.00120442,
+      "stress_v": 17417000.0,
+      "stress_l": 70694300.0,
+      "f1": 424.08,
+      "mass_kg": 0.470654,
+      "mesh_size_m": 0.00718183,
+      "dofs": 4752,
+      "seconds": 2.14735
+     },
+     "REF": {
+      "disp_v": 0.000193425,
+      "disp_l": 0.00122052,
+      "stress_v": 17445500.0,
+      "stress_l": 81046200.0,
+      "f1": 421.157,
+      "mass_kg": 0.470654,
+      "mesh_size_m": 0.0025,
+      "dofs": 37572,
+      "seconds": 26.6804
+     }
+    },
+    {
+     "design": {
+      "bf": 44.18,
+      "H": 66.1713,
+      "tw": 4.75435,
+      "tf": 4.8587
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.470958,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000186214,
+      "disp_l": 0.00107752,
+      "stress_v": 16669100.0,
+      "stress_l": 64769700.0,
+      "f1": 440.701,
+      "mass_kg": 0.486551,
+      "mesh_size_m": 0.00736333,
+      "dofs": 4620,
+      "seconds": 1.91084
+     },
+     "REF": {
+      "disp_v": 0.00018663,
+      "disp_l": 0.00109217,
+      "stress_v": 16693700.0,
+      "stress_l": 74267400.0,
+      "f1": 437.611,
+      "mass_kg": 0.486551,
+      "mesh_size_m": 0.0025,
+      "dofs": 37572,
+      "seconds": 36.0845
+     }
+    },
+    {
+     "design": {
+      "bf": 49.8931,
+      "H": 64.5167,
+      "tw": 4.78745,
+      "tf": 4.90104
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.506925,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000180233,
+      "disp_l": 0.000748424,
+      "stress_v": 15484000.0,
+      "stress_l": 50498300.0,
+      "f1": 508.664,
+      "mass_kg": 0.522763,
+      "mesh_size_m": 0.00831552,
+      "dofs": 4032,
+      "seconds": 1.84303
+     },
+     "REF": {
+      "disp_v": 0.000180705,
+      "disp_l": 0.000758648,
+      "stress_v": 15514200.0,
+      "stress_l": 58229700.0,
+      "f1": 505.044,
+      "mass_kg": 0.522763,
+      "mesh_size_m": 0.0025,
+      "dofs": 39390,
+      "seconds": 27.3031
+     }
+    },
+    {
+     "design": {
+      "bf": 59.2388,
+      "H": 65.338,
+      "tw": 3.30484,
+      "tf": 4.85871
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.512639,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000178457,
+      "disp_l": 0.000458182,
+      "stress_v": 13848500.0,
+      "stress_l": 36213900.0,
+      "f1": 641.674,
+      "mass_kg": 0.523478,
+      "mesh_size_m": 0.00987313,
+      "dofs": 3240,
+      "seconds": 1.92002
+     },
+     "REF": {
+      "disp_v": 0.00017896,
+      "disp_l": 0.000465111,
+      "stress_v": 13883400.0,
+      "stress_l": 42152000.0,
+      "f1": 636.535,
+      "mass_kg": 0.523478,
+      "mesh_size_m": 0.0025,
+      "dofs": 44844,
+      "seconds": 34.9389
+     }
+    },
+    {
+     "design": {
+      "bf": 58.0571,
+      "H": 63.0604,
+      "tw": 4.73208,
+      "tf": 4.75853
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.543986,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000174564,
+      "disp_l": 0.000494764,
+      "stress_v": 14337000.0,
+      "stress_l": 38463700.0,
+      "f1": 601.826,
+      "mass_kg": 0.559185,
+      "mesh_size_m": 0.00967618,
+      "dofs": 3240,
+      "seconds": 1.79279
+     },
+     "REF": {
+      "disp_v": 0.000175167,
+      "disp_l": 0.000502225,
+      "stress_v": 14381300.0,
+      "stress_l": 44780000.0,
+      "f1": 597.046,
+      "mass_kg": 0.559185,
+      "mesh_size_m": 0.0025,
+      "dofs": 44238,
+      "seconds": 38.0984
+     }
+    },
+    {
+     "design": {
+      "bf": 58.1811,
+      "H": 63.9598,
+      "tw": 4.73208,
+      "tf": 4.74731
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.546845,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000169516,
+      "disp_l": 0.000492849,
+      "stress_v": 14070300.0,
+      "stress_l": 38391300.0,
+      "f1": 601.265,
+      "mass_kg": 0.562009,
+      "mesh_size_m": 0.00969685,
+      "dofs": 3240,
+      "seconds": 1.67124
+     },
+     "REF": {
+      "disp_v": 0.000170098,
+      "disp_l": 0.000500262,
+      "stress_v": 14111900.0,
+      "stress_l": 44693600.0,
+      "f1": 596.493,
+      "mass_kg": 0.562009,
+      "mesh_size_m": 0.0025,
+      "dofs": 44238,
+      "seconds": 31.7824
+     }
+    },
+    {
+     "design": {
+      "bf": 58.0792,
+      "H": 66.2739,
+      "tw": 4.75444,
+      "tf": 4.86597
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.562982,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000155447,
+      "disp_l": 0.000483231,
+      "stress_v": 13213800.0,
+      "stress_l": 37582900.0,
+      "f1": 598.113,
+      "mass_kg": 0.578599,
+      "mesh_size_m": 0.00967987,
+      "dofs": 3240,
+      "seconds": 1.57704
+     },
+     "REF": {
+      "disp_v": 0.000155966,
+      "disp_l": 0.000490513,
+      "stress_v": 13250800.0,
+      "stress_l": 43753300.0,
+      "f1": 593.343,
+      "mass_kg": 0.578599,
+      "mesh_size_m": 0.0025,
+      "dofs": 44844,
+      "seconds": 21.2681
+     }
+    },
+    {
+     "design": {
+      "bf": 59.2211,
+      "H": 66.334,
+      "tw": 4.75491,
+      "tf": 4.8587
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.57016,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000153382,
+      "disp_l": 0.000457448,
+      "stress_v": 12994000.0,
+      "stress_l": 36221500.0,
+      "f1": 610.434,
+      "mass_kg": 0.585755,
+      "mesh_size_m": 0.00987018,
+      "dofs": 3240,
+      "seconds": 1.54809
+     },
+     "REF": {
+      "disp_v": 0.000153895,
+      "disp_l": 0.000464188,
+      "stress_v": 13031100.0,
+      "stress_l": 42153400.0,
+      "f1": 605.657,
+      "mass_kg": 0.585755,
+      "mesh_size_m": 0.0025,
+      "dofs": 44844,
+      "seconds": 35.4272
+     }
+    },
+    {
+     "design": {
+      "bf": 51.6092,
+      "H": 66.1641,
+      "tw": 4.83338,
+      "tf": 1.61005
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.317533,
+     "f2_cv": 0.0197084,
+     "F2": {
+      "disp_v": 0.000301146,
+      "disp_l": 0.00203762,
+      "stress_v": 29290300.0,
+      "stress_l": 141853000.0,
+      "f1": 392.117,
+      "mass_kg": 0.322786,
+      "mesh_size_m": 0.00860153,
+      "dofs": 3906,
+      "seconds": 1.43596
+     },
+     "REF": {
+      "disp_v": 0.000303213,
+      "disp_l": 0.00206544,
+      "stress_v": 29400600.0,
+      "stress_l": 164402000.0,
+      "f1": 389.299,
+      "mass_kg": 0.322786,
+      "mesh_size_m": 0.0025,
+      "dofs": 43026,
+      "seconds": 41.343
+     }
+    },
+    {
+     "design": {
+      "bf": 39.0083,
+      "H": 55.1419,
+      "tw": 5.78866,
+      "tf": 5.32861
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.454428,
+     "f2_cv": 0.021175,
+     "F2": {
+      "disp_v": 0.000271001,
+      "disp_l": 0.00141038,
+      "stress_v": 21610500.0,
+      "stress_l": 75243500.0,
+      "f1": 391.53,
+      "mass_kg": 0.475249,
+      "mesh_size_m": 0.00650138,
+      "dofs": 5040,
+      "seconds": 1.55881
+     },
+     "REF": {
+      "disp_v": 0.000271871,
+      "disp_l": 0.00142814,
+      "stress_v": 21647500.0,
+      "stress_l": 85574500.0,
+      "f1": 389.027,
+      "mass_kg": 0.475249,
+      "mesh_size_m": 0.0025,
+      "dofs": 32118,
+      "seconds": 23.6454
+     }
+    },
+    {
+     "design": {
+      "bf": 38.9412,
+      "H": 55.1419,
+      "tw": 5.78866,
+      "tf": 5.11638
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.444447,
+     "f2_cv": 0.0317887,
+     "F2": {
+      "disp_v": 0.000276957,
+      "disp_l": 0.00147517,
+      "stress_v": 22161900.0,
+      "stress_l": 78568500.0,
+      "f1": 387.285,
+      "mass_kg": 0.464438,
+      "mesh_size_m": 0.0064902,
+      "dofs": 5040,
+      "seconds": 1.54478
+     },
+     "REF": {
+      "disp_v": 0.000277857,
+      "disp_l": 0.00149376,
+      "stress_v": 22200700.0,
+      "stress_l": 89360700.0,
+      "f1": 384.805,
+      "mass_kg": 0.464438,
+      "mesh_size_m": 0.0025,
+      "dofs": 32724,
+      "seconds": 26.718
+     }
+    },
+    {
+     "design": {
+      "bf": 38.9412,
+      "H": 56.1236,
+      "tw": 5.78866,
+      "tf": 5.11638
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.448283,
+     "f2_cv": 0.0356519,
+     "F2": {
+      "disp_v": 0.000266164,
+      "disp_l": 0.00147468,
+      "stress_v": 21617000.0,
+      "stress_l": 78549500.0,
+      "f1": 385.739,
+      "mass_kg": 0.468274,
+      "mesh_size_m": 0.0064902,
+      "dofs": 5040,
+      "seconds": 1.71827
+     },
+     "REF": {
+      "disp_v": 0.000267031,
+      "disp_l": 0.00149326,
+      "stress_v": 21654700.0,
+      "stress_l": 89338100.0,
+      "f1": 383.27,
+      "mass_kg": 0.468274,
+      "mesh_size_m": 0.0025,
+      "dofs": 32724,
+      "seconds": 36.3459
+     }
+    },
+    {
+     "design": {
+      "bf": 48.5533,
+      "H": 65.5188,
+      "tw": 5.20243,
+      "tf": 1.9807
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.345996,
+     "f2_cv": 0.0463586,
+     "F2": {
+      "disp_v": 0.000277992,
+      "disp_l": 0.00197494,
+      "stress_v": 26740200.0,
+      "stress_l": 129848000.0,
+      "f1": 381.801,
+      "mass_kg": 0.352952,
+      "mesh_size_m": 0.00809222,
+      "dofs": 4032,
+      "seconds": 1.67587
+     },
+     "REF": {
+      "disp_v": 0.000279666,
+      "disp_l": 0.00200233,
+      "stress_v": 26831600.0,
+      "stress_l": 149815000.0,
+      "f1": 379.04,
+      "mass_kg": 0.352952,
+      "mesh_size_m": 0.0025,
+      "dofs": 40602,
+      "seconds": 30.3008
+     }
+    },
+    {
+     "design": {
+      "bf": 42.9405,
+      "H": 66.5253,
+      "tw": 2.73751,
+      "tf": 1.86397
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.224092,
+     "f2_cv": 0.0527357,
+     "F2": {
+      "disp_v": 0.000386139,
+      "disp_l": 0.00306602,
+      "stress_v": 36247100.0,
+      "stress_l": 178966000.0,
+      "f1": 378.906,
+      "mass_kg": 0.227536,
+      "mesh_size_m": 0.00715675,
+      "dofs": 4968,
+      "seconds": 2.15204
+     },
+     "REF": {
+      "disp_v": 0.000387111,
+      "disp_l": 0.00310738,
+      "stress_v": 36308600.0,
+      "stress_l": 205242000.0,
+      "f1": 376.248,
+      "mass_kg": 0.227536,
+      "mesh_size_m": 0.0025,
+      "dofs": 38178,
+      "seconds": 18.237
+     }
+    },
+    {
+     "design": {
+      "bf": 48.5533,
+      "H": 69.5269,
+      "tw": 5.20243,
+      "tf": 1.9807
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.360071,
+     "f2_cv": 0.0650546,
+     "F2": {
+      "disp_v": 0.000242758,
+      "disp_l": 0.00197215,
+      "stress_v": 24547400.0,
+      "stress_l": 129693000.0,
+      "f1": 374.314,
+      "mass_kg": 0.367027,
+      "mesh_size_m": 0.00809222,
+      "dofs": 4224,
+      "seconds": 1.77088
+     },
+     "REF": {
+      "disp_v": 0.000244172,
+      "disp_l": 0.00199945,
+      "stress_v": 24625900.0,
+      "stress_l": 149641000.0,
+      "f1": 371.618,
+      "mass_kg": 0.367027,
+      "mesh_size_m": 0.0025,
+      "dofs": 41814,
+      "seconds": 28.3142
+     }
+    },
+    {
+     "design": {
+      "bf": 47.6242,
+      "H": 66.7792,
+      "tw": 4.51522,
+      "tf": 1.66624
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.300498,
+     "f2_cv": 0.0880955,
+     "F2": {
+      "disp_v": 0.000311988,
+      "disp_l": 0.00249389,
+      "stress_v": 30586100.0,
+      "stress_l": 160882000.0,
+      "f1": 364.762,
+      "mass_kg": 0.305577,
+      "mesh_size_m": 0.00793737,
+      "dofs": 4356,
+      "seconds": 1.99422
+     },
+     "REF": {
+      "disp_v": 0.000313175,
+      "disp_l": 0.00252769,
+      "stress_v": 30681900.0,
+      "stress_l": 185589000.0,
+      "f1": 362.185,
+      "mass_kg": 0.305577,
+      "mesh_size_m": 0.0025,
+      "dofs": 41208,
+      "seconds": 27.6039
+     }
+    }
+   ],
+   "bands": {
+    "disp_v": {
+     "n": 46,
+     "pessimism": 0.0,
+     "optimism": 0.00476867
+    },
+    "disp_l": {
+     "n": 46,
+     "pessimism": 0.0,
+     "optimism": 0.0146315
+    },
+    "stress_v": {
+     "n": 46,
+     "pessimism": 0.0,
+     "optimism": 0.00289935
+    },
+    "stress_l": {
+     "n": 46,
+     "pessimism": 0.0,
+     "optimism": 0.141131
+    },
+    "f1": {
+     "n": 46,
+     "pessimism": 0.0,
+     "optimism": 0.00772349
+    }
+   },
+   "coverage": {
+    "optimiser": {
+     "disp_v": {
+      "n": 46,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.00476867,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 3,
+      "optimism_coverage": 0.934783,
+      "optimism_max_miss": 0.00204964,
+      "optimism_binomial_tail": 0.851625,
+      "signed_mean": -0.00263012,
+      "signed_median": -0.00234298,
+      "signed_min": -0.00681831,
+      "signed_max": -0.00110792,
+      "abs_mean": 0.00263012,
+      "abs_max": 0.00681831
+     },
+     "disp_l": {
+      "n": 46,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.0146315,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 5,
+      "optimism_coverage": 0.891304,
+      "optimism_max_miss": 0.000265963,
+      "optimism_binomial_tail": 0.492683,
+      "signed_mean": -0.0127844,
+      "signed_median": -0.0128033,
+      "signed_min": -0.0148975,
+      "signed_max": -0.00855911,
+      "abs_mean": 0.0127844,
+      "abs_max": 0.0148975
+     },
+     "stress_v": {
+      "n": 46,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.00289935,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 6,
+      "optimism_coverage": 0.869565,
+      "optimism_max_miss": 0.00085145,
+      "optimism_binomial_tail": 0.310334,
+      "signed_mean": -0.00176773,
+      "signed_median": -0.00170112,
+      "signed_min": -0.0037508,
+      "signed_max": -0.000414142,
+      "abs_mean": 0.00176773,
+      "abs_max": 0.0037508
+     },
+     "stress_l": {
+      "n": 46,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.141131,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 1,
+      "optimism_coverage": 0.978261,
+      "optimism_max_miss": 2.03915e-05,
+      "optimism_binomial_tail": 0.992145,
+      "signed_mean": -0.122812,
+      "signed_median": -0.124482,
+      "signed_min": -0.141151,
+      "signed_max": -0.0744882,
+      "abs_mean": 0.122812,
+      "abs_max": 0.141151
+     },
+     "f1": {
+      "n": 46,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.00772349,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 9,
+      "optimism_coverage": 0.804348,
+      "optimism_max_miss": 0.000396592,
+      "optimism_binomial_tail": 0.0363645,
+      "signed_mean": 0.00683967,
+      "signed_median": 0.00678679,
+      "signed_min": 0.00490005,
+      "signed_max": 0.00812008,
+      "abs_mean": 0.00683967,
+      "abs_max": 0.00812008
+     }
+    },
+    "generic_all": {
+     "disp_v": null,
+     "disp_l": null,
+     "stress_v": null,
+     "stress_l": null,
+     "f1": null
+    },
+    "all": {
+     "disp_v": {
+      "n": 46,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.00476867,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 3,
+      "optimism_coverage": 0.934783,
+      "optimism_max_miss": 0.00204964,
+      "optimism_binomial_tail": 0.851625,
+      "signed_mean": -0.00263012,
+      "signed_median": -0.00234298,
+      "signed_min": -0.00681831,
+      "signed_max": -0.00110792,
+      "abs_mean": 0.00263012,
+      "abs_max": 0.00681831
+     },
+     "disp_l": {
+      "n": 46,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.0146315,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 5,
+      "optimism_coverage": 0.891304,
+      "optimism_max_miss": 0.000265963,
+      "optimism_binomial_tail": 0.492683,
+      "signed_mean": -0.0127844,
+      "signed_median": -0.0128033,
+      "signed_min": -0.0148975,
+      "signed_max": -0.00855911,
+      "abs_mean": 0.0127844,
+      "abs_max": 0.0148975
+     },
+     "stress_v": {
+      "n": 46,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.00289935,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 6,
+      "optimism_coverage": 0.869565,
+      "optimism_max_miss": 0.00085145,
+      "optimism_binomial_tail": 0.310334,
+      "signed_mean": -0.00176773,
+      "signed_median": -0.00170112,
+      "signed_min": -0.0037508,
+      "signed_max": -0.000414142,
+      "abs_mean": 0.00176773,
+      "abs_max": 0.0037508
+     },
+     "stress_l": {
+      "n": 46,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.141131,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 1,
+      "optimism_coverage": 0.978261,
+      "optimism_max_miss": 2.03915e-05,
+      "optimism_binomial_tail": 0.992145,
+      "signed_mean": -0.122812,
+      "signed_median": -0.124482,
+      "signed_min": -0.141151,
+      "signed_max": -0.0744882,
+      "abs_mean": 0.122812,
+      "abs_max": 0.141151
+     },
+     "f1": {
+      "n": 46,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.00772349,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 9,
+      "optimism_coverage": 0.804348,
+      "optimism_max_miss": 0.000396592,
+      "optimism_binomial_tail": 0.0363645,
+      "signed_mean": 0.00683967,
+      "signed_median": 0.00678679,
+      "signed_min": 0.00490005,
+      "signed_max": 0.00812008,
+      "abs_mean": 0.00683967,
+      "abs_max": 0.00812008
+     }
+    }
+   },
+   "buckling": {
+    "note": "single lowest-factor solves, F2 mesh against 2.5 mm; measured, never used to reject",
+    "rows": [],
+    "signed_relative_error_F2_minus_REF": {
+     "generic": [],
+     "optimiser": []
+    }
+   }
+  },
+  "channel": {
+   "evaluated": 41,
+   "failed": 0,
+   "rows": [
+    {
+     "design": {
+      "bf": 38.9154,
+      "H": 61.9178,
+      "tw": 3.47785,
+      "tf": 2.86171
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.282261,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000829987,
+      "disp_l": 0.00128624,
+      "stress_v": 57497500.0,
+      "stress_l": 100805000.0,
+      "f1": 406.291,
+      "mass_kg": 0.282261,
+      "mesh_size_m": 0.0064859,
+      "dofs": 5520,
+      "seconds": 3.59189
+     },
+     "REF": {
+      "disp_v": 0.000837268,
+      "disp_l": 0.00129402,
+      "stress_v": 61631900.0,
+      "stress_l": 108906000.0,
+      "f1": 404.061,
+      "mass_kg": 0.282261,
+      "mesh_size_m": 0.0025,
+      "dofs": 33330,
+      "seconds": 24.0278
+     }
+    },
+    {
+     "design": {
+      "bf": 38.9154,
+      "H": 61.9178,
+      "tw": 3.47785,
+      "tf": 2.86629
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.28248,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000829582,
+      "disp_l": 0.00128482,
+      "stress_v": 57460500.0,
+      "stress_l": 100664000.0,
+      "f1": 406.244,
+      "mass_kg": 0.28248,
+      "mesh_size_m": 0.0064859,
+      "dofs": 5520,
+      "seconds": 2.77418
+     },
+     "REF": {
+      "disp_v": 0.000836863,
+      "disp_l": 0.00129259,
+      "stress_v": 61593800.0,
+      "stress_l": 108756000.0,
+      "f1": 404.014,
+      "mass_kg": 0.28248,
+      "mesh_size_m": 0.0025,
+      "dofs": 33330,
+      "seconds": 14.4034
+     }
+    },
+    {
+     "design": {
+      "bf": 37.5781,
+      "H": 61.9178,
+      "tw": 3.47785,
+      "tf": 2.9824
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.282651,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000820362,
+      "disp_l": 0.00137614,
+      "stress_v": 57013200.0,
+      "stress_l": 104128000.0,
+      "f1": 405.657,
+      "mass_kg": 0.282651,
+      "mesh_size_m": 0.00626302,
+      "dofs": 5658,
+      "seconds": 3.82448
+     },
+     "REF": {
+      "disp_v": 0.000827523,
+      "disp_l": 0.00138448,
+      "stress_v": 61067000.0,
+      "stress_l": 112525000.0,
+      "f1": 403.399,
+      "mass_kg": 0.282651,
+      "mesh_size_m": 0.0025,
+      "dofs": 33330,
+      "seconds": 14.4506
+     }
+    },
+    {
+     "design": {
+      "bf": 36.309,
+      "H": 63.362,
+      "tw": 3.46213,
+      "tf": 3.10838
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.285909,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000769723,
+      "disp_l": 0.00146184,
+      "stress_v": 54833500.0,
+      "stress_l": 107193000.0,
+      "f1": 408.788,
+      "mass_kg": 0.285909,
+      "mesh_size_m": 0.0060515,
+      "dofs": 5934,
+      "seconds": 1.57664
+     },
+     "REF": {
+      "disp_v": 0.00077609,
+      "disp_l": 0.00147027,
+      "stress_v": 58762000.0,
+      "stress_l": 115382000.0,
+      "f1": 406.585,
+      "mass_kg": 0.285909,
+      "mesh_size_m": 0.0025,
+      "dofs": 32724,
+      "seconds": 33.6035
+     }
+    },
+    {
+     "design": {
+      "bf": 37.3448,
+      "H": 64.3836,
+      "tw": 3.71216,
+      "tf": 3.13636
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.30373,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000694856,
+      "disp_l": 0.00132223,
+      "stress_v": 50536700.0,
+      "stress_l": 100252000.0,
+      "f1": 420.024,
+      "mass_kg": 0.30373,
+      "mesh_size_m": 0.00622413,
+      "dofs": 5796,
+      "seconds": 4.93314
+     },
+     "REF": {
+      "disp_v": 0.0007007,
+      "disp_l": 0.00132989,
+      "stress_v": 54127900.0,
+      "stress_l": 108202000.0,
+      "f1": 417.717,
+      "mass_kg": 0.30373,
+      "mesh_size_m": 0.0025,
+      "dofs": 33936,
+      "seconds": 40.4914
+     }
+    },
+    {
+     "design": {
+      "bf": 37.4472,
+      "H": 66.1134,
+      "tw": 3.84827,
+      "tf": 3.0329
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.309303,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000636823,
+      "disp_l": 0.00132583,
+      "stress_v": 48478400.0,
+      "stress_l": 102325000.0,
+      "f1": 430.767,
+      "mass_kg": 0.309303,
+      "mesh_size_m": 0.0062412,
+      "dofs": 6048,
+      "seconds": 4.92267
+     },
+     "REF": {
+      "disp_v": 0.000641852,
+      "disp_l": 0.00133329,
+      "stress_v": 51518600.0,
+      "stress_l": 110286000.0,
+      "f1": 428.511,
+      "mass_kg": 0.309303,
+      "mesh_size_m": 0.0025,
+      "dofs": 34542,
+      "seconds": 32.8004
+     }
+    },
+    {
+     "design": {
+      "bf": 36.4839,
+      "H": 61.9787,
+      "tw": 4.88439,
+      "tf": 3.01112
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.332794,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000584624,
+      "disp_l": 0.00141595,
+      "stress_v": 43975400.0,
+      "stress_l": 109290000.0,
+      "f1": 459.797,
+      "mass_kg": 0.332794,
+      "mesh_size_m": 0.00608065,
+      "dofs": 5934,
+      "seconds": 2.38986
+     },
+     "REF": {
+      "disp_v": 0.000591768,
+      "disp_l": 0.00142348,
+      "stress_v": 46524100.0,
+      "stress_l": 117129000.0,
+      "f1": 457.211,
+      "mass_kg": 0.332794,
+      "mesh_size_m": 0.0025,
+      "dofs": 32118,
+      "seconds": 20.4552
+     }
+    },
+    {
+     "design": {
+      "bf": 36.4839,
+      "H": 61.9787,
+      "tw": 5.10371,
+      "tf": 2.89341
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.336091,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000560904,
+      "disp_l": 0.00145177,
+      "stress_v": 42832700.0,
+      "stress_l": 113361000.0,
+      "f1": 453.998,
+      "mass_kg": 0.336091,
+      "mesh_size_m": 0.00608065,
+      "dofs": 5934,
+      "seconds": 1.42607
+     },
+     "REF": {
+      "disp_v": 0.000567573,
+      "disp_l": 0.00145936,
+      "stress_v": 45243400.0,
+      "stress_l": 121368000.0,
+      "f1": 452.717,
+      "mass_kg": 0.336091,
+      "mesh_size_m": 0.0025,
+      "dofs": 32118,
+      "seconds": 25.8513
+     }
+    },
+    {
+     "design": {
+      "bf": 36.4839,
+      "H": 61.9787,
+      "tw": 5.25934,
+      "tf": 3.13248
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.352072,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000535602,
+      "disp_l": 0.00136673,
+      "stress_v": 40866300.0,
+      "stress_l": 105656000.0,
+      "f1": 457.368,
+      "mass_kg": 0.352072,
+      "mesh_size_m": 0.00608065,
+      "dofs": 5934,
+      "seconds": 4.71357
+     },
+     "REF": {
+      "disp_v": 0.000541981,
+      "disp_l": 0.00137397,
+      "stress_v": 43101100.0,
+      "stress_l": 113186000.0,
+      "f1": 456.065,
+      "mass_kg": 0.352072,
+      "mesh_size_m": 0.0025,
+      "dofs": 32118,
+      "seconds": 54.2721
+     }
+    },
+    {
+     "design": {
+      "bf": 38.923,
+      "H": 61.9107,
+      "tw": 5.81216,
+      "tf": 2.58713
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.358532,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000498554,
+      "disp_l": 0.00129961,
+      "stress_v": 39122000.0,
+      "stress_l": 110377000.0,
+      "f1": 464.074,
+      "mass_kg": 0.358532,
+      "mesh_size_m": 0.00648717,
+      "dofs": 5520,
+      "seconds": 4.72265
+     },
+     "REF": {
+      "disp_v": 0.0005043,
+      "disp_l": 0.00130655,
+      "stress_v": 41329700.0,
+      "stress_l": 118296000.0,
+      "f1": 462.737,
+      "mass_kg": 0.358532,
+      "mesh_size_m": 0.0025,
+      "dofs": 33330,
+      "seconds": 34.2526
+     }
+    },
+    {
+     "design": {
+      "bf": 39.6447,
+      "H": 66.1167,
+      "tw": 5.81216,
+      "tf": 2.52726
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.37482,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000426273,
+      "disp_l": 0.00123621,
+      "stress_v": 35446500.0,
+      "stress_l": 107954000.0,
+      "f1": 464.423,
+      "mass_kg": 0.374819,
+      "mesh_size_m": 0.00660745,
+      "dofs": 5382,
+      "seconds": 6.10472
+     },
+     "REF": {
+      "disp_v": 0.000431229,
+      "disp_l": 0.00124287,
+      "stress_v": 37884800.0,
+      "stress_l": 115622000.0,
+      "f1": 463.058,
+      "mass_kg": 0.374819,
+      "mesh_size_m": 0.0025,
+      "dofs": 34542,
+      "seconds": 37.4469
+     }
+    },
+    {
+     "design": {
+      "bf": 38.8191,
+      "H": 66.1134,
+      "tw": 4.9976,
+      "tf": 5.25747
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2121,
+     "f2_mass_kg": 0.463077,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000419301,
+      "disp_l": 0.000791405,
+      "stress_v": 31748300.0,
+      "stress_l": 58655500.0,
+      "f1": 457.631,
+      "mass_kg": 0.463077,
+      "mesh_size_m": 0.00646985,
+      "dofs": 5520,
+      "seconds": 4.04991
+     },
+     "REF": {
+      "disp_v": 0.000424992,
+      "disp_l": 0.000796871,
+      "stress_v": 33717400.0,
+      "stress_l": 63583700.0,
+      "f1": 454.574,
+      "mass_kg": 0.463077,
+      "mesh_size_m": 0.0025,
+      "dofs": 33936,
+      "seconds": 33.8895
+     }
+    },
+    {
+     "design": {
+      "bf": 36.2943,
+      "H": 63.4096,
+      "tw": 5.74685,
+      "tf": 5.38469
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2121,
+     "f2_mass_kg": 0.468033,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.00040124,
+      "disp_l": 0.000936999,
+      "stress_v": 30489600.0,
+      "stress_l": 66241800.0,
+      "f1": 479.374,
+      "mass_kg": 0.468033,
+      "mesh_size_m": 0.00604905,
+      "dofs": 5934,
+      "seconds": 3.40052
+     },
+     "REF": {
+      "disp_v": 0.000406236,
+      "disp_l": 0.000942905,
+      "stress_v": 32071600.0,
+      "stress_l": 71352000.0,
+      "f1": 476.242,
+      "mass_kg": 0.468033,
+      "mesh_size_m": 0.0025,
+      "dofs": 32118,
+      "seconds": 36.9437
+     }
+    },
+    {
+     "design": {
+      "bf": 37.3773,
+      "H": 64.2749,
+      "tw": 5.74685,
+      "tf": 5.45485
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2121,
+     "f2_mass_kg": 0.482258,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000388733,
+      "disp_l": 0.000851103,
+      "stress_v": 29652300.0,
+      "stress_l": 61623300.0,
+      "f1": 478.656,
+      "mass_kg": 0.482258,
+      "mesh_size_m": 0.00622955,
+      "dofs": 5796,
+      "seconds": 3.63676
+     },
+     "REF": {
+      "disp_v": 0.000393722,
+      "disp_l": 0.000856547,
+      "stress_v": 31232900.0,
+      "stress_l": 66415100.0,
+      "f1": 475.524,
+      "mass_kg": 0.482258,
+      "mesh_size_m": 0.0025,
+      "dofs": 32118,
+      "seconds": 29.9908
+     }
+    },
+    {
+     "design": {
+      "bf": 38.6684,
+      "H": 61.9178,
+      "tw": 3.24968,
+      "tf": 3.09445
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.283781,
+     "f2_cv": 0.00694182,
+     "F2": {
+      "disp_v": 0.000854733,
+      "disp_l": 0.00125635,
+      "stress_v": 58317700.0,
+      "stress_l": 95544100.0,
+      "f1": 397.223,
+      "mass_kg": 0.283781,
+      "mesh_size_m": 0.00644473,
+      "dofs": 5520,
+      "seconds": 3.16865
+     },
+     "REF": {
+      "disp_v": 0.000862454,
+      "disp_l": 0.00126428,
+      "stress_v": 62592800.0,
+      "stress_l": 103454000.0,
+      "f1": 394.985,
+      "mass_kg": 0.283781,
+      "mesh_size_m": 0.0025,
+      "dofs": 33330,
+      "seconds": 16.9166
+     }
+    },
+    {
+     "design": {
+      "bf": 29.1304,
+      "H": 47.3737,
+      "tw": 3.05429,
+      "tf": 5.88079
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.304688,
+     "f2_cv": 0.0113867,
+     "F2": {
+      "disp_v": 0.00102533,
+      "disp_l": 0.00199755,
+      "stress_v": 55668800.0,
+      "stress_l": 100223000.0,
+      "f1": 395.445,
+      "mass_kg": 0.304688,
+      "mesh_size_m": 0.00485507,
+      "dofs": 6996,
+      "seconds": 4.23702
+     },
+     "REF": {
+      "disp_v": 0.00103353,
+      "disp_l": 0.00201088,
+      "stress_v": 57476300.0,
+      "stress_l": 108314000.0,
+      "f1": 392.941,
+      "mass_kg": 0.304688,
+      "mesh_size_m": 0.0025,
+      "dofs": 25452,
+      "seconds": 32.3676
+     }
+    },
+    {
+     "design": {
+      "bf": 55.3035,
+      "H": 63.368,
+      "tw": 3.74248,
+      "tf": 2.77296
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.353097,
+     "f2_cv": 0.0114888,
+     "F2": {
+      "disp_v": 0.0007098,
+      "disp_l": 0.000498226,
+      "stress_v": 48299600.0,
+      "stress_l": 51736300.0,
+      "f1": 395.404,
+      "mass_kg": 0.353097,
+      "mesh_size_m": 0.00921725,
+      "dofs": 3480,
+      "seconds": 3.72199
+     },
+     "REF": {
+      "disp_v": 0.00071888,
+      "disp_l": 0.000501995,
+      "stress_v": 52920600.0,
+      "stress_l": 56976000.0,
+      "f1": 392.735,
+      "mass_kg": 0.353097,
+      "mesh_size_m": 0.0025,
+      "dofs": 42420,
+      "seconds": 35.7923
+     }
+    },
+    {
+     "design": {
+      "bf": 40.4759,
+      "H": 61.9178,
+      "tw": 3.09985,
+      "tf": 2.86171
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.273952,
+     "f2_cv": 0.0158194,
+     "F2": {
+      "disp_v": 0.000907395,
+      "disp_l": 0.00118127,
+      "stress_v": 61379200.0,
+      "stress_l": 93726000.0,
+      "f1": 393.672,
+      "mass_kg": 0.273952,
+      "mesh_size_m": 0.00674598,
+      "dofs": 5148,
+      "seconds": 4.53419
+     },
+     "REF": {
+      "disp_v": 0.000915834,
+      "disp_l": 0.00118873,
+      "stress_v": 66154100.0,
+      "stress_l": 101841000.0,
+      "f1": 391.457,
+      "mass_kg": 0.273952,
+      "mesh_size_m": 0.0025,
+      "dofs": 34542,
+      "seconds": 62.7217
+     }
+    },
+    {
+     "design": {
+      "bf": 39.8169,
+      "H": 64.6885,
+      "tw": 2.86587,
+      "tf": 3.64228
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.306828,
+     "f2_cv": 0.0160662,
+     "F2": {
+      "disp_v": 0.000779708,
+      "disp_l": 0.00105345,
+      "stress_v": 54461700.0,
+      "stress_l": 78392800.0,
+      "f1": 393.574,
+      "mass_kg": 0.306829,
+      "mesh_size_m": 0.00663615,
+      "dofs": 5382,
+      "seconds": 3.01538
+     },
+     "REF": {
+      "disp_v": 0.000787194,
+      "disp_l": 0.00106071,
+      "stress_v": 58245200.0,
+      "stress_l": 85551500.0,
+      "f1": 391.224,
+      "mass_kg": 0.306829,
+      "mesh_size_m": 0.0025,
+      "dofs": 35148,
+      "seconds": 29.5403
+     }
+    },
+    {
+     "design": {
+      "bf": 52.8679,
+      "H": 62.8181,
+      "tw": 3.47829,
+      "tf": 3.10308
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.354388,
+     "f2_cv": 0.0220968,
+     "F2": {
+      "disp_v": 0.00074091,
+      "disp_l": 0.000529597,
+      "stress_v": 49406900.0,
+      "stress_l": 51518100.0,
+      "f1": 391.161,
+      "mass_kg": 0.354388,
+      "mesh_size_m": 0.00881132,
+      "dofs": 3600,
+      "seconds": 5.50373
+     },
+     "REF": {
+      "disp_v": 0.000750171,
+      "disp_l": 0.000533722,
+      "stress_v": 54033900.0,
+      "stress_l": 56830500.0,
+      "f1": 388.457,
+      "mass_kg": 0.354388,
+      "mesh_size_m": 0.0025,
+      "dofs": 40602,
+      "seconds": 41.9377
+     }
+    },
+    {
+     "design": {
+      "bf": 37.0956,
+      "H": 57.2494,
+      "tw": 3.47785,
+      "tf": 2.97682
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.269496,
+     "f2_cv": 0.0255416,
+     "F2": {
+      "disp_v": 0.000989419,
+      "disp_l": 0.0014618,
+      "stress_v": 64187900.0,
+      "stress_l": 108013000.0,
+      "f1": 389.783,
+      "mass_kg": 0.269496,
+      "mesh_size_m": 0.0061826,
+      "dofs": 5544,
+      "seconds": 3.47005
+     },
+     "REF": {
+      "disp_v": 0.000998489,
+      "disp_l": 0.00147059,
+      "stress_v": 68576100.0,
+      "stress_l": 116853000.0,
+      "f1": 387.524,
+      "mass_kg": 0.269496,
+      "mesh_size_m": 0.0025,
+      "dofs": 32118,
+      "seconds": 34.8313
+     }
+    },
+    {
+     "design": {
+      "bf": 38.9231,
+      "H": 57.2423,
+      "tw": 3.35963,
+      "tf": 2.68722
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.258826,
+     "f2_cv": 0.03324,
+     "F2": {
+      "disp_v": 0.00105381,
+      "disp_l": 0.00138277,
+      "stress_v": 67760400.0,
+      "stress_l": 107621000.0,
+      "f1": 386.704,
+      "mass_kg": 0.258827,
+      "mesh_size_m": 0.00648718,
+      "dofs": 5280,
+      "seconds": 3.74101
+     },
+     "REF": {
+      "disp_v": 0.00106362,
+      "disp_l": 0.00139123,
+      "stress_v": 72621200.0,
+      "stress_l": 116375000.0,
+      "f1": 384.503,
+      "mass_kg": 0.258827,
+      "mesh_size_m": 0.0025,
+      "dofs": 32118,
+      "seconds": 46.2939
+     }
+    },
+    {
+     "design": {
+      "bf": 49.0855,
+      "H": 58.791,
+      "tw": 5.57329,
+      "tf": 1.49351
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.308901,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.00064896,
+      "disp_l": 0.00104608,
+      "stress_v": 48536900.0,
+      "stress_l": 114255000.0,
+      "f1": 440.253,
+      "mass_kg": 0.308901,
+      "mesh_size_m": 0.00818092,
+      "dofs": 4032,
+      "seconds": 3.54503
+     },
+     "REF": {
+      "disp_v": 0.000659094,
+      "disp_l": 0.00105216,
+      "stress_v": 52489300.0,
+      "stress_l": 123297000.0,
+      "f1": 437.78,
+      "mass_kg": 0.308901,
+      "mesh_size_m": 0.0025,
+      "dofs": 37572,
+      "seconds": 66.5244
+     }
+    },
+    {
+     "design": {
+      "bf": 49.7699,
+      "H": 60.7064,
+      "tw": 5.57097,
+      "tf": 1.51602
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.318739,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000598665,
+      "disp_l": 0.000988422,
+      "stress_v": 45925100.0,
+      "stress_l": 109368000.0,
+      "f1": 441.975,
+      "mass_kg": 0.318739,
+      "mesh_size_m": 0.00829498,
+      "dofs": 4032,
+      "seconds": 4.23258
+     },
+     "REF": {
+      "disp_v": 0.000607951,
+      "disp_l": 0.000994087,
+      "stress_v": 49901600.0,
+      "stress_l": 117945000.0,
+      "f1": 439.562,
+      "mass_kg": 0.318739,
+      "mesh_size_m": 0.0025,
+      "dofs": 38178,
+      "seconds": 61.6137
+     }
+    },
+    {
+     "design": {
+      "bf": 43.1376,
+      "H": 64.3782,
+      "tw": 5.57097,
+      "tf": 1.51602
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.318973,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000504792,
+      "disp_l": 0.00146301,
+      "stress_v": 42224100.0,
+      "stress_l": 145520000.0,
+      "f1": 461.109,
+      "mass_kg": 0.318973,
+      "mesh_size_m": 0.0071896,
+      "dofs": 4752,
+      "seconds": 4.13945
+     },
+     "REF": {
+      "disp_v": 0.000511127,
+      "disp_l": 0.00147076,
+      "stress_v": 45720100.0,
+      "stress_l": 156102000.0,
+      "f1": 459.739,
+      "mass_kg": 0.318973,
+      "mesh_size_m": 0.0025,
+      "dofs": 36966,
+      "seconds": 70.7535
+     }
+    },
+    {
+     "design": {
+      "bf": 47.4603,
+      "H": 68.1455,
+      "tw": 5.69295,
+      "tf": 1.43101
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.342554,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000432706,
+      "disp_l": 0.00115684,
+      "stress_v": 37904400.0,
+      "stress_l": 126076000.0,
+      "f1": 481.637,
+      "mass_kg": 0.342554,
+      "mesh_size_m": 0.00791005,
+      "dofs": 4356,
+      "seconds": 4.71499
+     },
+     "REF": {
+      "disp_v": 0.000438586,
+      "disp_l": 0.00116319,
+      "stress_v": 41371800.0,
+      "stress_l": 135446000.0,
+      "f1": 479.264,
+      "mass_kg": 0.342554,
+      "mesh_size_m": 0.0025,
+      "dofs": 38784,
+      "seconds": 72.4746
+     }
+    },
+    {
+     "design": {
+      "bf": 47.4566,
+      "H": 68.454,
+      "tw": 5.57097,
+      "tf": 1.79771
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.359067,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000432367,
+      "disp_l": 0.000963313,
+      "stress_v": 36839600.0,
+      "stress_l": 101968000.0,
+      "f1": 496.451,
+      "mass_kg": 0.359067,
+      "mesh_size_m": 0.00790943,
+      "dofs": 4356,
+      "seconds": 4.20088
+     },
+     "REF": {
+      "disp_v": 0.000438246,
+      "disp_l": 0.000968825,
+      "stress_v": 40218100.0,
+      "stress_l": 109794000.0,
+      "f1": 493.677,
+      "mass_kg": 0.359067,
+      "mesh_size_m": 0.0025,
+      "dofs": 38784,
+      "seconds": 74.0606
+     }
+    },
+    {
+     "design": {
+      "bf": 50.7542,
+      "H": 68.6305,
+      "tw": 5.61597,
+      "tf": 1.64391
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.360337,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000431184,
+      "disp_l": 0.000856368,
+      "stress_v": 36638500.0,
+      "stress_l": 96639300.0,
+      "f1": 467.404,
+      "mass_kg": 0.360337,
+      "mesh_size_m": 0.00845903,
+      "dofs": 3906,
+      "seconds": 4.55266
+     },
+     "REF": {
+      "disp_v": 0.000437505,
+      "disp_l": 0.000861443,
+      "stress_v": 40331200.0,
+      "stress_l": 104394000.0,
+      "f1": 464.889,
+      "mass_kg": 0.360337,
+      "mesh_size_m": 0.0025,
+      "dofs": 41208,
+      "seconds": 117.367
+     }
+    },
+    {
+     "design": {
+      "bf": 50.8149,
+      "H": 68.598,
+      "tw": 5.57097,
+      "tf": 1.93751
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.376298,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000430664,
+      "disp_l": 0.00075038,
+      "stress_v": 35789700.0,
+      "stress_l": 82856500.0,
+      "f1": 479.254,
+      "mass_kg": 0.376298,
+      "mesh_size_m": 0.00846915,
+      "dofs": 3906,
+      "seconds": 3.94317
+     },
+     "REF": {
+      "disp_v": 0.000436996,
+      "disp_l": 0.00075496,
+      "stress_v": 39296000.0,
+      "stress_l": 89677500.0,
+      "f1": 476.417,
+      "mass_kg": 0.376298,
+      "mesh_size_m": 0.0025,
+      "dofs": 41208,
+      "seconds": 76.8062
+     }
+    },
+    {
+     "design": {
+      "bf": 50.8149,
+      "H": 69.6886,
+      "tw": 5.54836,
+      "tf": 1.93751
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.379395,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000415415,
+      "disp_l": 0.000748184,
+      "stress_v": 34996100.0,
+      "stress_l": 82740000.0,
+      "f1": 482.237,
+      "mass_kg": 0.379395,
+      "mesh_size_m": 0.00846915,
+      "dofs": 3906,
+      "seconds": 4.27977
+     },
+     "REF": {
+      "disp_v": 0.000421489,
+      "disp_l": 0.000752746,
+      "stress_v": 38526300.0,
+      "stress_l": 89553000.0,
+      "f1": 479.399,
+      "mass_kg": 0.379395,
+      "mesh_size_m": 0.0025,
+      "dofs": 41814,
+      "seconds": 66.0163
+     }
+    },
+    {
+     "design": {
+      "bf": 50.8228,
+      "H": 68.6458,
+      "tw": 5.95408,
+      "tf": 1.80681
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.385331,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.00040132,
+      "disp_l": 0.000788255,
+      "stress_v": 34155900.0,
+      "stress_l": 88434600.0,
+      "f1": 486.168,
+      "mass_kg": 0.385331,
+      "mesh_size_m": 0.00847047,
+      "dofs": 3906,
+      "seconds": 4.30417
+     },
+     "REF": {
+      "disp_v": 0.000407144,
+      "disp_l": 0.000792953,
+      "stress_v": 37456200.0,
+      "stress_l": 95568100.0,
+      "f1": 483.366,
+      "mass_kg": 0.385331,
+      "mesh_size_m": 0.0025,
+      "dofs": 41208,
+      "seconds": 66.3804
+     }
+    },
+    {
+     "design": {
+      "bf": 50.8228,
+      "H": 68.6458,
+      "tw": 5.9539,
+      "tf": 1.99505
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.396725,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000398602,
+      "disp_l": 0.000729124,
+      "stress_v": 33522400.0,
+      "stress_l": 80728400.0,
+      "f1": 492.54,
+      "mass_kg": 0.396726,
+      "mesh_size_m": 0.00847047,
+      "dofs": 3906,
+      "seconds": 3.70687
+     },
+     "REF": {
+      "disp_v": 0.000404404,
+      "disp_l": 0.000733547,
+      "stress_v": 36697700.0,
+      "stress_l": 87336000.0,
+      "f1": 489.543,
+      "mass_kg": 0.396726,
+      "mesh_size_m": 0.0025,
+      "dofs": 41208,
+      "seconds": 65.8569
+     }
+    },
+    {
+     "design": {
+      "bf": 50.7542,
+      "H": 68.6458,
+      "tw": 5.95307,
+      "tf": 2.06338
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.400637,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000397595,
+      "disp_l": 0.000712917,
+      "stress_v": 33312300.0,
+      "stress_l": 78487600.0,
+      "f1": 494.279,
+      "mass_kg": 0.400637,
+      "mesh_size_m": 0.00845903,
+      "dofs": 3906,
+      "seconds": 3.56347
+     },
+     "REF": {
+      "disp_v": 0.000403389,
+      "disp_l": 0.000717274,
+      "stress_v": 36438000.0,
+      "stress_l": 84944500.0,
+      "f1": 491.218,
+      "mass_kg": 0.400637,
+      "mesh_size_m": 0.0025,
+      "dofs": 41208,
+      "seconds": 62.4337
+     }
+    },
+    {
+     "design": {
+      "bf": 55.4967,
+      "H": 68.6458,
+      "tw": 5.95158,
+      "tf": 2.47118
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.441059,
+     "f2_cv": 0.0,
+     "F2": {
+      "disp_v": 0.000393937,
+      "disp_l": 0.000485914,
+      "stress_v": 31718100.0,
+      "stress_l": 55650300.0,
+      "f1": 473.128,
+      "mass_kg": 0.441059,
+      "mesh_size_m": 0.00924945,
+      "dofs": 3654,
+      "seconds": 3.25995
+     },
+     "REF": {
+      "disp_v": 0.000399975,
+      "disp_l": 0.000489093,
+      "stress_v": 34579800.0,
+      "stress_l": 60585700.0,
+      "f1": 470.122,
+      "mass_kg": 0.441059,
+      "mesh_size_m": 0.0025,
+      "dofs": 43632,
+      "seconds": 73.373
+     }
+    },
+    {
+     "design": {
+      "bf": 47.608,
+      "H": 59.2892,
+      "tw": 4.06574,
+      "tf": 5.44336
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.482684,
+     "f2_cv": 0.00357382,
+     "F2": {
+      "disp_v": 0.000588139,
+      "disp_l": 0.00047529,
+      "stress_v": 37652100.0,
+      "stress_l": 39027900.0,
+      "f1": 398.57,
+      "mass_kg": 0.482684,
+      "mesh_size_m": 0.00793467,
+      "dofs": 3960,
+      "seconds": 3.07285
+     },
+     "REF": {
+      "disp_v": 0.000595769,
+      "disp_l": 0.00047946,
+      "stress_v": 40345700.0,
+      "stress_l": 43212100.0,
+      "f1": 395.393,
+      "mass_kg": 0.482684,
+      "mesh_size_m": 0.0025,
+      "dofs": 36966,
+      "seconds": 58.7668
+     }
+    },
+    {
+     "design": {
+      "bf": 47.8045,
+      "H": 59.123,
+      "tw": 4.16365,
+      "tf": 5.15227
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.46971,
+     "f2_cv": 0.0046317,
+     "F2": {
+      "disp_v": 0.000604717,
+      "disp_l": 0.000485346,
+      "stress_v": 38824800.0,
+      "stress_l": 40526000.0,
+      "f1": 398.147,
+      "mass_kg": 0.46971,
+      "mesh_size_m": 0.00796742,
+      "dofs": 3960,
+      "seconds": 2.89208
+     },
+     "REF": {
+      "disp_v": 0.000612552,
+      "disp_l": 0.000489518,
+      "stress_v": 41654000.0,
+      "stress_l": 44799900.0,
+      "f1": 395.009,
+      "mass_kg": 0.46971,
+      "mesh_size_m": 0.0025,
+      "dofs": 36966,
+      "seconds": 63.26
+     }
+    },
+    {
+     "design": {
+      "bf": 49.9752,
+      "H": 58.1442,
+      "tw": 4.11522,
+      "tf": 5.72491
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.515947,
+     "f2_cv": 0.0194542,
+     "F2": {
+      "disp_v": 0.000582299,
+      "disp_l": 0.000404916,
+      "stress_v": 36075700.0,
+      "stress_l": 34122600.0,
+      "f1": 392.218,
+      "mass_kg": 0.515946,
+      "mesh_size_m": 0.0083292,
+      "dofs": 3840,
+      "seconds": 2.92108
+     },
+     "REF": {
+      "disp_v": 0.000590038,
+      "disp_l": 0.000408547,
+      "stress_v": 38805600.0,
+      "stress_l": 37951400.0,
+      "f1": 389.04,
+      "mass_kg": 0.515946,
+      "mesh_size_m": 0.0025,
+      "dofs": 37572,
+      "seconds": 65.2099
+     }
+    },
+    {
+     "design": {
+      "bf": 50.8226,
+      "H": 57.5445,
+      "tw": 4.03867,
+      "tf": 1.96377
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.2809,
+     "f2_cv": 0.0230881,
+     "F2": {
+      "disp_v": 0.000936634,
+      "disp_l": 0.000806325,
+      "stress_v": 61537900.0,
+      "stress_l": 83379900.0,
+      "f1": 390.765,
+      "mass_kg": 0.280901,
+      "mesh_size_m": 0.00847043,
+      "dofs": 3720,
+      "seconds": 3.02534
+     },
+     "REF": {
+      "disp_v": 0.0009487,
+      "disp_l": 0.000811734,
+      "stress_v": 66982400.0,
+      "stress_l": 90875800.0,
+      "f1": 388.224,
+      "mass_kg": 0.280901,
+      "mesh_size_m": 0.0025,
+      "dofs": 38784,
+      "seconds": 57.4221
+     }
+    },
+    {
+     "design": {
+      "bf": 52.562,
+      "H": 57.5568,
+      "tw": 4.11522,
+      "tf": 5.53904
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.522151,
+     "f2_cv": 0.0395823,
+     "F2": {
+      "disp_v": 0.000601613,
+      "disp_l": 0.000362203,
+      "stress_v": 36916600.0,
+      "stress_l": 31875300.0,
+      "f1": 384.167,
+      "mass_kg": 0.52215,
+      "mesh_size_m": 0.00876033,
+      "dofs": 3420,
+      "seconds": 2.34353
+     },
+     "REF": {
+      "disp_v": 0.000610226,
+      "disp_l": 0.000365651,
+      "stress_v": 39598700.0,
+      "stress_l": 35540500.0,
+      "f1": 380.877,
+      "mass_kg": 0.52215,
+      "mesh_size_m": 0.0025,
+      "dofs": 38784,
+      "seconds": 41.4293
+     }
+    },
+    {
+     "design": {
+      "bf": 58.3299,
+      "H": 64.5483,
+      "tw": 3.3181,
+      "tf": 3.00926
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.368056,
+     "f2_cv": 0.0474125,
+     "F2": {
+      "disp_v": 0.00070135,
+      "disp_l": 0.000418136,
+      "stress_v": 47185600.0,
+      "stress_l": 43747400.0,
+      "f1": 381.035,
+      "mass_kg": 0.368055,
+      "mesh_size_m": 0.00972165,
+      "dofs": 3240,
+      "seconds": 2.70259
+     },
+     "REF": {
+      "disp_v": 0.000710741,
+      "disp_l": 0.000421671,
+      "stress_v": 51892500.0,
+      "stress_l": 48479700.0,
+      "f1": 378.343,
+      "mass_kg": 0.368055,
+      "mesh_size_m": 0.0025,
+      "dofs": 43632,
+      "seconds": 51.7529
+     }
+    },
+    {
+     "design": {
+      "bf": 29.7476,
+      "H": 68.6331,
+      "tw": 5.64753,
+      "tf": 5.51278
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.440994,
+     "f2_cv": 0.0488439,
+     "F2": {
+      "disp_v": 0.000331694,
+      "disp_l": 0.00159466,
+      "stress_v": 28215100.0,
+      "stress_l": 96167100.0,
+      "f1": 380.462,
+      "mass_kg": 0.440994,
+      "mesh_size_m": 0.00495793,
+      "dofs": 8112,
+      "seconds": 2.62064
+     },
+     "REF": {
+      "disp_v": 0.000334815,
+      "disp_l": 0.00160289,
+      "stress_v": 29203700.0,
+      "stress_l": 101841000.0,
+      "f1": 379.487,
+      "mass_kg": 0.440994,
+      "mesh_size_m": 0.0025,
+      "dofs": 29694,
+      "seconds": 45.0065
+     }
+    }
+   ],
+   "bands": {
+    "disp_v": {
+     "n": 46,
+     "pessimism": 0.000121699,
+     "optimism": 0.0166647
+    },
+    "disp_l": {
+     "n": 46,
+     "pessimism": 0.0,
+     "optimism": 0.00948158
+    },
+    "stress_v": {
+     "n": 46,
+     "pessimism": 0.0451069,
+     "optimism": 0.0883581
+    },
+    "stress_l": {
+     "n": 46,
+     "pessimism": 0.0,
+     "optimism": 0.103386
+    },
+    "f1": {
+     "n": 46,
+     "pessimism": 0.0,
+     "optimism": 0.00803705
+    }
+   },
+   "coverage": {
+    "optimiser": {
+     "disp_v": {
+      "n": 41,
+      "pessimism_band": 0.000121699,
+      "optimism_band": 0.0166647,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 0,
+      "optimism_coverage": 1.0,
+      "optimism_max_miss": 0.0,
+      "optimism_binomial_tail": 1.0,
+      "signed_mean": -0.0118433,
+      "signed_median": -0.0123946,
+      "signed_min": -0.0153758,
+      "signed_max": -0.00783552,
+      "abs_mean": 0.0118433,
+      "abs_max": 0.0153758
+     },
+     "disp_l": {
+      "n": 41,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.00948158,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 0,
+      "optimism_coverage": 1.0,
+      "optimism_max_miss": 0.0,
+      "optimism_binomial_tail": 1.0,
+      "signed_mean": -0.00635442,
+      "signed_median": -0.00602973,
+      "signed_min": -0.0094318,
+      "signed_max": -0.00513399,
+      "abs_mean": 0.00635442,
+      "abs_max": 0.0094318
+     },
+     "stress_v": {
+      "n": 41,
+      "pessimism_band": 0.0451069,
+      "optimism_band": 0.0883581,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 4,
+      "optimism_coverage": 0.902439,
+      "optimism_max_miss": 0.00327198,
+      "optimism_binomial_tail": 0.596902,
+      "signed_mean": -0.0698301,
+      "signed_median": -0.0677335,
+      "signed_min": -0.0916301,
+      "signed_max": -0.0314463,
+      "abs_mean": 0.0698301,
+      "abs_max": 0.0916301
+     },
+     "stress_l": {
+      "n": 41,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.103386,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 0,
+      "optimism_coverage": 1.0,
+      "optimism_max_miss": 0.0,
+      "optimism_binomial_tail": 1.0,
+      "signed_mean": -0.0772044,
+      "signed_median": -0.0746434,
+      "signed_min": -0.103127,
+      "signed_max": -0.0557169,
+      "abs_mean": 0.0772044,
+      "abs_max": 0.103127
+     },
+     "f1": {
+      "n": 41,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.00803705,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 2,
+      "optimism_coverage": 0.95122,
+      "optimism_max_miss": 0.000599912,
+      "optimism_binomial_tail": 0.926096,
+      "signed_mean": 0.00571846,
+      "signed_median": 0.00572393,
+      "signed_min": 0.00256969,
+      "signed_max": 0.00863696,
+      "abs_mean": 0.00571846,
+      "abs_max": 0.00863696
+     }
+    },
+    "generic_all": {
+     "disp_v": null,
+     "disp_l": null,
+     "stress_v": null,
+     "stress_l": null,
+     "f1": null
+    },
+    "all": {
+     "disp_v": {
+      "n": 41,
+      "pessimism_band": 0.000121699,
+      "optimism_band": 0.0166647,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 0,
+      "optimism_coverage": 1.0,
+      "optimism_max_miss": 0.0,
+      "optimism_binomial_tail": 1.0,
+      "signed_mean": -0.0118433,
+      "signed_median": -0.0123946,
+      "signed_min": -0.0153758,
+      "signed_max": -0.00783552,
+      "abs_mean": 0.0118433,
+      "abs_max": 0.0153758
+     },
+     "disp_l": {
+      "n": 41,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.00948158,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 0,
+      "optimism_coverage": 1.0,
+      "optimism_max_miss": 0.0,
+      "optimism_binomial_tail": 1.0,
+      "signed_mean": -0.00635442,
+      "signed_median": -0.00602973,
+      "signed_min": -0.0094318,
+      "signed_max": -0.00513399,
+      "abs_mean": 0.00635442,
+      "abs_max": 0.0094318
+     },
+     "stress_v": {
+      "n": 41,
+      "pessimism_band": 0.0451069,
+      "optimism_band": 0.0883581,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 4,
+      "optimism_coverage": 0.902439,
+      "optimism_max_miss": 0.00327198,
+      "optimism_binomial_tail": 0.596902,
+      "signed_mean": -0.0698301,
+      "signed_median": -0.0677335,
+      "signed_min": -0.0916301,
+      "signed_max": -0.0314463,
+      "abs_mean": 0.0698301,
+      "abs_max": 0.0916301
+     },
+     "stress_l": {
+      "n": 41,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.103386,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 0,
+      "optimism_coverage": 1.0,
+      "optimism_max_miss": 0.0,
+      "optimism_binomial_tail": 1.0,
+      "signed_mean": -0.0772044,
+      "signed_median": -0.0746434,
+      "signed_min": -0.103127,
+      "signed_max": -0.0557169,
+      "abs_mean": 0.0772044,
+      "abs_max": 0.103127
+     },
+     "f1": {
+      "n": 41,
+      "pessimism_band": 0.0,
+      "optimism_band": 0.00803705,
+      "pessimism_misses": 0,
+      "pessimism_coverage": 1.0,
+      "pessimism_max_miss": 0.0,
+      "pessimism_binomial_tail": 1.0,
+      "optimism_misses": 2,
+      "optimism_coverage": 0.95122,
+      "optimism_max_miss": 0.000599912,
+      "optimism_binomial_tail": 0.926096,
+      "signed_mean": 0.00571846,
+      "signed_median": 0.00572393,
+      "signed_min": 0.00256969,
+      "signed_max": 0.00863696,
+      "abs_mean": 0.00571846,
+      "abs_max": 0.00863696
+     }
+    }
+   },
+   "buckling": {
+    "note": "single lowest-factor solves, F2 mesh against 2.5 mm; measured, never used to reject",
+    "rows": [],
+    "signed_relative_error_F2_minus_REF": {
+     "generic": [],
+     "optimiser": []
+    }
+   }
+  }
+ },
+ "wall_seconds": 488.611
+}

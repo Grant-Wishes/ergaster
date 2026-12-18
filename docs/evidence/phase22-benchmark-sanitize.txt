@@ -1,0 +1,18 @@
+global shell 156 dof 0.00355758 s
+local 0 525 dof 72 elements 0.030349 s peak 3.54782e+07 linearized 3.862e+07 Pa interface F 0.00388404 0.00388411 M 0.0268001 0.0419266
+local timing 0 mesh 0.000513041 mapping 1.8432e-05 assembly 0.00445547 linear 0.0248172 recovery 0.000507921 s
+local 1 2673 dof 480 elements 0.17783 s peak 3.73908e+07 linearized 3.80181e+07 Pa interface F 0.0007725 0.000772632 M 0.0166349 0.0192658
+local timing 1 mesh 0.000764321 mapping 6.1936e-05 assembly 0.0260242 linear 0.147869 recovery 0.00283668 s
+local 2 18207 dof 3840 elements 3.04661 s peak 3.91782e+07 linearized 3.77809e+07 Pa interface F 0.000210814 0.000210849 M 0.0114603 0.0120342
+local timing 2 mesh 0.00530145 mapping 0.000211729 assembly 0.206391 linear 2.81056 recovery 0.0210636 s
+local stress evidence FAIR status CONVERGED verified 0 changes 0.000795451 0.00413079
+linearized stress evidence GOOD verified 1 changes 0.0155852 0.00623871
+full fine 84099 dof 18432 elements 56.9311 s linearized 3.75e+07 Pa theory 3.75e+07 Pa
+comparison level 0 relative 0.0298669 dof reduction 123.493 speedup 1679.06
+comparison level 1 relative 0.0138162 dof reduction 29.7275 speedup 313.864
+comparison level 2 relative 0.00749126 dof reduction 4.57981 speedup 18.6649
+load end local/full linearized 37502445/37500000 Pa relative 6.52000205e-05 balance F 7.51287021e-08 M 2.81546813e-08
+support end local/full linearized 37559955.7/37450109.8 Pa relative 0.00293312643 balance F 0.000576961178 M 0.00226211608
+remote load assembly 7.2805 us/call
+canonical mode region sampling 188.169 us/call; synthetic load fraction 1
+Phase 22 global-local comparison: PASS

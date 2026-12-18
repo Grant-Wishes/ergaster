@@ -1,0 +1,2488 @@
+{
+  "starting_commit": "4b84bf01d262e3a7b57f3e1f29caf2e5d8f632ad",
+  "model": "phase22-10mm-remote-pad-and-sleeve-v1",
+  "cut_policy": 2,
+  "design": {
+    "W": 25,
+    "H": 51.4,
+    "tw": 1.4,
+    "tf": 1.4
+  },
+  "mass_kg": 0.139104,
+  "cases": [
+    {
+      "case": "static",
+      "global_levels": [
+        {
+          "size": 0.005,
+          "result": {
+            "id": "1",
+            "study": "14",
+            "revision": "24",
+            "mesh_hash": "9828673953538349522",
+            "complete": true,
+            "model_version": 1,
+            "solver_version": 4,
+            "mesher_version": 2,
+            "nodes": 1530,
+            "elements": 1500,
+            "dofs": 9180,
+            "constrained": 540,
+            "nonzeros": 489240,
+            "iterations": 36,
+            "residual": 4.466980681498131e-09,
+            "equilibrium": 4.466980681498129e-09,
+            "mass_kg": 0.139103999999997,
+            "maximum_displacement_m": 0.0010212059909818568,
+            "maximum_von_mises_Pa": 93793668.63620763,
+            "strain_energy_J": 0.5045797864106764,
+            "minimum_quality": 0.9440000000000001,
+            "warnings": 16,
+            "modes": 0,
+            "stress_recovery": "shell centroid top/bottom plane stress; raw resultants available",
+            "idealization": 2,
+            "buckling": false,
+            "model_verified": false,
+            "warning_messages": [
+              "Mesh convergence has not been established"
+            ],
+            "idealization_evidence": {
+              "span_to_section_depth": 4.863813229571984,
+              "warnings": 1,
+              "scope": "prismatic linear idealization; review local connections, thickness stress and open-section warping; buckling is not collapse"
+            },
+            "compute": {
+              "version": 1,
+              "backend": "CPU",
+              "precision_bits": 64,
+              "preconditioner": "see solver evidence",
+              "peak_device_bytes": 0,
+              "uploaded_bytes": 0,
+              "downloaded_bytes": 0,
+              "device_interval_s": 0,
+              "gpu": "",
+              "runtime_version": 0,
+              "driver_version": 0,
+              "toolkit_version": 0
+            },
+            "nonlinear": null,
+            "fluid_source": null,
+            "solver": {
+              "requested": 4,
+              "selected": 3,
+              "fallbacks": 0,
+              "solves": 1,
+              "scaled": true,
+              "reordered": true,
+              "assembly_reused": false,
+              "reused": false,
+              "warm_start": false,
+              "factor_attempts": 1,
+              "shift": 0.001,
+              "drop_tolerance": 0.0001,
+              "factor_entries": 514967,
+              "diagonal_min": 0.19045614035087738,
+              "diagonal_max": 198835790.4770528,
+              "scale_min": 7.09173861126029e-05,
+              "scale_max": 2.2914084510965766,
+              "pivot_min": 0.20854213906043678,
+              "pivot_max": 1.001,
+              "setup_seconds": 0.061397979967296124,
+              "iterations": 36,
+              "true_residual": 4.466980681498131e-09,
+              "residual_checks": 2,
+              "residual_replacements": 0,
+              "outcome": 0,
+              "ic_attempts": 0,
+              "ic_shift": 0,
+              "bandwidth_before": 281,
+              "bandwidth_after": 353,
+              "attempts": [
+                {
+                  "policy": 3,
+                  "outcome": 0,
+                  "iterations": 36,
+                  "shift": 0.001,
+                  "residual": 4.466980681498131e-09
+                }
+              ]
+            },
+            "timing": {
+              "mesh": 0.0001959840301424265,
+              "assembly": 0.04883298208005726,
+              "linear": 0.12079904600977898,
+              "recovery": 0.0023395209573209286
+            }
+          },
+          "regions": {
+            "section_displacement_m": 0.001009933894312834,
+            "nominal_support_Pa": 87342200.58581969,
+            "free_field_elements": 900,
+            "free_field_fit_rms": 6.219155479000983e-05,
+            "support_band_mean_Pa": 20112423.72115849,
+            "raw_peak_Pa": 101182432.23253994,
+            "raw_peak_origin": "SUPPORT",
+            "raw_peak_position_m": [
+              0.0125,
+              -0.009440000000000002,
+              0.025
+            ]
+          }
+        },
+        {
+          "size": 0.0025,
+          "result": {
+            "id": "2",
+            "study": "14",
+            "revision": "25",
+            "mesh_hash": "16310957316252624774",
+            "complete": true,
+            "model_version": 1,
+            "solver_version": 4,
+            "mesher_version": 2,
+            "nodes": 6060,
+            "elements": 6000,
+            "dofs": 36360,
+            "constrained": 1800,
+            "nonzeros": 1950480,
+            "iterations": 67,
+            "residual": 9.911268193733205e-09,
+            "equilibrium": 9.911268193733198e-09,
+            "mass_kg": 0.13910400000000003,
+            "maximum_displacement_m": 0.0010234885363669512,
+            "maximum_von_mises_Pa": 110145428.52586938,
+            "strain_energy_J": 0.5057195792962347,
+            "minimum_quality": 0.9439999999999997,
+            "warnings": 16,
+            "modes": 0,
+            "stress_recovery": "shell centroid top/bottom plane stress; raw resultants available",
+            "idealization": 2,
+            "buckling": false,
+            "model_verified": false,
+            "warning_messages": [
+              "Mesh convergence has not been established"
+            ],
+            "idealization_evidence": {
+              "span_to_section_depth": 4.863813229571984,
+              "warnings": 1,
+              "scope": "prismatic linear idealization; review local connections, thickness stress and open-section warping; buckling is not collapse"
+            },
+            "compute": {
+              "version": 1,
+              "backend": "CPU",
+              "precision_bits": 64,
+              "preconditioner": "see solver evidence",
+              "peak_device_bytes": 0,
+              "uploaded_bytes": 0,
+              "downloaded_bytes": 0,
+              "device_interval_s": 0,
+              "gpu": "",
+              "runtime_version": 0,
+              "driver_version": 0,
+              "toolkit_version": 0
+            },
+            "nonlinear": null,
+            "fluid_source": null,
+            "solver": {
+              "requested": 4,
+              "selected": 3,
+              "fallbacks": 0,
+              "solves": 1,
+              "scaled": true,
+              "reordered": true,
+              "assembly_reused": false,
+              "reused": false,
+              "warm_start": false,
+              "factor_attempts": 1,
+              "shift": 0.001,
+              "drop_tolerance": 0.0001,
+              "factor_entries": 2211480,
+              "diagonal_min": 0.04761403508771933,
+              "diagonal_max": 198835790.47705284,
+              "scale_min": 7.091738611260288e-05,
+              "scale_max": 4.582816902193153,
+              "pivot_min": 0.4524368130784112,
+              "pivot_max": 1.001,
+              "setup_seconds": 0.4204942381475121,
+              "iterations": 67,
+              "true_residual": 9.911268193733205e-09,
+              "residual_checks": 2,
+              "residual_replacements": 0,
+              "outcome": 0,
+              "ic_attempts": 0,
+              "ic_shift": 0,
+              "bandwidth_before": 551,
+              "bandwidth_after": 713,
+              "attempts": [
+                {
+                  "policy": 3,
+                  "outcome": 0,
+                  "iterations": 67,
+                  "shift": 0.001,
+                  "residual": 9.911268193733205e-09
+                }
+              ]
+            },
+            "timing": {
+              "mesh": 0.0004890719428658485,
+              "assembly": 0.13807742181234062,
+              "linear": 1.1066069460939616,
+              "recovery": 0.009800356114283204
+            }
+          },
+          "regions": {
+            "section_displacement_m": 0.0010121826002713141,
+            "nominal_support_Pa": 87475312.4478388,
+            "free_field_elements": 3480,
+            "free_field_fit_rms": 2.4423563168748414e-05,
+            "support_band_mean_Pa": 12600215.912856659,
+            "raw_peak_Pa": 118854246.76717567,
+            "raw_peak_origin": "SUPPORT",
+            "raw_peak_position_m": [
+              0.011250000000000001,
+              0.010620000000000001,
+              -0.025
+            ]
+          }
+        }
+      ],
+      "local": [
+        {
+          "zone": "load",
+          "span_m": 0.03,
+          "levels": [
+            {
+              "size": 0.008,
+              "result": {
+                "id": "2",
+                "study": "45",
+                "revision": "32",
+                "mesh_hash": "9221664151967232741",
+                "complete": true,
+                "model_version": 1,
+                "solver_version": 4,
+                "mesher_version": 2,
+                "nodes": 9792,
+                "elements": 6144,
+                "dofs": 29376,
+                "constrained": 2412,
+                "nonzeros": 2280960,
+                "iterations": 335,
+                "residual": 8.806813491625121e-09,
+                "equilibrium": 6.939476606178828e-05,
+                "mass_kg": 0.016692479999999215,
+                "maximum_displacement_m": 0.0010237107085172149,
+                "maximum_von_mises_Pa": 18966220.293055993,
+                "strain_energy_J": 0.004483059924801381,
+                "minimum_quality": 0.06938033010982865,
+                "warnings": 4112,
+                "modes": 0,
+                "stress_recovery": "raw centroid; T10 quadrature available",
+                "idealization": 0,
+                "buckling": false,
+                "model_verified": false,
+                "warning_messages": [
+                  "Mesh convergence has not been established",
+                  "SOLID_THIN_WALL_UNRESOLVED: element edge exceeds 2.5 times the mean wall thickness (2V/S); bending, stress and modal response of the wall are not resolved - use beam/shell or refine"
+                ],
+                "compute": {
+                  "version": 1,
+                  "backend": "CUDA",
+                  "precision_bits": 64,
+                  "preconditioner": "see solver evidence",
+                  "peak_device_bytes": 29518024,
+                  "uploaded_bytes": 107303624,
+                  "downloaded_bytes": 79205792,
+                  "device_interval_s": 8.02834326171875,
+                  "gpu": "NVIDIA GB10",
+                  "runtime_version": 13000,
+                  "driver_version": 13000,
+                  "toolkit_version": 13000
+                },
+                "nonlinear": null,
+                "fluid_source": null,
+                "solver": {
+                  "requested": 4,
+                  "selected": 3,
+                  "fallbacks": 0,
+                  "solves": 1,
+                  "scaled": true,
+                  "reordered": true,
+                  "assembly_reused": false,
+                  "reused": false,
+                  "warm_start": false,
+                  "factor_attempts": 1,
+                  "shift": 0.001,
+                  "drop_tolerance": 0.0001,
+                  "factor_entries": 3543766,
+                  "diagonal_min": 662501879.304348,
+                  "diagonal_max": 44271530903.16836,
+                  "scale_min": 4.752670762824128e-06,
+                  "scale_max": 3.885137938975137e-05,
+                  "pivot_min": 0.017349012292789075,
+                  "pivot_max": 1.001,
+                  "setup_seconds": 1.55211650300771,
+                  "iterations": 335,
+                  "true_residual": 8.806813491625121e-09,
+                  "residual_checks": 2,
+                  "residual_replacements": 0,
+                  "outcome": 0,
+                  "ic_attempts": 0,
+                  "ic_shift": 0,
+                  "bandwidth_before": 26681,
+                  "bandwidth_after": 3581,
+                  "attempts": [
+                    {
+                      "policy": 3,
+                      "outcome": 0,
+                      "iterations": 335,
+                      "shift": 0.001,
+                      "residual": 8.806813491625121e-09
+                    }
+                  ]
+                },
+                "timing": {
+                  "mesh": 0.003762834006920457,
+                  "assembly": 0.1649734869133681,
+                  "linear": 9.997273936169222,
+                  "recovery": 0.015215863939374685
+                }
+              },
+              "transfer": {
+                "status": "LOCAL_UNVERIFIED",
+                "transfer_version": 3,
+                "global_study": "14",
+                "global_revision": "24",
+                "global_mesh_hash": "16310957316252624774",
+                "global_definition_hash": "5413511726286537642",
+                "transfer_hash": "3188976187601306236",
+                "mapped_nodes": 1088,
+                "maximum_offset_m": 0.000700000000000001,
+                "mapping_seconds": 0.03067857399582863,
+                "interfaces": [
+                  {
+                    "measured": true,
+                    "local_reaction": {
+                      "force_N": [
+                        0.08450653686670417,
+                        0.08065612606098026,
+                        999.9993862226896
+                      ],
+                      "moment_Nm": [
+                        -0.0033846869724977885,
+                        -30.000371718681894,
+                        0.0030221012943224233
+                      ]
+                    },
+                    "global_section": {
+                      "force_N": [
+                        8.749195643531493e-07,
+                        1.1468843402751006e-08,
+                        1000.0000000679024
+                      ],
+                      "moment_Nm": [
+                        3.826572780862847e-09,
+                        -29.999999994820257,
+                        3.187409391980367e-09
+                      ]
+                    },
+                    "force_discrepancy": 0.00011166880408367745,
+                    "moment_discrepancy": 0.00015175780195791487
+                  },
+                  {
+                    "measured": false,
+                    "local_reaction": {
+                      "force_N": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "moment_Nm": [
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    "global_section": {
+                      "force_N": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "moment_Nm": [
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    "force_discrepancy": 0,
+                    "moment_discrepancy": 0
+                  }
+                ],
+                "diagnostic_status": "JUNCTION_PROJECTION_UNVERIFIED",
+                "cut_policy": 1,
+                "released_dofs": 852,
+                "interface_half_reaction_work_J": [
+                  -0.501206265911425,
+                  0
+                ],
+                "interface_applied_traction": [
+                  {
+                    "force_N": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "moment_Nm": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "force_N": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "moment_Nm": [
+                      0,
+                      0,
+                      0
+                    ]
+                  }
+                ],
+                "junction_projection": {
+                  "status": "JUNCTION_PROJECTED",
+                  "nodes": 182,
+                  "maximum_incident_branches": 2,
+                  "gradient_residual": 1.975603347515545e-20,
+                  "maximum_correction_m": 1.312019227869103e-07,
+                  "core_radius_m": 0.0014,
+                  "validated": false
+                },
+                "cut_quality": {
+                  "junction_nodes": 68,
+                  "maximum_competing_wall_displacement_m": 2.3873059894167545e-07,
+                  "zone_node_fraction": [
+                    1,
+                    0
+                  ],
+                  "discrete_section_actions": [
+                    true,
+                    false
+                  ],
+                  "centroid_section_estimate": [
+                    {
+                      "force_N": [
+                        8.748782747147743e-07,
+                        1.1449375357519553e-08,
+                        1000.004511899722
+                      ],
+                      "moment_Nm": [
+                        3.827495903552247e-09,
+                        -28.705282075745096,
+                        3.1718376813927307e-09
+                      ]
+                    },
+                    {
+                      "force_N": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "moment_Nm": [
+                        0,
+                        0,
+                        0
+                      ]
+                    }
+                  ]
+                },
+                "error_budget": {
+                  "global_discretization": "GLOBAL_BOUNDARY_UNCONVERGED",
+                  "global_model_form": "independent section/junction idealization comparison required",
+                  "local_discretization": "LOCAL_REFINEMENT_UNVERIFIED",
+                  "cut_location": "independent cut study required",
+                  "hotspot": "raw peak retained; separate singularity evidence required"
+                },
+                "certified": false,
+                "scope": "cut diagnostics are not proof; independent global/local/cut/reference evidence required"
+              },
+              "stress": {
+                "semantics": "RAW centroid regional statistics; global VM peak also includes solid quadrature; no smoothing or excluded peak; statistic 3 extrapolates the RAW slab envelope to the support station",
+                "component": "von_mises",
+                "statistic": 1,
+                "value_Pa": 6179214.439099936,
+                "region": {
+                  "elements": 2048,
+                  "measure": 2.060799999999973e-06,
+                  "maximum_Pa": 13088202.653756445,
+                  "mean_Pa": 6179214.439099936,
+                  "percentile95_Pa": 12527305.987541199,
+                  "maximum_position_m": [
+                    0.24062499999999998,
+                    -0.011143750000000001,
+                    0.0014750000000000002
+                  ]
+                },
+                "global_raw_peak": {
+                  "Pa": 18966220.293055993,
+                  "position_m": [
+                    0.22207294901687516,
+                    -0.011358824458559314,
+                    0.02542255321559063
+                  ],
+                  "origin": "LOAD_INTRODUCTION",
+                  "inside_region": false
+                }
+              },
+              "junction": {
+                "semantics": "RAW centroid regional statistics; global VM peak also includes solid quadrature; no smoothing or excluded peak; statistic 3 extrapolates the RAW slab envelope to the support station",
+                "component": "von_mises",
+                "statistic": 1,
+                "value_Pa": 3436417.597667877,
+                "region": {
+                  "elements": 12,
+                  "measure": 7.284374999999999e-09,
+                  "maximum_Pa": 6600355.79106489,
+                  "mean_Pa": 3436417.597667877,
+                  "percentile95_Pa": 6600355.79106489,
+                  "maximum_position_m": [
+                    0.24062499999999998,
+                    0.01115,
+                    0.025043750000000004
+                  ]
+                },
+                "global_raw_peak": {
+                  "Pa": 18966220.293055993,
+                  "position_m": [
+                    0.22207294901687516,
+                    -0.011358824458559314,
+                    0.02542255321559063
+                  ],
+                  "origin": "LOAD_INTRODUCTION",
+                  "inside_region": false
+                }
+              },
+              "junction_lo": [
+                0.24,
+                0.0111,
+                0.024300000000000002
+              ],
+              "junction_hi": [
+                0.2500001,
+                0.0125,
+                0.0257
+              ]
+            }
+          ],
+          "parent": {
+            "id": "1",
+            "study": "14",
+            "revision": "24",
+            "mesh_hash": "16310957316252624774",
+            "complete": true,
+            "model_version": 1,
+            "solver_version": 4,
+            "mesher_version": 2,
+            "nodes": 6060,
+            "elements": 6000,
+            "dofs": 36360,
+            "constrained": 1800,
+            "nonzeros": 1950480,
+            "iterations": 67,
+            "residual": 9.911268193733205e-09,
+            "equilibrium": 9.911268193733198e-09,
+            "mass_kg": 0.13910400000000003,
+            "maximum_displacement_m": 0.0010234885363669512,
+            "maximum_von_mises_Pa": 110145428.52586938,
+            "strain_energy_J": 0.5057195792962347,
+            "minimum_quality": 0.9439999999999997,
+            "warnings": 16,
+            "modes": 0,
+            "stress_recovery": "shell centroid top/bottom plane stress; raw resultants available",
+            "idealization": 2,
+            "buckling": false,
+            "model_verified": false,
+            "warning_messages": [
+              "Mesh convergence has not been established"
+            ],
+            "idealization_evidence": {
+              "span_to_section_depth": 4.863813229571984,
+              "warnings": 1,
+              "scope": "prismatic linear idealization; review local connections, thickness stress and open-section warping; buckling is not collapse"
+            },
+            "compute": {
+              "version": 1,
+              "backend": "CPU",
+              "precision_bits": 64,
+              "preconditioner": "see solver evidence",
+              "peak_device_bytes": 0,
+              "uploaded_bytes": 0,
+              "downloaded_bytes": 0,
+              "device_interval_s": 0,
+              "gpu": "",
+              "runtime_version": 0,
+              "driver_version": 0,
+              "toolkit_version": 0
+            },
+            "nonlinear": null,
+            "fluid_source": null,
+            "solver": {
+              "requested": 4,
+              "selected": 3,
+              "fallbacks": 0,
+              "solves": 1,
+              "scaled": true,
+              "reordered": true,
+              "assembly_reused": false,
+              "reused": false,
+              "warm_start": false,
+              "factor_attempts": 1,
+              "shift": 0.001,
+              "drop_tolerance": 0.0001,
+              "factor_entries": 2211480,
+              "diagonal_min": 0.04761403508771933,
+              "diagonal_max": 198835790.47705284,
+              "scale_min": 7.091738611260288e-05,
+              "scale_max": 4.582816902193153,
+              "pivot_min": 0.4524368130784112,
+              "pivot_max": 1.001,
+              "setup_seconds": 0.4208389688283205,
+              "iterations": 67,
+              "true_residual": 9.911268193733205e-09,
+              "residual_checks": 2,
+              "residual_replacements": 0,
+              "outcome": 0,
+              "ic_attempts": 0,
+              "ic_shift": 0,
+              "bandwidth_before": 551,
+              "bandwidth_after": 713,
+              "attempts": [
+                {
+                  "policy": 3,
+                  "outcome": 0,
+                  "iterations": 67,
+                  "shift": 0.001,
+                  "residual": 9.911268193733205e-09
+                }
+              ]
+            },
+            "timing": {
+              "mesh": 0.0007540651131421328,
+              "assembly": 0.15308748092502356,
+              "linear": 1.0555540239438415,
+              "recovery": 0.010335396975278854
+            }
+          },
+          "parent_replay_relative_change": {
+            "maximum_displacement_m": 0.0,
+            "maximum_von_mises_Pa": 0.0
+          }
+        },
+        {
+          "zone": "support",
+          "span_m": 0.03,
+          "levels": [
+            {
+              "size": 0.008,
+              "result": {
+                "id": "2",
+                "study": "45",
+                "revision": "30",
+                "mesh_hash": "17700384202622158749",
+                "complete": true,
+                "model_version": 1,
+                "solver_version": 4,
+                "mesher_version": 2,
+                "nodes": 9792,
+                "elements": 6144,
+                "dofs": 29376,
+                "constrained": 5120,
+                "nonzeros": 2280960,
+                "iterations": 247,
+                "residual": 9.431800867323258e-09,
+                "equilibrium": 3.7594297317101304e-07,
+                "mass_kg": 0.016692479999999215,
+                "maximum_displacement_m": 4.744540982115215e-05,
+                "maximum_von_mises_Pa": 97102575.01234384,
+                "strain_energy_J": 0.09985332327209315,
+                "minimum_quality": 0.06938033010982872,
+                "warnings": 4112,
+                "modes": 0,
+                "stress_recovery": "raw centroid; T10 quadrature available",
+                "idealization": 0,
+                "buckling": false,
+                "model_verified": false,
+                "warning_messages": [
+                  "Mesh convergence has not been established",
+                  "SOLID_THIN_WALL_UNRESOLVED: element edge exceeds 2.5 times the mean wall thickness (2V/S); bending, stress and modal response of the wall are not resolved - use beam/shell or refine"
+                ],
+                "compute": {
+                  "version": 1,
+                  "backend": "CUDA",
+                  "precision_bits": 64,
+                  "preconditioner": "see solver evidence",
+                  "peak_device_bytes": 29518024,
+                  "uploaded_bytes": 86622920,
+                  "downloaded_bytes": 58522976,
+                  "device_interval_s": 5.06506201171875,
+                  "gpu": "NVIDIA GB10",
+                  "runtime_version": 13000,
+                  "driver_version": 13000,
+                  "toolkit_version": 13000
+                },
+                "nonlinear": null,
+                "fluid_source": null,
+                "solver": {
+                  "requested": 4,
+                  "selected": 3,
+                  "fallbacks": 0,
+                  "solves": 1,
+                  "scaled": true,
+                  "reordered": true,
+                  "assembly_reused": false,
+                  "reused": false,
+                  "warm_start": false,
+                  "factor_attempts": 1,
+                  "shift": 0.001,
+                  "drop_tolerance": 0.0001,
+                  "factor_entries": 2968094,
+                  "diagonal_min": 667241623.8863909,
+                  "diagonal_max": 44271530903.16832,
+                  "scale_min": 4.75267076282413e-06,
+                  "scale_max": 3.8713143258944706e-05,
+                  "pivot_min": 0.017376615033070357,
+                  "pivot_max": 1.001,
+                  "setup_seconds": 1.1730731308925897,
+                  "iterations": 247,
+                  "true_residual": 9.431800867323258e-09,
+                  "residual_checks": 2,
+                  "residual_replacements": 0,
+                  "outcome": 0,
+                  "ic_attempts": 0,
+                  "ic_shift": 0,
+                  "bandwidth_before": 26681,
+                  "bandwidth_after": 3581,
+                  "attempts": [
+                    {
+                      "policy": 3,
+                      "outcome": 0,
+                      "iterations": 247,
+                      "shift": 0.001,
+                      "residual": 9.431800867323258e-09
+                    }
+                  ]
+                },
+                "timing": {
+                  "mesh": 0.003806529799476266,
+                  "assembly": 0.151541945990175,
+                  "linear": 6.66969656990841,
+                  "recovery": 0.015534552047029138
+                }
+              },
+              "transfer": {
+                "status": "SUPPORT_TRANSFER_INVALID",
+                "transfer_version": 3,
+                "global_study": "14",
+                "global_revision": "24",
+                "global_mesh_hash": "16310957316252624774",
+                "global_definition_hash": "5413511726286537642",
+                "transfer_hash": "2758532122425509529",
+                "mapped_nodes": 1088,
+                "maximum_offset_m": 0.000700000000000001,
+                "mapping_seconds": 0.01582252001389861,
+                "interfaces": [
+                  {
+                    "measured": false,
+                    "local_reaction": {
+                      "force_N": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "moment_Nm": [
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    "global_section": {
+                      "force_N": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "moment_Nm": [
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    "force_discrepancy": 0,
+                    "moment_discrepancy": 0
+                  },
+                  {
+                    "measured": true,
+                    "local_reaction": {
+                      "force_N": [
+                        0.24876108471156755,
+                        -0.0001015228772276445,
+                        -999.999948689877
+                      ],
+                      "moment_Nm": [
+                        2.441040965171267e-06,
+                        193.73892040177435,
+                        0.010670859523790176
+                      ]
+                    },
+                    "global_section": {
+                      "force_N": [
+                        4.241954059125419e-07,
+                        6.639732766308692e-07,
+                        -1000.0000001969057
+                      ],
+                      "moment_Nm": [
+                        -1.5453165913559275e-08,
+                        220.00000000683448,
+                        -1.9213477475688023e-09
+                      ]
+                    },
+                    "force_discrepancy": 3.2426024705659425e-05,
+                    "moment_discrepancy": 0.119368553510136
+                  }
+                ],
+                "diagnostic_status": "TRANSFER_EQUILIBRIUM_FAILED",
+                "cut_policy": 2,
+                "released_dofs": 2176,
+                "interface_half_reaction_work_J": [
+                  0,
+                  0.09985332248010818
+                ],
+                "interface_applied_traction": [
+                  {
+                    "force_N": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "moment_Nm": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "force_N": [
+                      0,
+                      6.639732766308687e-07,
+                      -1000.0000001969067
+                    ],
+                    "moment_Nm": [
+                      -1.5453168803608586e-08,
+                      -4.37150316032233e-13,
+                      -2.902561276589885e-22
+                    ]
+                  }
+                ],
+                "junction_projection": {
+                  "status": "JUNCTION_PROJECTED",
+                  "nodes": 182,
+                  "maximum_incident_branches": 2,
+                  "gradient_residual": 4.2856853864461685e-20,
+                  "maximum_correction_m": 2.8192594295584596e-07,
+                  "core_radius_m": 0.0014,
+                  "validated": false
+                },
+                "cut_quality": {
+                  "junction_nodes": 68,
+                  "maximum_competing_wall_displacement_m": 4.218051465441961e-07,
+                  "zone_node_fraction": [
+                    0,
+                    1
+                  ],
+                  "discrete_section_actions": [
+                    false,
+                    true
+                  ],
+                  "centroid_section_estimate": [
+                    {
+                      "force_N": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "moment_Nm": [
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    {
+                      "force_N": [
+                        4.2419657120262855e-07,
+                        6.641197098644636e-07,
+                        -1000.0046258000905
+                      ],
+                      "moment_Nm": [
+                        -1.544889077775835e-08,
+                        220.91393730994898,
+                        -1.0829981356152985e-09
+                      ]
+                    }
+                  ]
+                },
+                "error_budget": {
+                  "global_discretization": "GLOBAL_BOUNDARY_UNCONVERGED",
+                  "global_model_form": "independent section/junction idealization comparison required",
+                  "local_discretization": "LOCAL_REFINEMENT_UNVERIFIED",
+                  "cut_location": "independent cut study required",
+                  "hotspot": "raw peak retained; separate singularity evidence required"
+                },
+                "certified": false,
+                "scope": "cut diagnostics are not proof; independent global/local/cut/reference evidence required"
+              },
+              "stress": {
+                "semantics": "RAW centroid regional statistics; global VM peak also includes solid quadrature; no smoothing or excluded peak; statistic 3 extrapolates the RAW slab envelope to the support station",
+                "component": "von_mises",
+                "statistic": 1,
+                "value_Pa": 47876752.0047699,
+                "region": {
+                  "elements": 2048,
+                  "measure": 2.060799999999954e-06,
+                  "maximum_Pa": 84631917.09210369,
+                  "mean_Pa": 47876752.0047699,
+                  "percentile95_Pa": 74893657.84198104,
+                  "maximum_position_m": [
+                    0.01125,
+                    -0.011675000000000001,
+                    -0.02556875
+                  ]
+                },
+                "global_raw_peak": {
+                  "Pa": 97102575.01234384,
+                  "position_m": [
+                    0.012927050983124841,
+                    -0.01072467110956259,
+                    -0.025549184405196875
+                  ],
+                  "origin": "SUPPORT",
+                  "inside_region": true
+                }
+              },
+              "junction": {
+                "semantics": "RAW centroid regional statistics; global VM peak also includes solid quadrature; no smoothing or excluded peak; statistic 3 extrapolates the RAW slab envelope to the support station",
+                "component": "von_mises",
+                "statistic": 1,
+                "value_Pa": 76089081.16396262,
+                "region": {
+                  "elements": 12,
+                  "measure": 7.284374999999993e-09,
+                  "maximum_Pa": 82759941.8453787,
+                  "mean_Pa": 76089081.16396262,
+                  "percentile95_Pa": 82759941.8453787,
+                  "maximum_position_m": [
+                    0.01125,
+                    0.011675000000000001,
+                    0.02556875
+                  ]
+                },
+                "global_raw_peak": {
+                  "Pa": 97102575.01234384,
+                  "position_m": [
+                    0.012927050983124841,
+                    -0.01072467110956259,
+                    -0.025549184405196875
+                  ],
+                  "origin": "SUPPORT",
+                  "inside_region": false
+                }
+              },
+              "junction_lo": [
+                0.01,
+                0.0111,
+                0.024300000000000002
+              ],
+              "junction_hi": [
+                0.02,
+                0.0125,
+                0.0257
+              ]
+            }
+          ],
+          "parent": {
+            "id": "1",
+            "study": "14",
+            "revision": "24",
+            "mesh_hash": "16310957316252624774",
+            "complete": true,
+            "model_version": 1,
+            "solver_version": 4,
+            "mesher_version": 2,
+            "nodes": 6060,
+            "elements": 6000,
+            "dofs": 36360,
+            "constrained": 1800,
+            "nonzeros": 1950480,
+            "iterations": 67,
+            "residual": 9.911268193733205e-09,
+            "equilibrium": 9.911268193733198e-09,
+            "mass_kg": 0.13910400000000003,
+            "maximum_displacement_m": 0.0010234885363669512,
+            "maximum_von_mises_Pa": 110145428.52586938,
+            "strain_energy_J": 0.5057195792962347,
+            "minimum_quality": 0.9439999999999997,
+            "warnings": 16,
+            "modes": 0,
+            "stress_recovery": "shell centroid top/bottom plane stress; raw resultants available",
+            "idealization": 2,
+            "buckling": false,
+            "model_verified": false,
+            "warning_messages": [
+              "Mesh convergence has not been established"
+            ],
+            "idealization_evidence": {
+              "span_to_section_depth": 4.863813229571984,
+              "warnings": 1,
+              "scope": "prismatic linear idealization; review local connections, thickness stress and open-section warping; buckling is not collapse"
+            },
+            "compute": {
+              "version": 1,
+              "backend": "CPU",
+              "precision_bits": 64,
+              "preconditioner": "see solver evidence",
+              "peak_device_bytes": 0,
+              "uploaded_bytes": 0,
+              "downloaded_bytes": 0,
+              "device_interval_s": 0,
+              "gpu": "",
+              "runtime_version": 0,
+              "driver_version": 0,
+              "toolkit_version": 0
+            },
+            "nonlinear": null,
+            "fluid_source": null,
+            "solver": {
+              "requested": 4,
+              "selected": 3,
+              "fallbacks": 0,
+              "solves": 1,
+              "scaled": true,
+              "reordered": true,
+              "assembly_reused": false,
+              "reused": false,
+              "warm_start": false,
+              "factor_attempts": 1,
+              "shift": 0.001,
+              "drop_tolerance": 0.0001,
+              "factor_entries": 2211480,
+              "diagonal_min": 0.04761403508771933,
+              "diagonal_max": 198835790.47705284,
+              "scale_min": 7.091738611260288e-05,
+              "scale_max": 4.582816902193153,
+              "pivot_min": 0.4524368130784112,
+              "pivot_max": 1.001,
+              "setup_seconds": 0.4216064279899001,
+              "iterations": 67,
+              "true_residual": 9.911268193733205e-09,
+              "residual_checks": 2,
+              "residual_replacements": 0,
+              "outcome": 0,
+              "ic_attempts": 0,
+              "ic_shift": 0,
+              "bandwidth_before": 551,
+              "bandwidth_after": 713,
+              "attempts": [
+                {
+                  "policy": 3,
+                  "outcome": 0,
+                  "iterations": 67,
+                  "shift": 0.001,
+                  "residual": 9.911268193733205e-09
+                }
+              ]
+            },
+            "timing": {
+              "mesh": 0.0008021120447665453,
+              "assembly": 0.15310025005601346,
+              "linear": 1.0859950080048293,
+              "recovery": 0.010405988898128271
+            }
+          },
+          "parent_replay_relative_change": {
+            "maximum_displacement_m": 0.0,
+            "maximum_von_mises_Pa": 0.0
+          }
+        }
+      ],
+      "buckling": {},
+      "modal": {
+        "id": "1",
+        "study": "14",
+        "revision": "24",
+        "mesh_hash": "16310957316252624774",
+        "complete": true,
+        "model_version": 1,
+        "solver_version": 4,
+        "mesher_version": 2,
+        "nodes": 6060,
+        "elements": 6000,
+        "dofs": 36360,
+        "constrained": 1800,
+        "nonzeros": 1950480,
+        "iterations": 2703,
+        "residual": 9.525737096061252e-07,
+        "equilibrium": 0,
+        "mass_kg": 0.13910400000000003,
+        "maximum_displacement_m": 0,
+        "maximum_von_mises_Pa": 0,
+        "strain_energy_J": 0,
+        "minimum_quality": 0.9439999999999997,
+        "warnings": 16,
+        "modes": 4,
+        "stress_recovery": "shell centroid top/bottom plane stress; raw resultants available",
+        "idealization": 2,
+        "buckling": false,
+        "model_verified": false,
+        "warning_messages": [
+          "Mesh convergence has not been established"
+        ],
+        "idealization_evidence": {
+          "span_to_section_depth": 4.863813229571984,
+          "warnings": 1,
+          "scope": "prismatic linear idealization; review local connections, thickness stress and open-section warping; buckling is not collapse"
+        },
+        "compute": {
+          "version": 1,
+          "backend": "CUDA",
+          "precision_bits": 64,
+          "preconditioner": "see solver evidence",
+          "peak_device_bytes": 26062096,
+          "uploaded_bytes": 987418448,
+          "downloaded_bytes": 904421296,
+          "device_interval_s": 33.24805496406555,
+          "gpu": "NVIDIA GB10",
+          "runtime_version": 13000,
+          "driver_version": 13000,
+          "toolkit_version": 13000
+        },
+        "nonlinear": null,
+        "fluid_source": null,
+        "solver": {
+          "requested": 4,
+          "selected": 3,
+          "fallbacks": 0,
+          "solves": 203,
+          "scaled": true,
+          "reordered": true,
+          "assembly_reused": false,
+          "reused": false,
+          "warm_start": true,
+          "factor_attempts": 1,
+          "shift": 0.001,
+          "drop_tolerance": 0.0001,
+          "factor_entries": 2211480,
+          "diagonal_min": 0.04761403508771933,
+          "diagonal_max": 198835790.47705284,
+          "scale_min": 7.091738611260288e-05,
+          "scale_max": 4.582816902193153,
+          "pivot_min": 0.4524368130784112,
+          "pivot_max": 1.001,
+          "setup_seconds": 0.4207164461258799,
+          "iterations": 11,
+          "true_residual": 0.00020368683811364664,
+          "residual_checks": 2,
+          "residual_replacements": 0,
+          "outcome": 0,
+          "ic_attempts": 0,
+          "ic_shift": 0,
+          "bandwidth_before": 551,
+          "bandwidth_after": 713,
+          "attempts": [
+            {
+              "policy": 3,
+              "outcome": 0,
+              "iterations": 11,
+              "shift": 0.001,
+              "residual": 0.00020368683811364664
+            }
+          ]
+        },
+        "timing": {
+          "mesh": 0.0007782718166708946,
+          "assembly": 0.19386128801852465,
+          "linear": 37.11976856505498,
+          "recovery": 6.8480148911476135e-06
+        }
+      },
+      "modal_modes": {
+        "frequencies_Hz": [
+          484.5127125458029,
+          851.3197147468759,
+          1354.8647092611905,
+          1920.4469350913382
+        ],
+        "eigen_residuals": [
+          8.184083888817176e-09,
+          7.362634091567229e-09,
+          8.502668408118963e-09,
+          9.525737096061252e-07
+        ],
+        "orthogonality_residual": 1.1102230246251565e-16,
+        "outer_iterations": [
+          29,
+          29,
+          29,
+          29
+        ],
+        "inner_iterations": [
+          155,
+          178,
+          322,
+          428
+        ],
+        "mass_matrix": "consistent",
+        "amplitude": "M-normalized; arbitrary visualization"
+      }
+    },
+    {
+      "case": "lateral",
+      "global_levels": [
+        {
+          "size": 0.005,
+          "result": {
+            "id": "1",
+            "study": "15",
+            "revision": "24",
+            "mesh_hash": "5343864923143129746",
+            "complete": true,
+            "model_version": 1,
+            "solver_version": 4,
+            "mesher_version": 2,
+            "nodes": 1530,
+            "elements": 1500,
+            "dofs": 9180,
+            "constrained": 540,
+            "nonzeros": 489240,
+            "iterations": 37,
+            "residual": 6.167290740124515e-09,
+            "equilibrium": 6.167290740124516e-09,
+            "mass_kg": 0.139103999999997,
+            "maximum_displacement_m": 0.0031335495150669693,
+            "maximum_von_mises_Pa": 154268188.99506393,
+            "strain_energy_J": 1.5607753298636413,
+            "minimum_quality": 0.9440000000000001,
+            "warnings": 16,
+            "modes": 0,
+            "stress_recovery": "shell centroid top/bottom plane stress; raw resultants available",
+            "idealization": 2,
+            "buckling": false,
+            "model_verified": false,
+            "warning_messages": [
+              "Mesh convergence has not been established"
+            ],
+            "idealization_evidence": {
+              "span_to_section_depth": 4.863813229571984,
+              "warnings": 1,
+              "scope": "prismatic linear idealization; review local connections, thickness stress and open-section warping; buckling is not collapse"
+            },
+            "compute": {
+              "version": 1,
+              "backend": "CPU",
+              "precision_bits": 64,
+              "preconditioner": "see solver evidence",
+              "peak_device_bytes": 0,
+              "uploaded_bytes": 0,
+              "downloaded_bytes": 0,
+              "device_interval_s": 0,
+              "gpu": "",
+              "runtime_version": 0,
+              "driver_version": 0,
+              "toolkit_version": 0
+            },
+            "nonlinear": null,
+            "fluid_source": null,
+            "solver": {
+              "requested": 4,
+              "selected": 3,
+              "fallbacks": 0,
+              "solves": 1,
+              "scaled": true,
+              "reordered": true,
+              "assembly_reused": false,
+              "reused": false,
+              "warm_start": false,
+              "factor_attempts": 1,
+              "shift": 0.001,
+              "drop_tolerance": 0.0001,
+              "factor_entries": 514967,
+              "diagonal_min": 0.19045614035087738,
+              "diagonal_max": 198835790.4770528,
+              "scale_min": 7.09173861126029e-05,
+              "scale_max": 2.2914084510965766,
+              "pivot_min": 0.20854213906043678,
+              "pivot_max": 1.001,
+              "setup_seconds": 0.05985270091332495,
+              "iterations": 37,
+              "true_residual": 6.167290740124515e-09,
+              "residual_checks": 2,
+              "residual_replacements": 0,
+              "outcome": 0,
+              "ic_attempts": 0,
+              "ic_shift": 0,
+              "bandwidth_before": 281,
+              "bandwidth_after": 353,
+              "attempts": [
+                {
+                  "policy": 3,
+                  "outcome": 0,
+                  "iterations": 37,
+                  "shift": 0.001,
+                  "residual": 6.167290740124515e-09
+                }
+              ]
+            },
+            "timing": {
+              "mesh": 0.0001865921076387167,
+              "assembly": 0.0340307850856334,
+              "linear": 0.1210655951872468,
+              "recovery": 0.002427520928904414
+            }
+          },
+          "regions": {
+            "section_displacement_m": 0.003124526189925985,
+            "nominal_support_Pa": 132619781.4634999,
+            "free_field_elements": 900,
+            "free_field_fit_rms": 0.0017526732809416599,
+            "support_band_mean_Pa": 39679988.70213658,
+            "raw_peak_Pa": 165336663.1741518,
+            "raw_peak_origin": "SUPPORT",
+            "raw_peak_position_m": [
+              0.0125,
+              0.011800000000000001,
+              -0.0225
+            ]
+          }
+        },
+        {
+          "size": 0.0025,
+          "result": {
+            "id": "2",
+            "study": "15",
+            "revision": "25",
+            "mesh_hash": "3050931214182411318",
+            "complete": true,
+            "model_version": 1,
+            "solver_version": 4,
+            "mesher_version": 2,
+            "nodes": 6060,
+            "elements": 6000,
+            "dofs": 36360,
+            "constrained": 1800,
+            "nonzeros": 1950480,
+            "iterations": 68,
+            "residual": 7.196110044094949e-09,
+            "equilibrium": 7.1961100440949444e-09,
+            "mass_kg": 0.13910400000000003,
+            "maximum_displacement_m": 0.003142508277738321,
+            "maximum_von_mises_Pa": 181709883.2386522,
+            "strain_energy_J": 1.5653622645596201,
+            "minimum_quality": 0.9439999999999997,
+            "warnings": 16,
+            "modes": 0,
+            "stress_recovery": "shell centroid top/bottom plane stress; raw resultants available",
+            "idealization": 2,
+            "buckling": false,
+            "model_verified": false,
+            "warning_messages": [
+              "Mesh convergence has not been established"
+            ],
+            "idealization_evidence": {
+              "span_to_section_depth": 4.863813229571984,
+              "warnings": 1,
+              "scope": "prismatic linear idealization; review local connections, thickness stress and open-section warping; buckling is not collapse"
+            },
+            "compute": {
+              "version": 1,
+              "backend": "CPU",
+              "precision_bits": 64,
+              "preconditioner": "see solver evidence",
+              "peak_device_bytes": 0,
+              "uploaded_bytes": 0,
+              "downloaded_bytes": 0,
+              "device_interval_s": 0,
+              "gpu": "",
+              "runtime_version": 0,
+              "driver_version": 0,
+              "toolkit_version": 0
+            },
+            "nonlinear": null,
+            "fluid_source": null,
+            "solver": {
+              "requested": 4,
+              "selected": 3,
+              "fallbacks": 0,
+              "solves": 1,
+              "scaled": true,
+              "reordered": true,
+              "assembly_reused": false,
+              "reused": false,
+              "warm_start": false,
+              "factor_attempts": 1,
+              "shift": 0.001,
+              "drop_tolerance": 0.0001,
+              "factor_entries": 2211480,
+              "diagonal_min": 0.04761403508771933,
+              "diagonal_max": 198835790.47705284,
+              "scale_min": 7.091738611260288e-05,
+              "scale_max": 4.582816902193153,
+              "pivot_min": 0.4524368130784112,
+              "pivot_max": 1.001,
+              "setup_seconds": 0.42225552001036704,
+              "iterations": 68,
+              "true_residual": 7.196110044094949e-09,
+              "residual_checks": 2,
+              "residual_replacements": 0,
+              "outcome": 0,
+              "ic_attempts": 0,
+              "ic_shift": 0,
+              "bandwidth_before": 551,
+              "bandwidth_after": 713,
+              "attempts": [
+                {
+                  "policy": 3,
+                  "outcome": 0,
+                  "iterations": 68,
+                  "shift": 0.001,
+                  "residual": 7.196110044094949e-09
+                }
+              ]
+            },
+            "timing": {
+              "mesh": 0.00043403287418186665,
+              "assembly": 0.13778648315928876,
+              "linear": 1.093890218064189,
+              "recovery": 0.009759141132235527
+            }
+          },
+          "regions": {
+            "section_displacement_m": 0.003133585467966034,
+            "nominal_support_Pa": 132893909.05547972,
+            "free_field_elements": 3480,
+            "free_field_fit_rms": 0.0015677190517006665,
+            "support_band_mean_Pa": 24972192.97540342,
+            "raw_peak_Pa": 194622837.02818185,
+            "raw_peak_origin": "SUPPORT",
+            "raw_peak_position_m": [
+              0.011250000000000001,
+              -0.011800000000000001,
+              -0.023750000000000004
+            ]
+          }
+        }
+      ],
+      "local": [
+        {
+          "zone": "load",
+          "span_m": 0.03,
+          "levels": [
+            {
+              "size": 0.008,
+              "result": {
+                "id": "2",
+                "study": "45",
+                "revision": "32",
+                "mesh_hash": "9221664151967232741",
+                "complete": true,
+                "model_version": 1,
+                "solver_version": 4,
+                "mesher_version": 2,
+                "nodes": 9792,
+                "elements": 6144,
+                "dofs": 29376,
+                "constrained": 2412,
+                "nonzeros": 2280960,
+                "iterations": 345,
+                "residual": 9.255929310521232e-09,
+                "equilibrium": 0.0003741615593126069,
+                "mass_kg": 0.016692479999999215,
+                "maximum_displacement_m": 0.003141973408591966,
+                "maximum_von_mises_Pa": 51682755.11584158,
+                "strain_energy_J": 0.015816775732722915,
+                "minimum_quality": 0.06938033010982865,
+                "warnings": 4112,
+                "modes": 0,
+                "stress_recovery": "raw centroid; T10 quadrature available",
+                "idealization": 0,
+                "buckling": false,
+                "model_verified": false,
+                "warning_messages": [
+                  "Mesh convergence has not been established",
+                  "SOLID_THIN_WALL_UNRESOLVED: element edge exceeds 2.5 times the mean wall thickness (2V/S); bending, stress and modal response of the wall are not resolved - use beam/shell or refine"
+                ],
+                "compute": {
+                  "version": 1,
+                  "backend": "CUDA",
+                  "precision_bits": 64,
+                  "preconditioner": "see solver evidence",
+                  "peak_device_bytes": 29518024,
+                  "uploaded_bytes": 109653704,
+                  "downloaded_bytes": 81556112,
+                  "device_interval_s": 1.9187896728515625,
+                  "gpu": "NVIDIA GB10",
+                  "runtime_version": 13000,
+                  "driver_version": 13000,
+                  "toolkit_version": 13000
+                },
+                "nonlinear": null,
+                "fluid_source": null,
+                "solver": {
+                  "requested": 4,
+                  "selected": 3,
+                  "fallbacks": 0,
+                  "solves": 1,
+                  "scaled": true,
+                  "reordered": true,
+                  "assembly_reused": false,
+                  "reused": false,
+                  "warm_start": false,
+                  "factor_attempts": 1,
+                  "shift": 0.001,
+                  "drop_tolerance": 0.0001,
+                  "factor_entries": 3543766,
+                  "diagonal_min": 662501879.304348,
+                  "diagonal_max": 44271530903.16836,
+                  "scale_min": 4.752670762824128e-06,
+                  "scale_max": 3.885137938975137e-05,
+                  "pivot_min": 0.017349012292789075,
+                  "pivot_max": 1.001,
+                  "setup_seconds": 1.4238211028277874,
+                  "iterations": 345,
+                  "true_residual": 9.255929310521232e-09,
+                  "residual_checks": 2,
+                  "residual_replacements": 0,
+                  "outcome": 0,
+                  "ic_attempts": 0,
+                  "ic_shift": 0,
+                  "bandwidth_before": 26681,
+                  "bandwidth_after": 3581,
+                  "attempts": [
+                    {
+                      "policy": 3,
+                      "outcome": 0,
+                      "iterations": 345,
+                      "shift": 0.001,
+                      "residual": 9.255929310521232e-09
+                    }
+                  ]
+                },
+                "timing": {
+                  "mesh": 0.0036747700069099665,
+                  "assembly": 0.12822345597669482,
+                  "linear": 3.553633669158444,
+                  "recovery": 0.011929510859772563
+                }
+              },
+              "transfer": {
+                "status": "LOCAL_UNVERIFIED",
+                "transfer_version": 3,
+                "global_study": "15",
+                "global_revision": "24",
+                "global_mesh_hash": "3050931214182411318",
+                "global_definition_hash": "2629252043074478203",
+                "transfer_hash": "8860274985453594539",
+                "mapped_nodes": 1088,
+                "maximum_offset_m": 0.000700000000000001,
+                "mapping_seconds": 0.02854201407171786,
+                "interfaces": [
+                  {
+                    "measured": true,
+                    "local_reaction": {
+                      "force_N": [
+                        0.15015860297171812,
+                        999.9705967250954,
+                        0.46414397063365187
+                      ],
+                      "moment_Nm": [
+                        -0.12277294635112382,
+                        0.007054649018222732,
+                        30.007447342304847
+                      ]
+                    },
+                    "global_section": {
+                      "force_N": [
+                        2.8892120429446777e-07,
+                        1000.000000191197,
+                        7.143005973375693e-07
+                      ],
+                      "moment_Nm": [
+                        -0.10937500391430488,
+                        -3.864986386492575e-09,
+                        30.000000005306187
+                      ]
+                    },
+                    "force_discrepancy": 0.00046715928333612017,
+                    "moment_discrepancy": 0.000562466821171251
+                  },
+                  {
+                    "measured": false,
+                    "local_reaction": {
+                      "force_N": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "moment_Nm": [
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    "global_section": {
+                      "force_N": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "moment_Nm": [
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    "force_discrepancy": 0,
+                    "moment_discrepancy": 0
+                  }
+                ],
+                "diagnostic_status": "JUNCTION_PROJECTION_UNVERIFIED",
+                "cut_policy": 1,
+                "released_dofs": 852,
+                "interface_half_reaction_work_J": [
+                  -1.5491103420263173,
+                  0
+                ],
+                "interface_applied_traction": [
+                  {
+                    "force_N": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "moment_Nm": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "force_N": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "moment_Nm": [
+                      0,
+                      0,
+                      0
+                    ]
+                  }
+                ],
+                "junction_projection": {
+                  "status": "JUNCTION_PROJECTED",
+                  "nodes": 182,
+                  "maximum_incident_branches": 2,
+                  "gradient_residual": 3.95120669503109e-20,
+                  "maximum_correction_m": 3.849499729802356e-07,
+                  "core_radius_m": 0.0014,
+                  "validated": false
+                },
+                "cut_quality": {
+                  "junction_nodes": 68,
+                  "maximum_competing_wall_displacement_m": 7.471876520079263e-07,
+                  "zone_node_fraction": [
+                    1,
+                    0
+                  ],
+                  "discrete_section_actions": [
+                    true,
+                    false
+                  ],
+                  "centroid_section_estimate": [
+                    {
+                      "force_N": [
+                        2.888736219119892e-07,
+                        1000.0132224567428,
+                        7.144574851736252e-07
+                      ],
+                      "moment_Nm": [
+                        -0.1093764500938682,
+                        -2.970615975428359e-09,
+                        28.677306660917996
+                      ]
+                    },
+                    {
+                      "force_N": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "moment_Nm": [
+                        0,
+                        0,
+                        0
+                      ]
+                    }
+                  ]
+                },
+                "error_budget": {
+                  "global_discretization": "GLOBAL_BOUNDARY_UNCONVERGED",
+                  "global_model_form": "independent section/junction idealization comparison required",
+                  "local_discretization": "LOCAL_REFINEMENT_UNVERIFIED",
+                  "cut_location": "independent cut study required",
+                  "hotspot": "raw peak retained; separate singularity evidence required"
+                },
+                "certified": false,
+                "scope": "cut diagnostics are not proof; independent global/local/cut/reference evidence required"
+              },
+              "stress": {
+                "semantics": "RAW centroid regional statistics; global VM peak also includes solid quadrature; no smoothing or excluded peak; statistic 3 extrapolates the RAW slab envelope to the support station",
+                "component": "von_mises",
+                "statistic": 1,
+                "value_Pa": 14638645.087358296,
+                "region": {
+                  "elements": 2048,
+                  "measure": 2.060799999999973e-06,
+                  "maximum_Pa": 33538408.63599344,
+                  "mean_Pa": 14638645.087358296,
+                  "percentile95_Pa": 24877474.446853798,
+                  "maximum_position_m": [
+                    0.24062499999999998,
+                    -0.01040625,
+                    0.0243875
+                  ]
+                },
+                "global_raw_peak": {
+                  "Pa": 51682755.11584158,
+                  "position_m": [
+                    0.22207294901687516,
+                    -0.011358824458559314,
+                    0.02542255321559063
+                  ],
+                  "origin": "LOAD_INTRODUCTION",
+                  "inside_region": false
+                }
+              },
+              "junction": {
+                "semantics": "RAW centroid regional statistics; global VM peak also includes solid quadrature; no smoothing or excluded peak; statistic 3 extrapolates the RAW slab envelope to the support station",
+                "component": "von_mises",
+                "statistic": 1,
+                "value_Pa": 10928866.90618101,
+                "region": {
+                  "elements": 12,
+                  "measure": 7.284374999999999e-09,
+                  "maximum_Pa": 20643858.60726873,
+                  "mean_Pa": 10928866.90618101,
+                  "percentile95_Pa": 20643858.60726873,
+                  "maximum_position_m": [
+                    0.24062499999999998,
+                    0.01115,
+                    0.025043750000000004
+                  ]
+                },
+                "global_raw_peak": {
+                  "Pa": 51682755.11584158,
+                  "position_m": [
+                    0.22207294901687516,
+                    -0.011358824458559314,
+                    0.02542255321559063
+                  ],
+                  "origin": "LOAD_INTRODUCTION",
+                  "inside_region": false
+                }
+              },
+              "junction_lo": [
+                0.24,
+                0.0111,
+                0.024300000000000002
+              ],
+              "junction_hi": [
+                0.2500001,
+                0.0125,
+                0.0257
+              ]
+            }
+          ],
+          "parent": {
+            "id": "1",
+            "study": "15",
+            "revision": "24",
+            "mesh_hash": "3050931214182411318",
+            "complete": true,
+            "model_version": 1,
+            "solver_version": 4,
+            "mesher_version": 2,
+            "nodes": 6060,
+            "elements": 6000,
+            "dofs": 36360,
+            "constrained": 1800,
+            "nonzeros": 1950480,
+            "iterations": 68,
+            "residual": 7.196110044094949e-09,
+            "equilibrium": 7.1961100440949444e-09,
+            "mass_kg": 0.13910400000000003,
+            "maximum_displacement_m": 0.003142508277738321,
+            "maximum_von_mises_Pa": 181709883.2386522,
+            "strain_energy_J": 1.5653622645596201,
+            "minimum_quality": 0.9439999999999997,
+            "warnings": 16,
+            "modes": 0,
+            "stress_recovery": "shell centroid top/bottom plane stress; raw resultants available",
+            "idealization": 2,
+            "buckling": false,
+            "model_verified": false,
+            "warning_messages": [
+              "Mesh convergence has not been established"
+            ],
+            "idealization_evidence": {
+              "span_to_section_depth": 4.863813229571984,
+              "warnings": 1,
+              "scope": "prismatic linear idealization; review local connections, thickness stress and open-section warping; buckling is not collapse"
+            },
+            "compute": {
+              "version": 1,
+              "backend": "CPU",
+              "precision_bits": 64,
+              "preconditioner": "see solver evidence",
+              "peak_device_bytes": 0,
+              "uploaded_bytes": 0,
+              "downloaded_bytes": 0,
+              "device_interval_s": 0,
+              "gpu": "",
+              "runtime_version": 0,
+              "driver_version": 0,
+              "toolkit_version": 0
+            },
+            "nonlinear": null,
+            "fluid_source": null,
+            "solver": {
+              "requested": 4,
+              "selected": 3,
+              "fallbacks": 0,
+              "solves": 1,
+              "scaled": true,
+              "reordered": true,
+              "assembly_reused": false,
+              "reused": false,
+              "warm_start": false,
+              "factor_attempts": 1,
+              "shift": 0.001,
+              "drop_tolerance": 0.0001,
+              "factor_entries": 2211480,
+              "diagonal_min": 0.04761403508771933,
+              "diagonal_max": 198835790.47705284,
+              "scale_min": 7.091738611260288e-05,
+              "scale_max": 4.582816902193153,
+              "pivot_min": 0.4524368130784112,
+              "pivot_max": 1.001,
+              "setup_seconds": 0.38280219305306673,
+              "iterations": 68,
+              "true_residual": 7.196110044094949e-09,
+              "residual_checks": 2,
+              "residual_replacements": 0,
+              "outcome": 0,
+              "ic_attempts": 0,
+              "ic_shift": 0,
+              "bandwidth_before": 551,
+              "bandwidth_after": 713,
+              "attempts": [
+                {
+                  "policy": 3,
+                  "outcome": 0,
+                  "iterations": 68,
+                  "shift": 0.001,
+                  "residual": 7.196110044094949e-09
+                }
+              ]
+            },
+            "timing": {
+              "mesh": 0.0007566879503428936,
+              "assembly": 0.13161729904823005,
+              "linear": 0.7507466978859156,
+              "recovery": 0.007526563946157694
+            }
+          },
+          "parent_replay_relative_change": {
+            "maximum_displacement_m": 0.0,
+            "maximum_von_mises_Pa": 0.0
+          }
+        },
+        {
+          "zone": "support",
+          "span_m": 0.03,
+          "levels": [
+            {
+              "size": 0.008,
+              "result": {
+                "id": "2",
+                "study": "45",
+                "revision": "30",
+                "mesh_hash": "17700384202622158749",
+                "complete": true,
+                "model_version": 1,
+                "solver_version": 4,
+                "mesher_version": 2,
+                "nodes": 9792,
+                "elements": 6144,
+                "dofs": 29376,
+                "constrained": 5120,
+                "nonzeros": 2280960,
+                "iterations": 247,
+                "residual": 7.981322614041708e-09,
+                "equilibrium": 1.4465810668000145e-07,
+                "mass_kg": 0.016692479999999215,
+                "maximum_displacement_m": 0.00015515092052825885,
+                "maximum_von_mises_Pa": 163574158.84901512,
+                "strain_energy_J": 0.31139582183093684,
+                "minimum_quality": 0.06938033010982872,
+                "warnings": 4112,
+                "modes": 0,
+                "stress_recovery": "raw centroid; T10 quadrature available",
+                "idealization": 0,
+                "buckling": false,
+                "model_verified": false,
+                "warning_messages": [
+                  "Mesh convergence has not been established",
+                  "SOLID_THIN_WALL_UNRESOLVED: element edge exceeds 2.5 times the mean wall thickness (2V/S); bending, stress and modal response of the wall are not resolved - use beam/shell or refine"
+                ],
+                "compute": {
+                  "version": 1,
+                  "backend": "CUDA",
+                  "precision_bits": 64,
+                  "preconditioner": "see solver evidence",
+                  "peak_device_bytes": 29518024,
+                  "uploaded_bytes": 86622920,
+                  "downloaded_bytes": 58522976,
+                  "device_interval_s": 1.1966864013671876,
+                  "gpu": "NVIDIA GB10",
+                  "runtime_version": 13000,
+                  "driver_version": 13000,
+                  "toolkit_version": 13000
+                },
+                "nonlinear": null,
+                "fluid_source": null,
+                "solver": {
+                  "requested": 4,
+                  "selected": 3,
+                  "fallbacks": 0,
+                  "solves": 1,
+                  "scaled": true,
+                  "reordered": true,
+                  "assembly_reused": false,
+                  "reused": false,
+                  "warm_start": false,
+                  "factor_attempts": 1,
+                  "shift": 0.001,
+                  "drop_tolerance": 0.0001,
+                  "factor_entries": 2968094,
+                  "diagonal_min": 667241623.8863909,
+                  "diagonal_max": 44271530903.16832,
+                  "scale_min": 4.75267076282413e-06,
+                  "scale_max": 3.8713143258944706e-05,
+                  "pivot_min": 0.017376615033070357,
+                  "pivot_max": 1.001,
+                  "setup_seconds": 1.0744230900891125,
+                  "iterations": 247,
+                  "true_residual": 7.981322614041708e-09,
+                  "residual_checks": 2,
+                  "residual_replacements": 0,
+                  "outcome": 0,
+                  "ic_attempts": 0,
+                  "ic_shift": 0,
+                  "bandwidth_before": 26681,
+                  "bandwidth_after": 3581,
+                  "attempts": [
+                    {
+                      "policy": 3,
+                      "outcome": 0,
+                      "iterations": 247,
+                      "shift": 0.001,
+                      "residual": 7.981322614041708e-09
+                    }
+                  ]
+                },
+                "timing": {
+                  "mesh": 0.003624273929744959,
+                  "assembly": 0.11077455198392272,
+                  "linear": 2.480845373123884,
+                  "recovery": 0.012181318830698729
+                }
+              },
+              "transfer": {
+                "status": "SUPPORT_TRANSFER_INVALID",
+                "transfer_version": 3,
+                "global_study": "15",
+                "global_revision": "24",
+                "global_mesh_hash": "3050931214182411318",
+                "global_definition_hash": "2629252043074478203",
+                "transfer_hash": "10798248218087617854",
+                "mapped_nodes": 1088,
+                "maximum_offset_m": 0.000700000000000001,
+                "mapping_seconds": 0.014760358957573771,
+                "interfaces": [
+                  {
+                    "measured": false,
+                    "local_reaction": {
+                      "force_N": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "moment_Nm": [
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    "global_section": {
+                      "force_N": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "moment_Nm": [
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    "force_discrepancy": 0,
+                    "moment_discrepancy": 0
+                  },
+                  {
+                    "measured": true,
+                    "local_reaction": {
+                      "force_N": [
+                        -5.769901419687287,
+                        -1000.0000400875965,
+                        -2.2774835040983987e-05
+                      ],
+                      "moment_Nm": [
+                        0.10937371930188769,
+                        0.10390515075999451,
+                        -192.30591931583467
+                      ]
+                    },
+                    "global_section": {
+                      "force_N": [
+                        -9.908256970447837e-07,
+                        -999.9999998906243,
+                        9.22156111471395e-08
+                      ],
+                      "moment_Nm": [
+                        0.10937499934911604,
+                        8.992433464527494e-09,
+                        -220.0000000063248
+                      ]
+                    },
+                    "force_discrepancy": 0.0007521080324992011,
+                    "moment_discrepancy": 0.12588305539444172
+                  }
+                ],
+                "diagnostic_status": "TRANSFER_EQUILIBRIUM_FAILED",
+                "cut_policy": 2,
+                "released_dofs": 2176,
+                "interface_half_reaction_work_J": [
+                  0,
+                  0.3113958229062258
+                ],
+                "interface_applied_traction": [
+                  {
+                    "force_N": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "moment_Nm": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "force_N": [
+                      0,
+                      -999.9999998906254,
+                      9.221561114713938e-08
+                    ],
+                    "moment_Nm": [
+                      0.10937499934909861,
+                      4.031208354813983e-23,
+                      4.371503158983426e-13
+                    ]
+                  }
+                ],
+                "junction_projection": {
+                  "status": "JUNCTION_PROJECTED",
+                  "nodes": 182,
+                  "maximum_incident_branches": 2,
+                  "gradient_residual": 7.666467083416871e-20,
+                  "maximum_correction_m": 5.067367933614018e-07,
+                  "core_radius_m": 0.0014,
+                  "validated": false
+                },
+                "cut_quality": {
+                  "junction_nodes": 68,
+                  "maximum_competing_wall_displacement_m": 7.804134958042595e-07,
+                  "zone_node_fraction": [
+                    0,
+                    1
+                  ],
+                  "discrete_section_actions": [
+                    false,
+                    true
+                  ],
+                  "centroid_section_estimate": [
+                    {
+                      "force_N": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "moment_Nm": [
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    {
+                      "force_N": [
+                        -9.908254696711083e-07,
+                        -1000.0117626098913,
+                        9.226641850546002e-08
+                      ],
+                      "moment_Nm": [
+                        0.10937628589124626,
+                        8.860004285793366e-09,
+                        -220.79393500642485
+                      ]
+                    }
+                  ]
+                },
+                "error_budget": {
+                  "global_discretization": "GLOBAL_BOUNDARY_UNCONVERGED",
+                  "global_model_form": "independent section/junction idealization comparison required",
+                  "local_discretization": "LOCAL_REFINEMENT_UNVERIFIED",
+                  "cut_location": "independent cut study required",
+                  "hotspot": "raw peak retained; separate singularity evidence required"
+                },
+                "certified": false,
+                "scope": "cut diagnostics are not proof; independent global/local/cut/reference evidence required"
+              },
+              "stress": {
+                "semantics": "RAW centroid regional statistics; global VM peak also includes solid quadrature; no smoothing or excluded peak; statistic 3 extrapolates the RAW slab envelope to the support station",
+                "component": "von_mises",
+                "statistic": 1,
+                "value_Pa": 88290729.680056,
+                "region": {
+                  "elements": 2048,
+                  "measure": 2.060799999999954e-06,
+                  "maximum_Pa": 139328668.84045663,
+                  "mean_Pa": 88290729.680056,
+                  "percentile95_Pa": 122020864.70767808,
+                  "maximum_position_m": [
+                    0.01125,
+                    -0.0124125,
+                    0.02400625
+                  ]
+                },
+                "global_raw_peak": {
+                  "Pa": 163574158.84901512,
+                  "position_m": [
+                    0.012927050983124841,
+                    -0.010387086837771807,
+                    0.024450815594803124
+                  ],
+                  "origin": "SUPPORT",
+                  "inside_region": true
+                }
+              },
+              "junction": {
+                "semantics": "RAW centroid regional statistics; global VM peak also includes solid quadrature; no smoothing or excluded peak; statistic 3 extrapolates the RAW slab envelope to the support station",
+                "component": "von_mises",
+                "statistic": 1,
+                "value_Pa": 118624786.00456174,
+                "region": {
+                  "elements": 12,
+                  "measure": 7.284374999999993e-09,
+                  "maximum_Pa": 136027756.6779079,
+                  "mean_Pa": 118624786.00456174,
+                  "percentile95_Pa": 136027756.6779079,
+                  "maximum_position_m": [
+                    0.013125,
+                    0.01171875,
+                    0.025612499999999996
+                  ]
+                },
+                "global_raw_peak": {
+                  "Pa": 163574158.84901512,
+                  "position_m": [
+                    0.012927050983124841,
+                    -0.010387086837771807,
+                    0.024450815594803124
+                  ],
+                  "origin": "SUPPORT",
+                  "inside_region": false
+                }
+              },
+              "junction_lo": [
+                0.01,
+                0.0111,
+                0.024300000000000002
+              ],
+              "junction_hi": [
+                0.02,
+                0.0125,
+                0.0257
+              ]
+            }
+          ],
+          "parent": {
+            "id": "1",
+            "study": "15",
+            "revision": "24",
+            "mesh_hash": "3050931214182411318",
+            "complete": true,
+            "model_version": 1,
+            "solver_version": 4,
+            "mesher_version": 2,
+            "nodes": 6060,
+            "elements": 6000,
+            "dofs": 36360,
+            "constrained": 1800,
+            "nonzeros": 1950480,
+            "iterations": 68,
+            "residual": 7.196110044094949e-09,
+            "equilibrium": 7.1961100440949444e-09,
+            "mass_kg": 0.13910400000000003,
+            "maximum_displacement_m": 0.003142508277738321,
+            "maximum_von_mises_Pa": 181709883.2386522,
+            "strain_energy_J": 1.5653622645596201,
+            "minimum_quality": 0.9439999999999997,
+            "warnings": 16,
+            "modes": 0,
+            "stress_recovery": "shell centroid top/bottom plane stress; raw resultants available",
+            "idealization": 2,
+            "buckling": false,
+            "model_verified": false,
+            "warning_messages": [
+              "Mesh convergence has not been established"
+            ],
+            "idealization_evidence": {
+              "span_to_section_depth": 4.863813229571984,
+              "warnings": 1,
+              "scope": "prismatic linear idealization; review local connections, thickness stress and open-section warping; buckling is not collapse"
+            },
+            "compute": {
+              "version": 1,
+              "backend": "CPU",
+              "precision_bits": 64,
+              "preconditioner": "see solver evidence",
+              "peak_device_bytes": 0,
+              "uploaded_bytes": 0,
+              "downloaded_bytes": 0,
+              "device_interval_s": 0,
+              "gpu": "",
+              "runtime_version": 0,
+              "driver_version": 0,
+              "toolkit_version": 0
+            },
+            "nonlinear": null,
+            "fluid_source": null,
+            "solver": {
+              "requested": 4,
+              "selected": 3,
+              "fallbacks": 0,
+              "solves": 1,
+              "scaled": true,
+              "reordered": true,
+              "assembly_reused": false,
+              "reused": false,
+              "warm_start": false,
+              "factor_attempts": 1,
+              "shift": 0.001,
+              "drop_tolerance": 0.0001,
+              "factor_entries": 2211480,
+              "diagonal_min": 0.04761403508771933,
+              "diagonal_max": 198835790.47705284,
+              "scale_min": 7.091738611260288e-05,
+              "scale_max": 4.582816902193153,
+              "pivot_min": 0.4524368130784112,
+              "pivot_max": 1.001,
+              "setup_seconds": 0.37871569604612887,
+              "iterations": 68,
+              "true_residual": 7.196110044094949e-09,
+              "residual_checks": 2,
+              "residual_replacements": 0,
+              "outcome": 0,
+              "ic_attempts": 0,
+              "ic_shift": 0,
+              "bandwidth_before": 551,
+              "bandwidth_after": 713,
+              "attempts": [
+                {
+                  "policy": 3,
+                  "outcome": 0,
+                  "iterations": 68,
+                  "shift": 0.001,
+                  "residual": 7.196110044094949e-09
+                }
+              ]
+            },
+            "timing": {
+              "mesh": 0.0008048319723457098,
+              "assembly": 0.12268873513676226,
+              "linear": 0.7453240100294352,
+              "recovery": 0.007726307958364487
+            }
+          },
+          "parent_replay_relative_change": {
+            "maximum_displacement_m": 0.0,
+            "maximum_von_mises_Pa": 0.0
+          }
+        }
+      ],
+      "buckling": {},
+      "modal": {
+        "id": "1",
+        "study": "15",
+        "revision": "24",
+        "mesh_hash": "3050931214182411318",
+        "complete": true,
+        "model_version": 1,
+        "solver_version": 4,
+        "mesher_version": 2,
+        "nodes": 6060,
+        "elements": 6000,
+        "dofs": 36360,
+        "constrained": 1800,
+        "nonzeros": 1950480,
+        "iterations": 2703,
+        "residual": 9.525737096061252e-07,
+        "equilibrium": 0,
+        "mass_kg": 0.13910400000000003,
+        "maximum_displacement_m": 0,
+        "maximum_von_mises_Pa": 0,
+        "strain_energy_J": 0,
+        "minimum_quality": 0.9439999999999997,
+        "warnings": 16,
+        "modes": 4,
+        "stress_recovery": "shell centroid top/bottom plane stress; raw resultants available",
+        "idealization": 2,
+        "buckling": false,
+        "model_verified": false,
+        "warning_messages": [
+          "Mesh convergence has not been established"
+        ],
+        "idealization_evidence": {
+          "span_to_section_depth": 4.863813229571984,
+          "warnings": 1,
+          "scope": "prismatic linear idealization; review local connections, thickness stress and open-section warping; buckling is not collapse"
+        },
+        "compute": {
+          "version": 1,
+          "backend": "CUDA",
+          "precision_bits": 64,
+          "preconditioner": "see solver evidence",
+          "peak_device_bytes": 26062096,
+          "uploaded_bytes": 987418448,
+          "downloaded_bytes": 904421296,
+          "device_interval_s": 14.696749868392947,
+          "gpu": "NVIDIA GB10",
+          "runtime_version": 13000,
+          "driver_version": 13000,
+          "toolkit_version": 13000
+        },
+        "nonlinear": null,
+        "fluid_source": null,
+        "solver": {
+          "requested": 4,
+          "selected": 3,
+          "fallbacks": 0,
+          "solves": 203,
+          "scaled": true,
+          "reordered": true,
+          "assembly_reused": false,
+          "reused": false,
+          "warm_start": true,
+          "factor_attempts": 1,
+          "shift": 0.001,
+          "drop_tolerance": 0.0001,
+          "factor_entries": 2211480,
+          "diagonal_min": 0.04761403508771933,
+          "diagonal_max": 198835790.47705284,
+          "scale_min": 7.091738611260288e-05,
+          "scale_max": 4.582816902193153,
+          "pivot_min": 0.4524368130784112,
+          "pivot_max": 1.001,
+          "setup_seconds": 0.4254199368879199,
+          "iterations": 11,
+          "true_residual": 0.00020368683811364664,
+          "residual_checks": 2,
+          "residual_replacements": 0,
+          "outcome": 0,
+          "ic_attempts": 0,
+          "ic_shift": 0,
+          "bandwidth_before": 551,
+          "bandwidth_after": 713,
+          "attempts": [
+            {
+              "policy": 3,
+              "outcome": 0,
+              "iterations": 11,
+              "shift": 0.001,
+              "residual": 0.00020368683811364664
+            }
+          ]
+        },
+        "timing": {
+          "mesh": 0.0005598410498350859,
+          "assembly": 0.18321631383150816,
+          "linear": 17.78924169088714,
+          "recovery": 4.464061930775642e-06
+        }
+      },
+      "modal_modes": {
+        "frequencies_Hz": [
+          484.5127125458029,
+          851.3197147468759,
+          1354.8647092611905,
+          1920.4469350913382
+        ],
+        "eigen_residuals": [
+          8.184083888817176e-09,
+          7.362634091567229e-09,
+          8.502668408118963e-09,
+          9.525737096061252e-07
+        ],
+        "orthogonality_residual": 1.1102230246251565e-16,
+        "outer_iterations": [
+          29,
+          29,
+          29,
+          29
+        ],
+        "inner_iterations": [
+          155,
+          178,
+          322,
+          428
+        ],
+        "mass_matrix": "consistent",
+        "amplitude": "M-normalized; arbitrary visualization"
+      }
+    }
+  ],
+  "scope": "Part A investigation; nonlinear work forbidden until validation gate passes",
+  "elapsed_seconds": 86.92704530991614
+}

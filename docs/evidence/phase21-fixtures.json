@@ -1,0 +1,360 @@
+{
+ "source": "docs/evidence/phase20-campaign.json (bounded campaign of Phase 20, final replay)",
+ "tolerance": 0.005,
+ "fixtures": {
+  "ibeam_reference": {
+   "id": "ibeam-43f40413",
+   "family": "ibeam",
+   "design": {
+    "bf": 40,
+    "H": 40,
+    "tw": 3,
+    "tf": 3
+   },
+   "mass_kg": 0.23084999999999997,
+   "seconds": 853.6155243900139,
+   "comparison": {
+    "outcome": "FEASIBLE",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome_match": true,
+    "reason_match": true,
+    "mode_status": {},
+    "bounds": {
+     "displacement_vertical": {
+      "expected": 0.000889867,
+      "actual": 0.0008898673532452913,
+      "relative_difference": 3.96964143302213e-07,
+      "match": true
+     },
+     "stress_nominal_support_vertical": {
+      "expected": 54730900.0,
+      "actual": 54730879.48372667,
+      "relative_difference": 3.748572255740688e-07,
+      "match": true
+     },
+     "stress_nominal_support_lateral": {
+      "expected": 167314000.0,
+      "actual": 167313562.0482347,
+      "relative_difference": 2.6175440507001408e-06,
+      "match": true
+     },
+     "modal": {
+      "expected": 422.973,
+      "actual": 422.97302597020723,
+      "relative_difference": 6.13992080310242e-08,
+      "match": true
+     },
+     "buckling_vertical": {
+      "expected": 29.5772,
+      "actual": 29.57723137570842,
+      "relative_difference": 1.0608072575212806e-06,
+      "match": true
+     },
+     "buckling_lateral": {
+      "expected": 14.3839,
+      "actual": 14.383867478885938,
+      "relative_difference": 2.2609385537332966e-06,
+      "match": true
+     }
+    },
+    "match": true
+   },
+   "open_gates": {},
+   "budget": [
+    {
+     "study": "buckling_vertical",
+     "decision": "EXTENDED",
+     "granted_s": 1480.1412582171863,
+     "seconds": 305.6025596729014,
+     "outcome": "COMPLETED",
+     "mode_status": "TRACKED"
+    },
+    {
+     "study": "buckling_lateral",
+     "decision": "EXTENDED",
+     "granted_s": 1480.1412582171863,
+     "seconds": 520.5942541619297,
+     "outcome": "COMPLETED",
+     "mode_status": "TRACKED_CLUSTER"
+    }
+   ],
+   "explanation": [
+    "beam: advisory for this family (no warping torsion, no shear-centre kinematics): a Beam/Shell disagreement is not a failure"
+   ],
+   "bounds_actual": {
+    "displacement_vertical": 0.0008898673532452913,
+    "stress_nominal_support_vertical": 54730879.48372667,
+    "stress_nominal_support_lateral": 167313562.0482347,
+    "modal": 422.97302597020723,
+    "buckling_vertical": 29.57723137570842,
+    "buckling_lateral": 14.383867478885938
+   }
+  },
+  "box_C": {
+   "id": "box-85b1431c",
+   "family": "box",
+   "design": {
+    "W": 25,
+    "H": 51.4,
+    "tw": 1.4,
+    "tf": 1.4
+   },
+   "mass_kg": 0.13910399999999995,
+   "seconds": 1400.8352220698725,
+   "comparison": {
+    "outcome": "FEASIBLE",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome_match": true,
+    "reason_match": true,
+    "mode_status": {},
+    "bounds": {
+     "displacement_vertical": {
+      "expected": 0.00114455,
+      "actual": 0.0011445469520639468,
+      "relative_difference": 2.662999478647541e-06,
+      "match": true
+     },
+     "stress_nominal_support_vertical": {
+      "expected": 92187400.0,
+      "actual": 92187428.2101175,
+      "relative_difference": 3.0600838622198547e-07,
+      "match": true
+     },
+     "stress_nominal_support_lateral": {
+      "expected": 141083000.0,
+      "actual": 141083494.89159286,
+      "relative_difference": 3.507804575038962e-06,
+      "match": true
+     },
+     "modal": {
+      "expected": 447.253,
+      "actual": 447.25304105490153,
+      "relative_difference": 9.179346263559433e-08,
+      "match": true
+     },
+     "buckling_vertical": {
+      "expected": 13.4469,
+      "actual": 13.446852233861808,
+      "relative_difference": 3.5522044628474157e-06,
+      "match": true
+     },
+     "buckling_lateral": {
+      "expected": 2.79159,
+      "actual": 2.7915949756592364,
+      "relative_difference": 1.7823746454987678e-06,
+      "match": true
+     }
+    },
+    "match": true
+   },
+   "open_gates": {},
+   "budget": [
+    {
+     "study": "buckling_vertical",
+     "decision": "EXTENDED",
+     "granted_s": 1800.0,
+     "seconds": 766.7076207138598,
+     "outcome": "COMPLETED",
+     "mode_status": "TRACKED_CLUSTER"
+    },
+    {
+     "study": "buckling_lateral",
+     "decision": "EXTENDED",
+     "granted_s": 1800.0,
+     "seconds": 582.4722425509244,
+     "outcome": "COMPLETED",
+     "mode_status": "TRACKED"
+    }
+   ],
+   "explanation": [],
+   "bounds_actual": {
+    "displacement_vertical": 0.0011445469520639468,
+    "stress_nominal_support_vertical": 92187428.2101175,
+    "stress_nominal_support_lateral": 141083494.89159286,
+    "modal": 447.25304105490153,
+    "buckling_vertical": 13.446852233861808,
+    "buckling_lateral": 2.7915949756592364
+   }
+  },
+  "channel_lhs2": {
+   "id": "channel-3dd917f6",
+   "family": "channel",
+   "design": {
+    "bf": 34.0817,
+    "H": 60.3567,
+    "tw": 3.62084,
+    "tf": 4.99723
+   },
+   "mass_kg": 0.3530127153129299,
+   "seconds": 1150.9179855140392,
+   "comparison": {
+    "outcome": "FEASIBLE",
+    "reason": "ALL_EXPLICIT_GATES_PASSED",
+    "outcome_match": true,
+    "reason_match": true,
+    "mode_status": {},
+    "bounds": {
+     "displacement_vertical": {
+      "expected": 0.000678937,
+      "actual": 0.0006789368912321098,
+      "relative_difference": 1.6020321502929589e-07,
+      "match": true
+     },
+     "stress_nominal_support_vertical": {
+      "expected": 51799700.0,
+      "actual": 51799702.74563197,
+      "relative_difference": 5.300478517182886e-08,
+      "match": true
+     },
+     "stress_nominal_support_lateral": {
+      "expected": 96815300.0,
+      "actual": 96815300.8646711,
+      "relative_difference": 8.93114100979609e-09,
+      "match": true
+     },
+     "modal": {
+      "expected": 403.636,
+      "actual": 403.63568197112176,
+      "relative_difference": 7.879100929270573e-07,
+      "match": true
+     },
+     "buckling_vertical": {
+      "expected": 59.5881,
+      "actual": 59.58812841835247,
+      "relative_difference": 4.769132170894677e-07,
+      "match": true
+     },
+     "buckling_lateral": {
+      "expected": 49.0389,
+      "actual": 49.03890882515005,
+      "relative_difference": 1.799622351702915e-07,
+      "match": true
+     }
+    },
+    "match": true
+   },
+   "open_gates": {},
+   "budget": [
+    {
+     "study": "buckling_vertical",
+     "decision": "EXTENDED",
+     "granted_s": 1516.8542012563655,
+     "seconds": 431.74124893406406,
+     "outcome": "COMPLETED",
+     "mode_status": "TRACKED"
+    },
+    {
+     "study": "buckling_lateral",
+     "decision": "EXTENDED",
+     "granted_s": 1516.8542012563655,
+     "seconds": 693.2094404408708,
+     "outcome": "COMPLETED",
+     "mode_status": "TRACKED"
+    }
+   ],
+   "explanation": [
+    "beam: advisory for this family (no warping torsion, no shear-centre kinematics): a Beam/Shell disagreement is not a failure"
+   ],
+   "bounds_actual": {
+    "displacement_vertical": 0.0006789368912321098,
+    "stress_nominal_support_vertical": 51799702.74563197,
+    "stress_nominal_support_lateral": 96815300.8646711,
+    "modal": 403.63568197112176,
+    "buckling_vertical": 59.58812841835247,
+    "buckling_lateral": 49.03890882515005
+   }
+  },
+  "channel_lhs7": {
+   "id": "channel-6ce5eb7e",
+   "family": "channel",
+   "design": {
+    "bf": 32.5439,
+    "H": 55.7551,
+    "tw": 5.93821,
+    "tf": 3.698
+   },
+   "mass_kg": 0.3563062935374251,
+   "seconds": 1843.7961171199568,
+   "comparison": {
+    "outcome": "UNVERIFIED",
+    "reason": "BUCKLING_UNVERIFIED",
+    "outcome_match": true,
+    "reason_match": true,
+    "mode_status": {
+     "buckling_lateral": {
+      "expected": "CLUSTER_TRUNCATED",
+      "actual": "CLUSTER_TRUNCATED",
+      "match": true
+     }
+    },
+    "bounds": {
+     "displacement_vertical": {
+      "expected": 0.000595783,
+      "actual": 0.0005957833613871242,
+      "relative_difference": 6.065750855914044e-07,
+      "match": true
+     },
+     "stress_nominal_support_vertical": {
+      "expected": 46446900.0,
+      "actual": 46446862.81147209,
+      "relative_difference": 8.00667599170267e-07,
+      "match": true
+     },
+     "stress_nominal_support_lateral": {
+      "expected": 138989000.0,
+      "actual": 138988650.6231885,
+      "relative_difference": 2.5137011670302254e-06,
+      "match": true
+     },
+     "modal": {
+      "expected": 404.715,
+      "actual": 404.7149027767284,
+      "relative_difference": 2.402265089077335e-07,
+      "match": true
+     },
+     "buckling_vertical": {
+      "expected": 69.3223,
+      "actual": 69.32234976030604,
+      "relative_difference": 7.17810950314403e-07,
+      "match": true
+     }
+    },
+    "match": true
+   },
+   "open_gates": {
+    "buckling_lateral": "UNVERIFIED"
+   },
+   "budget": [
+    {
+     "study": "buckling_vertical",
+     "decision": "EXTENDED",
+     "granted_s": 1406.8513680236629,
+     "seconds": 612.2658159958664,
+     "outcome": "COMPLETED",
+     "mode_status": "TRACKED"
+    },
+    {
+     "study": "buckling_lateral",
+     "decision": "EXTENDED",
+     "granted_s": 1406.8513680236629,
+     "seconds": 1197.6727088231128,
+     "outcome": "COMPLETED",
+     "mode_status": "CLUSTER_TRUNCATED"
+    }
+   ],
+   "explanation": [
+    "buckling_lateral: CLUSTER_TRUNCATED - the critical mode or cluster is not reliably identified or the band is unusable: UNVERIFIED, not a failure of the design",
+    "beam: advisory for this family (no warping torsion, no shear-centre kinematics): a Beam/Shell disagreement is not a failure"
+   ],
+   "bounds_actual": {
+    "displacement_vertical": 0.0005957833613871242,
+    "stress_nominal_support_vertical": 46446862.81147209,
+    "stress_nominal_support_lateral": 138988650.6231885,
+    "modal": 404.7149027767284,
+    "buckling_vertical": 69.32234976030604,
+    "buckling_lateral": 62.23720156245824
+   }
+  }
+ },
+ "all_match": true
+}

@@ -1,0 +1,9 @@
+linear limit case 0 factor 1 linear 0.0196886999984 nonlinear 0.0196822724403 relative 0.000326459242817
+linear limit case 0 factor 0.1 linear 0.00196886999981 nonlinear 0.00196886356805 relative 3.26673035878e-06
+linear limit case 0 factor 0.01 linear 0.000196886999987 nonlinear 0.000196886993568 relative 3.26017394192e-08
+linear limit case 1 factor 1 linear 0.000906045880724 nonlinear 0.000905604580933 relative 0.000487061197366
+linear limit case 1 factor 0.1 linear 9.06045880724e-05 nonlinear 9.06041461329e-05 relative 4.87767308754e-06
+linear limit case 1 factor 0.01 linear 9.06045880724e-06 nonlinear 9.0604583653e-06 relative 4.87774409752e-08
+linear limit case 2 factor 1 linear 0.0196886999987 nonlinear 0.0196362862467 relative 0.00266212355505
+linear limit case 2 factor 0.1 linear 0.00196886999982 nonlinear 0.00196840222317 relative 0.000237586353561
+linear limit case 2 factor 0.01 linear 0.000196886999985 nonlinear 0.000196882379086 relative 2.34698002133e-05

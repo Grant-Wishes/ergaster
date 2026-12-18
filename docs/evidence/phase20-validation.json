@@ -1,0 +1,138 @@
+{
+ "phase": 20,
+ "baseline": "d09d2bbd6c8303d5ffd83fd54fd29a1bc05ac31f",
+ "workflows": [
+  "agent_protocol",
+  "agent_schema",
+  "agent_providers",
+  "portable_golden",
+  "thermal_agent",
+  "structural_agent",
+  "fluid_agent",
+  "thermal_fem_agent",
+  "verification_agent",
+  "compute_agent",
+  "nonlinear_agent",
+  "advanced_fluid_agent",
+  "fluid_transfer_agent",
+  "autodesign",
+  "reduced_agent",
+  "fidelity_agent",
+  "open_section_agent"
+ ],
+ "C_suites": 70,
+ "cpu_release": {
+  "compiler": "gcc 13.3 -O2 -Werror",
+  "core": {
+   "label": "release-core",
+   "passed": true,
+   "seconds": 389.6
+  },
+  "python_workflows": 17,
+  "workflows_passed": true,
+  "native_steps": 16,
+  "native_passed": true
+ },
+ "cpu_debug": {
+  "compiler": "gcc 13.3 -O0 -g3 -Werror",
+  "core": {
+   "label": "debug-core",
+   "passed": true,
+   "seconds": 1904.0
+  },
+  "python_workflows": 17,
+  "workflows_passed": true,
+  "native_steps": 8,
+  "native_passed": true
+ },
+ "sanitizers": {
+  "compiler": "clang 18.1.3 -O1 -fsanitize=address,undefined -fno-omit-frame-pointer -Werror (runtime from tmp/clang-runtime)",
+  "ASAN_OPTIONS": "detect_stack_use_after_return=1",
+  "UBSAN_OPTIONS": "halt_on_error=1:print_stacktrace=1",
+  "suppressions": "none",
+  "diagnostics": 0,
+  "core": {
+   "label": "sanitize-core",
+   "passed": true,
+   "seconds": 1404.7
+  },
+  "python_workflows": 17,
+  "workflows_passed": true,
+  "native_steps": 8,
+  "native_passed": true,
+  "gcc_asan_ubsan_note": "test_cfd3 (release 1.7 s): gcc UBSan only 5.7 s, gcc ASan only 85 s, both >240 s (stopped; Phase 19 >45 min); clang combined runs the core in ~23 min"
+ },
+ "static_checks_and_generators": {
+  "passed": true,
+  "steps": [
+   "check_portability",
+   "verify_vendor",
+   "generate_shaders",
+   "generate_thermal_records",
+   "generate_structural_records",
+   "generate_fluid_records",
+   "generate_thermal_fem_records",
+   "generate_verification_records"
+  ]
+ },
+ "cuda": {
+  "steps": 35,
+  "passed": true,
+  "seconds": 1578,
+  "longest": [
+   [
+    "racecheck-sst_cuda",
+    758
+   ],
+   [
+    "racecheck-compute_domains",
+    317
+   ],
+   [
+    "cfd_validation",
+    254
+   ],
+   [
+    "t10",
+    119
+   ]
+  ]
+ },
+ "cuda_free": {
+  "build": "make CUDA=0 NVCC=/nonexistent BUILD=build/nocuda",
+  "labctl_links": [
+   "libm",
+   "libc"
+  ],
+  "c_suites_passed": [
+   "test_open_section",
+   "test_mode_tracking",
+   "test_verification",
+   "test_shell_verification",
+   "test_reduced_structural"
+  ],
+  "workflows_passed": [
+   "agent_protocol",
+   "agent_schema",
+   "structural_agent",
+   "verification_agent",
+   "compute_agent",
+   "autodesign",
+   "reduced_agent",
+   "fidelity_agent",
+   "open_section_agent"
+  ]
+ },
+ "canonical": {
+  "beam_modal_Hz": 16.34637121,
+  "beam_modal_analytic_Hz": 16.35979861,
+  "beam_modal_relative_error": 0.000820755,
+  "euler_boundary_errors": [
+   0.000256305,
+   6.41333e-05
+  ],
+  "shell_plate_pressure_grid16_error": 0.000745505,
+  "shell_plate_modal_grid16_error": 0.00394348,
+  "shell_plate_buckling_grid16_error": 0.00467061
+ }
+}

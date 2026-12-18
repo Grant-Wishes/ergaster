@@ -1,0 +1,7 @@
+# Re=100 lid-driven cavity: synthetic SI medium rho=1 mu=.01 L=1 U=1.
+begin
+fluid.medium 0 1 1 0.01 1 0.01 300 "Cavity reference" "Synthetic Ghia Re100 comparison medium"
+fluid.study 0 1 0 1 32 32 4000 0 0 0 1 1 1 0.01 1e-9 300 0 0 0 0 "Re100 cavity" 0 0 0 0 0 0.001 1 0.9 1e-12 1e-10 1 1e-6 2 1.4 287.05 101325 0.4
+fluid.bc 0 2 0 3 0 0 1 0 0 300 0 0 0
+commit
+save build/cfd-cavity.lab

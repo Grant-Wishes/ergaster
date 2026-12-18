@@ -1,0 +1,11 @@
+# the thermal view inside Study and Result (L7, L15)
+wait 10
+theme light
+click "Study"
+click "Thermal"
+wait 4
+shot t01-thermal-study
+click "Result"
+wait 4
+shot t02-thermal-result
+quit

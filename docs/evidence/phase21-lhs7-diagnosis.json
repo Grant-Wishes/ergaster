@@ -1,0 +1,164 @@
+{
+ "candidate": "channel lhs7",
+ "design_mm": {
+  "bf": 32.543868980558145,
+  "H": 55.755088600268074,
+  "tw": 5.938207669049872,
+  "tf": 3.6980006977284594
+ },
+ "backend": "CUDA (GB10), idle machine",
+ "cases": {
+  "lateral": [
+   {
+    "size_mm": 10,
+    "modes": 6,
+    "wall_s": 4.6,
+    "dofs": 2028,
+    "iterations": 12209,
+    "factors": [
+     69.943,
+     127.828,
+     132.847
+    ]
+   },
+   {
+    "size_mm": 5,
+    "modes": 6,
+    "wall_s": 18.7,
+    "dofs": 7344,
+    "iterations": 20928,
+    "factors": [
+     66.779
+    ]
+   },
+   {
+    "size_mm": 2.5,
+    "modes": 6,
+    "wall_s": 80.6,
+    "dofs": 27876,
+    "iterations": 25272,
+    "factors": [
+     65.508
+    ]
+   },
+   {
+    "size_mm": 1.25,
+    "modes": 4,
+    "wall_s": 419.2,
+    "dofs": 109746,
+    "iterations": 35627,
+    "factors": [
+     68.779
+    ]
+   },
+   {
+    "size_mm": 1.25,
+    "modes": 8,
+    "wall_s": 420.9,
+    "dofs": 109746,
+    "iterations": 35627,
+    "factors": [
+     68.779
+    ]
+   }
+  ],
+  "vertical": [
+   {
+    "size_mm": 10,
+    "modes": 6,
+    "wall_s": 1.5,
+    "dofs": 2028,
+    "iterations": 3914,
+    "factors": [
+     71.621,
+     101.948,
+     105.721,
+     138.153,
+     145.667,
+     173.487
+    ]
+   },
+   {
+    "size_mm": 5,
+    "modes": 6,
+    "wall_s": 6.5,
+    "dofs": 7344,
+    "iterations": 6989,
+    "factors": [
+     69.609,
+     96.562,
+     99.627,
+     126.585,
+     132.312,
+     162.088
+    ]
+   },
+   {
+    "size_mm": 2.5,
+    "modes": 6,
+    "wall_s": 38.6,
+    "dofs": 27876,
+    "iterations": 12021,
+    "factors": [
+     70.034,
+     95.996,
+     98.873,
+     124.72,
+     129.978,
+     158.318
+    ]
+   },
+   {
+    "size_mm": 1.25,
+    "modes": 4,
+    "wall_s": 217.4,
+    "dofs": 109746,
+    "iterations": 21838,
+    "factors": [
+     69.797,
+     95.62,
+     98.46,
+     123.997
+    ]
+   },
+   {
+    "size_mm": 1.25,
+    "modes": 8,
+    "wall_s": 298.3,
+    "dofs": 109746,
+    "iterations": 28517,
+    "factors": [
+     69.797,
+     95.62,
+     98.46,
+     123.997,
+     129.161,
+     156.988,
+     161.208,
+     172.7
+    ]
+   }
+  ]
+ },
+ "lateral_ladder_total_s": 944.0,
+ "reading": {
+  "finest_level_s": 419.2,
+  "cluster_resolve_s": 420.9,
+  "share_finest_plus_resolve": 0.889936440677966,
+  "resolve_returns_same_single_mode": true,
+  "modes_returned": [
+   3,
+   1,
+   1,
+   1,
+   1
+  ],
+  "vertical_modes_returned": [
+   6,
+   6,
+   6,
+   4,
+   8
+  ]
+ }
+}

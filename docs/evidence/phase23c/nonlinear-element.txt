@@ -1,0 +1,13 @@
+deformed-state superposed rigid motion energy error 5.10702591328e-14
+large rotated state tangent error 2.16433612933e-09
+rotation reaction virtual work relative 2.03524375131e-09
+objectivity angle 0 local 0 energy 0 stress 0
+objectivity angle 1.57079633 local 4.97899625051e-17 energy 3.17825687983e-27 stress 1.20390609441e-24
+objectivity angle 2.4 local 1.63182408939e-16 energy 6.25530425389e-26 stress 1.43417348665e-08
+objectivity angle 2.4 local 1.68177700377e-16 energy 6.14791710454e-25 stress 6.95616122828e-08
+zero-state tangent/linear 1.62560110909e-16
+tangent state 0 relative 6.95188248897e-15 energy gradient 1.93489498367e-08
+tangent state 1 relative 1.46529683406e-11 energy gradient 1.80768078799e-12
+tangent state 2 relative 3.39264968906e-11 energy gradient 2.78953990436e-11
+tangent state 3 relative 4.27092527038e-11 energy gradient 1.37555566132e-11
+nonlinear shell element objectivity, linear limit, tangent, energy and distortion: PASS

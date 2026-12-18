@@ -1,0 +1,2302 @@
+{
+  "baseline": "09af32c4961e6326b0c9f76ae52fc97a5429ac69",
+  "scope": "bounded Phase18 acceptance; not a full campaign",
+  "campaign": {
+    "compute": "auto",
+    "heavy_solve_slots": 1,
+    "scope": "bounded acceptance; beam guides search, explicit shell/buckling/T10 gates certify",
+    "wall_seconds": 843.2545379517833,
+    "evaluated": 24,
+    "solver_failures": 0,
+    "timeouts": 1,
+    "verified": 0,
+    "buckling_rejections": 0,
+    "best_verified_mass_kg": null,
+    "candidates_per_minute": 1.7076694345430705,
+    "recovery_seconds": 0.05314270791132003,
+    "isolation_failure_recovered": 5,
+    "additional_baseline_gate_seconds": 75.70344561594538,
+    "initial_wall_seconds": 767.5510923358379
+  },
+  "candidates": [
+    {
+      "family": "box",
+      "index": 0,
+      "design": {
+        "W": 40,
+        "H": 30,
+        "tw": 3,
+        "tf": 3
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.25919999999999993,
+        "disp_z_m": 0.0015652662402929353,
+        "disp_y_m": 0.0009755902608619456,
+        "vm_z_Pa": 73772426.81775324,
+        "vm_y_Pa": 61431098.87949558,
+        "f1_modal_Hz": 497.7365678816664,
+        "seconds": 0.0038160299882292747,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      },
+      "shell": {
+        "mass_kg": 0.2592000000000009,
+        "disp_z_m": 0.0015806984787100637,
+        "disp_y_m": 0.000983207173856544,
+        "vm_z_Pa": 73534106.82074553,
+        "vm_y_Pa": 60181130.34625974,
+        "f1_modal_Hz": 503.47818023742985,
+        "seconds": 0.22772266098763794,
+        "dofs": 2184,
+        "nodes": 364,
+        "elements": 350,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.01,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      },
+      "shell_refined": {
+        "mass_kg": 0.2591999999999998,
+        "disp_z_m": 0.001603579037357657,
+        "disp_y_m": 0.0009995330511721819,
+        "vm_z_Pa": 83360560.46597265,
+        "vm_y_Pa": 67664737.16133039,
+        "seconds": 0.19718558993190527,
+        "dofs": 8568,
+        "nodes": 1428,
+        "elements": 1400,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.005,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      },
+      "certification": {
+        "verified": false,
+        "outcome": "UNVERIFIED",
+        "reason": "BUCKLING_UNVERIFIED",
+        "bounds": {
+          "displacement": 0.0016235744519298998,
+          "von_mises": null,
+          "von_mises_lateral": null,
+          "frequency": 498.200615730834,
+          "buckling": null,
+          "buckling_lateral": null
+        },
+        "verdict": {
+          "shell_displacement": true,
+          "shell_stress": false,
+          "modal": true,
+          "buckling": false,
+          "t10": false
+        }
+      },
+      "refinement": {
+        "displacement": {
+          "criterion_met": true,
+          "levels": [
+            {
+              "value": 0.0015806984787100637,
+              "converged": true,
+              "residual": 4.885951677726386e-09
+            },
+            {
+              "value": 0.001603579037357657,
+              "converged": true,
+              "residual": 3.01643132514452e-09
+            },
+            {
+              "value": 0.0016102441755484046,
+              "converged": true,
+              "residual": 4.16806887607691e-09
+            }
+          ]
+        },
+        "von_mises": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 73534106.82074553,
+              "converged": true,
+              "residual": 4.885951677726386e-09
+            },
+            {
+              "value": 83360560.46597265,
+              "converged": true,
+              "residual": 3.01643132514452e-09
+            },
+            {
+              "value": 94963825.38203475,
+              "converged": true,
+              "residual": 4.16806887607691e-09
+            }
+          ]
+        },
+        "von_mises_lateral": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 60181130.34625974,
+              "converged": true,
+              "residual": 5.814573467173325e-09
+            },
+            {
+              "value": 67664737.16133039,
+              "converged": true,
+              "residual": 1.5548076120738177e-09
+            },
+            {
+              "value": 77103724.75486727,
+              "converged": true,
+              "residual": 2.0387280856072024e-09
+            }
+          ]
+        },
+        "frequency": {
+          "criterion_met": true,
+          "levels": [
+            {
+              "value": 503.47818023742985,
+              "converged": true,
+              "residual": 3.6483607548071294e-09
+            },
+            {
+              "value": 500.5437318577043,
+              "converged": true,
+              "residual": 4.823832257499994e-09
+            },
+            {
+              "value": 499.76269314874753,
+              "converged": true,
+              "residual": 8.89601137178276e-09
+            }
+          ]
+        },
+        "buckling": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 46.11068178406353,
+              "converged": true,
+              "residual": 9.36087472014332e-07
+            },
+            {
+              "value": 39.60882868894415,
+              "converged": true,
+              "residual": 9.31580337474052e-07
+            },
+            {
+              "value": 38.12298820662612,
+              "converged": true,
+              "residual": 5.796584901009471e-07
+            }
+          ]
+        },
+        "buckling_lateral": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 95.38525344801832,
+              "converged": true,
+              "residual": 8.566426952810146e-07
+            },
+            {
+              "value": 75.64957695954837,
+              "converged": true,
+              "residual": 6.528587182782338e-07
+            },
+            {
+              "value": 71.45550080227127,
+              "converged": true,
+              "residual": 8.364019861754267e-07
+            }
+          ]
+        }
+      }
+    },
+    {
+      "family": "box",
+      "index": 1,
+      "design": {
+        "W": 51.8963,
+        "H": 59.7784,
+        "tw": 1.41402,
+        "tf": 1.6367
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.22253113031849991,
+        "disp_z_m": 0.00047793319555285515,
+        "disp_y_m": 0.0006073868412125859,
+        "vm_z_Pa": 40147553.61329194,
+        "vm_y_Pa": 46348193.492836766,
+        "f1_modal_Hz": 842.4838578408354,
+        "seconds": 0.0049406219040974975,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      },
+      "shell": {
+        "mass_kg": 0.22253113031849875,
+        "disp_z_m": 0.0009600690230158973,
+        "disp_y_m": 0.0013672251990623219,
+        "vm_z_Pa": 102057953.63901496,
+        "vm_y_Pa": 122872558.4341178,
+        "f1_modal_Hz": 813.2443643917745,
+        "seconds": 0.4861185699701309,
+        "dofs": 3744,
+        "nodes": 624,
+        "elements": 600,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.01,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      },
+      "shell_refined": {
+        "mass_kg": 0.22253113031850139,
+        "disp_z_m": 0.000959235998189486,
+        "disp_y_m": 0.0014489598628105661,
+        "vm_z_Pa": 136116459.6886307,
+        "vm_y_Pa": 177843615.2054217,
+        "seconds": 0.30934018502011895,
+        "dofs": 14076,
+        "nodes": 2346,
+        "elements": 2300,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.005,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      }
+    },
+    {
+      "family": "box",
+      "index": 2,
+      "design": {
+        "W": 25,
+        "H": 51.4,
+        "tw": 1.4,
+        "tf": 1.4
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.13910399999999998,
+        "disp_z_m": 0.0011549714714468192,
+        "disp_y_m": 0.003502838074310945,
+        "vm_z_Pa": 91075249.62112436,
+        "vm_y_Pa": 138177496.27647725,
+        "f1_modal_Hz": 454.99860255074327,
+        "seconds": 0.006159131997264922,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      },
+      "shell": {
+        "mass_kg": 0.139104,
+        "disp_z_m": 0.0012278062783482935,
+        "disp_y_m": 0.004127128051228251,
+        "vm_z_Pa": 87609126.77451819,
+        "vm_y_Pa": 155962545.7379613,
+        "f1_modal_Hz": 452.5731310718927,
+        "seconds": 0.32370659394655377,
+        "dofs": 2496,
+        "nodes": 416,
+        "elements": 400,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.01,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      },
+      "shell_refined": {
+        "mass_kg": 0.139103999999997,
+        "disp_z_m": 0.0012579245657559231,
+        "disp_y_m": 0.004318413051240028,
+        "vm_z_Pa": 97564551.4232569,
+        "vm_y_Pa": 233431083.4045303,
+        "seconds": 0.18465079693123698,
+        "dofs": 9180,
+        "nodes": 1530,
+        "elements": 1500,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.005,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      },
+      "certification": {
+        "verified": false,
+        "outcome": "UNVERIFIED",
+        "reason": "BUCKLING_UNVERIFIED",
+        "bounds": {
+          "displacement": 0.0013097903866350355,
+          "von_mises": null,
+          "von_mises_lateral": null,
+          "frequency": 447.2530410549018,
+          "buckling": null,
+          "buckling_lateral": null
+        },
+        "verdict": {
+          "shell_displacement": true,
+          "shell_stress": false,
+          "modal": true,
+          "buckling": false,
+          "t10": false
+        }
+      },
+      "refinement": {
+        "displacement": {
+          "criterion_met": true,
+          "levels": [
+            {
+              "value": 0.0012278062783482935,
+              "converged": true,
+              "residual": 3.608951512446617e-09
+            },
+            {
+              "value": 0.0012579245657559231,
+              "converged": true,
+              "residual": 4.833858035457415e-09
+            },
+            {
+              "value": 0.0012752131727156273,
+              "converged": true,
+              "residual": 8.531827152328338e-09
+            }
+          ]
+        },
+        "von_mises": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 87609126.77451819,
+              "converged": true,
+              "residual": 3.608951512446617e-09
+            },
+            {
+              "value": 97564551.4232569,
+              "converged": true,
+              "residual": 4.833858035457415e-09
+            },
+            {
+              "value": 114839441.46858121,
+              "converged": true,
+              "residual": 8.531827152328338e-09
+            }
+          ]
+        },
+        "von_mises_lateral": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 155962545.7379613,
+              "converged": true,
+              "residual": 2.7375070079255176e-09
+            },
+            {
+              "value": 233431083.4045303,
+              "converged": true,
+              "residual": 4.665877213044015e-09
+            },
+            {
+              "value": 301433437.9525281,
+              "converged": true,
+              "residual": 8.862931366968383e-09
+            }
+          ]
+        },
+        "frequency": {
+          "criterion_met": true,
+          "levels": [
+            {
+              "value": 452.5731310718927,
+              "converged": true,
+              "residual": 7.927164922347715e-09
+            },
+            {
+              "value": 449.75490550457425,
+              "converged": true,
+              "residual": 8.156222460002618e-09
+            },
+            {
+              "value": 448.9209506880168,
+              "converged": true,
+              "residual": 9.118110684896974e-09
+            }
+          ]
+        },
+        "buckling": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 18.766377868679402,
+              "converged": true,
+              "residual": 9.717916249319875e-07
+            },
+            {
+              "value": 15.254462765656143,
+              "converged": true,
+              "residual": 7.024648151689337e-07
+            },
+            {
+              "value": 14.273528795807986,
+              "converged": true,
+              "residual": 8.874024100003088e-07
+            }
+          ]
+        },
+        "buckling_lateral": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 3.266782703036177,
+              "converged": true,
+              "residual": 8.075367501033027e-07
+            },
+            {
+              "value": 2.9359834792010906,
+              "converged": true,
+              "residual": 8.326507743443972e-07
+            },
+            {
+              "value": 2.856691563334402,
+              "converged": true,
+              "residual": 7.995331224902253e-07
+            }
+          ]
+        }
+      }
+    },
+    {
+      "family": "box",
+      "index": 3,
+      "design": {
+        "W": 43.33823881267,
+        "H": 59.49616792395264,
+        "tw": 3.3421093618130575,
+        "tf": 1.5377978307266884
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.34453260282510006,
+        "disp_z_m": 0.0003867100355975105,
+        "disp_y_m": 0.0005255329116002364,
+        "vm_z_Pa": 35079433.121053696,
+        "vm_y_Pa": 31489399.46788744,
+        "f1_modal_Hz": 720.0856538537736,
+        "seconds": 0.004797252011485398,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    },
+    {
+      "family": "box",
+      "index": 4,
+      "design": {
+        "W": 46.79175841665008,
+        "H": 40.58999990390383,
+        "tw": 2.7392824517490384,
+        "tf": 3.6582267134439457
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.3541329573730199,
+        "disp_z_m": 0.000627012072294846,
+        "disp_y_m": 0.0005336118754800139,
+        "vm_z_Pa": 37881399.12760098,
+        "vm_y_Pa": 38730441.856967755,
+        "f1_modal_Hz": 661.9562179097818,
+        "seconds": 0.008232421008870006,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    },
+    {
+      "family": "box",
+      "index": 5,
+      "design": {
+        "W": 39.95806135619246,
+        "H": 37.610529537306,
+        "tw": 1.504972140650951,
+        "tf": 2.6508051263885877
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.20863605536271004,
+        "disp_z_m": 0.0011485542153050253,
+        "disp_y_m": 0.0012311929792521894,
+        "vm_z_Pa": 64128368.73274676,
+        "vm_y_Pa": 77856314.18368766,
+        "f1_modal_Hz": 625.1695222451149,
+        "seconds": 0.009005879051983356,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    },
+    {
+      "family": "box",
+      "index": 6,
+      "design": {
+        "W": 31.9761387164287,
+        "H": 48.81222403746747,
+        "tw": 3.8323546089508804,
+        "tf": 2.3213332153714763
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.32872529272320006,
+        "disp_z_m": 0.0005919549506333313,
+        "disp_y_m": 0.0010202454066773916,
+        "vm_z_Pa": 45088127.21080692,
+        "vm_y_Pa": 49899243.59275463,
+        "f1_modal_Hz": 543.3873369997715,
+        "seconds": 0.008122500963509083,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    },
+    {
+      "family": "box",
+      "index": 7,
+      "design": {
+        "W": 35.919090160592575,
+        "H": 50.87166040636396,
+        "tw": 2.374090119251404,
+        "tf": 3.171082380411823
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.2964862915829098,
+        "disp_z_m": 0.000512971808664591,
+        "disp_y_m": 0.0009486089140470784,
+        "vm_z_Pa": 38606531.772071674,
+        "vm_y_Pa": 53405392.13971583,
+        "f1_modal_Hz": 596.3779451435272,
+        "seconds": 0.007761557004414499,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    },
+    {
+      "family": "ibeam",
+      "index": 0,
+      "design": {
+        "bf": 40,
+        "H": 40,
+        "tw": 3,
+        "tf": 3
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.23084999999999997,
+        "disp_z_m": 0.0009325528885806967,
+        "disp_y_m": 0.0024014093553216165,
+        "vm_z_Pa": 54261715.10429123,
+        "vm_y_Pa": 155877355.69653973,
+        "f1_modal_Hz": 281.9822626318727,
+        "seconds": 0.0036366800777614117,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      },
+      "shell": {
+        "mass_kg": 0.23692500000000125,
+        "disp_z_m": 0.0009831540371598654,
+        "disp_y_m": 0.0023721646096071763,
+        "vm_z_Pa": 52758782.66779075,
+        "vm_y_Pa": 106938877.25896053,
+        "f1_modal_Hz": 432.71817148490703,
+        "seconds": 0.14740294695366174,
+        "dofs": 2028,
+        "nodes": 338,
+        "elements": 300,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.01,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      },
+      "shell_refined": {
+        "mass_kg": 0.23692499999999808,
+        "disp_z_m": 0.0009748195571222494,
+        "disp_y_m": 0.0024388007676433223,
+        "vm_z_Pa": 69902557.31369361,
+        "vm_y_Pa": 132698867.11329624,
+        "seconds": 0.15206034691073,
+        "dofs": 7650,
+        "nodes": 1275,
+        "elements": 1200,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.005,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      },
+      "solid": {
+        "mass_kg": 0.23084999999999528,
+        "disp_z_m": 0.0010025090968292245,
+        "disp_y_m": 0.002386346794368652,
+        "vm_z_Pa": 58415765.140264995,
+        "vm_y_Pa": 148382149.91033843,
+        "f1_modal_Hz": 434.3663919178475,
+        "seconds": 110.12145283794962,
+        "dofs": 38745,
+        "nodes": 12915,
+        "elements": 8160,
+        "backends": [
+          "CUDA",
+          "CUDA"
+        ],
+        "mesh_size_m": 0.015,
+        "model_warning": ""
+      },
+      "certification": {
+        "verified": false,
+        "outcome": "UNVERIFIED",
+        "reason": "BUCKLING_UNVERIFIED",
+        "bounds": {
+          "displacement": 0.0009793612566137157,
+          "von_mises": null,
+          "von_mises_lateral": null,
+          "frequency": 422.97302597020774,
+          "buckling": null,
+          "buckling_lateral": null
+        },
+        "verdict": {
+          "shell_displacement": true,
+          "shell_stress": false,
+          "modal": true,
+          "buckling": false,
+          "t10": false
+        }
+      },
+      "refinement": {
+        "displacement": {
+          "criterion_met": true,
+          "levels": [
+            {
+              "value": 0.0009831540371598654,
+              "converged": true,
+              "residual": 1.5453800251384017e-09
+            },
+            {
+              "value": 0.0009748195571222494,
+              "converged": true,
+              "residual": 9.141191188550909e-09
+            },
+            {
+              "value": 0.000970277857630783,
+              "converged": true,
+              "residual": 6.976095736623341e-09
+            }
+          ]
+        },
+        "von_mises": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 52758782.66779075,
+              "converged": true,
+              "residual": 1.5453800251384017e-09
+            },
+            {
+              "value": 69902557.31369361,
+              "converged": true,
+              "residual": 9.141191188550909e-09
+            },
+            {
+              "value": 88472809.68073249,
+              "converged": true,
+              "residual": 6.976095736623341e-09
+            }
+          ]
+        },
+        "von_mises_lateral": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 106938877.25896053,
+              "converged": true,
+              "residual": 1.8484860348443359e-09
+            },
+            {
+              "value": 132698867.11329624,
+              "converged": true,
+              "residual": 3.0067501481660614e-09
+            },
+            {
+              "value": 154402779.8990174,
+              "converged": true,
+              "residual": 3.2863910334278845e-09
+            }
+          ]
+        },
+        "frequency": {
+          "criterion_met": true,
+          "levels": [
+            {
+              "value": 432.71817148490703,
+              "converged": true,
+              "residual": 3.233443909350618e-08
+            },
+            {
+              "value": 427.3088474107876,
+              "converged": true,
+              "residual": 4.791781157892275e-08
+            },
+            {
+              "value": 425.863573597261,
+              "converged": true,
+              "residual": 5.5253768197439573e-08
+            }
+          ]
+        },
+        "buckling": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 32.22107326974819,
+              "converged": true,
+              "residual": 8.01351867046816e-07
+            },
+            {
+              "value": 30.798812962495965,
+              "converged": true,
+              "residual": 9.832402747868444e-07
+            },
+            {
+              "value": 30.219950687406325,
+              "converged": true,
+              "residual": 6.254944873285943e-07
+            }
+          ]
+        },
+        "buckling_lateral": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 15.589015576754877,
+              "converged": true,
+              "residual": 5.478310619299812e-07
+            },
+            {
+              "value": 14.989175414121048,
+              "converged": true,
+              "residual": 8.379876356966237e-07
+            },
+            {
+              "value": 14.722173964792963,
+              "converged": true,
+              "residual": 7.475605389588066e-07
+            }
+          ]
+        }
+      }
+    },
+    {
+      "family": "ibeam",
+      "index": 1,
+      "design": {
+        "bf": 49.86260813239463,
+        "H": 46.56213119094461,
+        "tw": 2.876681014314321,
+        "tf": 2.7252181491678087
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.26327578475214003,
+        "disp_z_m": 0.0006099215449348133,
+        "disp_y_m": 0.0013811399221195435,
+        "vm_z_Pa": 39488795.46743031,
+        "vm_y_Pa": 110530283.95418122,
+        "f1_modal_Hz": 217.24819703999438,
+        "seconds": 0.015511256991885602,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      },
+      "shell": {
+        "mass_kg": 0.26856750521411843,
+        "disp_z_m": 0.0007720474100254567,
+        "disp_y_m": 0.0014300261863788395,
+        "vm_z_Pa": 75628884.80261995,
+        "vm_y_Pa": 85882615.33532864,
+        "f1_modal_Hz": 529.4065287448886,
+        "seconds": 0.28608818002976477,
+        "dofs": 2808,
+        "nodes": 468,
+        "elements": 425,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.01,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      },
+      "shell_refined": {
+        "mass_kg": 0.2685675052141201,
+        "disp_z_m": 0.0007548027109640759,
+        "disp_y_m": 0.0014668480044862564,
+        "vm_z_Pa": 94279703.40952267,
+        "vm_y_Pa": 99061172.73755114,
+        "seconds": 0.18597196601331234,
+        "dofs": 9180,
+        "nodes": 1530,
+        "elements": 1450,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.005,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      }
+    },
+    {
+      "family": "ibeam",
+      "index": 2,
+      "design": {
+        "bf": 43.22339359125994,
+        "H": 55.48152034212265,
+        "tw": 3.7104493415852384,
+        "tf": 3.814566786989065
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.3424350323506499,
+        "disp_z_m": 0.00036190467955018904,
+        "disp_y_m": 0.001499536156228589,
+        "vm_z_Pa": 27266285.816243235,
+        "vm_y_Pa": 104823349.91864744,
+        "f1_modal_Hz": 275.64749800161144,
+        "seconds": 0.004390311078168452,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      },
+      "shell": {
+        "mass_kg": 0.35198882794878755,
+        "disp_z_m": 0.00039245159793335717,
+        "disp_y_m": 0.0015216692524253359,
+        "vm_z_Pa": 34943170.58970446,
+        "vm_y_Pa": 81194232.42508945,
+        "f1_modal_Hz": 446.35297169023124,
+        "seconds": 0.26527465402614325,
+        "dofs": 2964,
+        "nodes": 494,
+        "elements": 450,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.01,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      },
+      "shell_refined": {
+        "mass_kg": 0.35198882794879127,
+        "disp_z_m": 0.00038831881867538,
+        "disp_y_m": 0.0015575961008414308,
+        "vm_z_Pa": 43627646.786771506,
+        "vm_y_Pa": 93653784.88606788,
+        "seconds": 0.20685426995623857,
+        "dofs": 9792,
+        "nodes": 1632,
+        "elements": 1550,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.005,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      }
+    },
+    {
+      "family": "ibeam",
+      "index": 3,
+      "design": {
+        "bf": 44.80849754554401,
+        "H": 58.48408277300164,
+        "tw": 1.670067298258428,
+        "tf": 1.9556694288107201
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.17982108518616005,
+        "disp_z_m": 0.000590876258206971,
+        "disp_y_m": 0.002638222716239422,
+        "vm_z_Pa": 44936468.42566619,
+        "vm_y_Pa": 190867181.4500613,
+        "f1_modal_Hz": 124.29653859683368,
+        "seconds": 0.0037247580476105213,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    },
+    {
+      "family": "ibeam",
+      "index": 4,
+      "design": {
+        "bf": 36.558493044936895,
+        "H": 39.29239107589939,
+        "tw": 3.085504708225579,
+        "tf": 1.6949466682341385
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.15842710545750002,
+        "disp_z_m": 0.0014589736236246917,
+        "disp_y_m": 0.005527356125926974,
+        "vm_z_Pa": 88139639.09364764,
+        "vm_y_Pa": 328981257.6464815,
+        "f1_modal_Hz": 255.00386447118015,
+        "seconds": 0.0032026449916884303,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    },
+    {
+      "family": "ibeam",
+      "index": 5,
+      "design": {
+        "bf": 41.105286122742086,
+        "H": 51.705732204332975,
+        "tw": 2.3632860940379112,
+        "tf": 2.437505350173243
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.20996795520665998,
+        "disp_z_m": 0.0006363312138174803,
+        "disp_y_m": 0.0027280683041686635,
+        "vm_z_Pa": 45538061.23062151,
+        "vm_y_Pa": 181772038.13356608,
+        "f1_modal_Hz": 184.67123249407166,
+        "seconds": 0.003771957941353321,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    },
+    {
+      "family": "ibeam",
+      "index": 6,
+      "design": {
+        "bf": 30.56033699116113,
+        "H": 45.261607961891514,
+        "tw": 3.4527875743887106,
+        "tf": 3.3276581744400286
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.22726436848911008,
+        "disp_z_m": 0.0007978167619616752,
+        "disp_y_m": 0.004785879700264531,
+        "vm_z_Pa": 53295894.63962311,
+        "vm_y_Pa": 239325416.691284,
+        "f1_modal_Hz": 308.0404793367657,
+        "seconds": 0.003164276946336031,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    },
+    {
+      "family": "ibeam",
+      "index": 7,
+      "design": {
+        "bf": 35.42638167083008,
+        "H": 37.98495150287411,
+        "tw": 2.0780536050252563,
+        "tf": 3.126120778901492
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.19401971651145,
+        "disp_z_m": 0.0012093903450286763,
+        "disp_y_m": 0.003307353718295109,
+        "vm_z_Pa": 65042266.82269798,
+        "vm_y_Pa": 190966382.68690392,
+        "f1_modal_Hz": 285.8566241117602,
+        "seconds": 0.0034255889477208257,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    },
+    {
+      "family": "channel",
+      "index": 0,
+      "design": {
+        "bf": 30,
+        "H": 40,
+        "tw": 3,
+        "tf": 3
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.19035,
+        "disp_z_m": 0.0011681184610811775,
+        "disp_y_m": 0.003031104500628249,
+        "vm_z_Pa": 69865578.62672317,
+        "vm_y_Pa": 195374485.53476873,
+        "f1_modal_Hz": 289.75393308867325,
+        "seconds": 0.007643177057616413,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      },
+      "shell": {
+        "mass_kg": 0.19035000000000105,
+        "disp_z_m": 0.00623506705987376,
+        "disp_y_m": 0.003034125013764531,
+        "vm_z_Pa": 136226438.33417627,
+        "vm_y_Pa": 137205198.52789125,
+        "f1_modal_Hz": 327.1049280580754,
+        "seconds": 0.19526533700991422,
+        "dofs": 1716,
+        "nodes": 286,
+        "elements": 250,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.01,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      },
+      "shell_refined": {
+        "mass_kg": 0.1903499999999987,
+        "disp_z_m": 0.006176449868872459,
+        "disp_y_m": 0.0031115201252267643,
+        "vm_z_Pa": 164886343.484524,
+        "vm_y_Pa": 170348056.6791603,
+        "seconds": 0.12855673802550882,
+        "dofs": 6426,
+        "nodes": 1071,
+        "elements": 1000,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.005,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      },
+      "solid": {
+        "mass_kg": 0.19035000000000044,
+        "disp_z_m": 0.0060748985159086,
+        "disp_y_m": 0.0030316867149128243,
+        "vm_z_Pa": 162131515.13275668,
+        "vm_y_Pa": 184922419.6163469,
+        "f1_modal_Hz": 334.68876752883205,
+        "seconds": 51.78602056601085,
+        "dofs": 23625,
+        "nodes": 7875,
+        "elements": 4896,
+        "backends": [
+          "CUDA",
+          "CUDA"
+        ],
+        "mesh_size_m": 0.015,
+        "model_warning": ""
+      },
+      "certification": {
+        "verified": false,
+        "outcome": "UNVERIFIED",
+        "reason": "BUCKLING_UNVERIFIED",
+        "bounds": {
+          "displacement": 0.006220307247402985,
+          "von_mises": null,
+          "von_mises_lateral": null,
+          "frequency": 317.0125651651532,
+          "buckling": null,
+          "buckling_lateral": null
+        },
+        "verdict": {
+          "shell_displacement": false,
+          "shell_stress": false,
+          "modal": false,
+          "buckling": false,
+          "t10": false
+        }
+      },
+      "refinement": {
+        "displacement": {
+          "criterion_met": true,
+          "levels": [
+            {
+              "value": 0.00623506705987376,
+              "converged": true,
+              "residual": 1.462930033503235e-09
+            },
+            {
+              "value": 0.006176449868872459,
+              "converged": true,
+              "residual": 7.760302531912613e-09
+            },
+            {
+              "value": 0.006191068995049301,
+              "converged": true,
+              "residual": 6.05320320085934e-09
+            }
+          ]
+        },
+        "von_mises": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 136226438.33417627,
+              "converged": true,
+              "residual": 1.462930033503235e-09
+            },
+            {
+              "value": 164886343.484524,
+              "converged": true,
+              "residual": 7.760302531912613e-09
+            },
+            {
+              "value": 193167754.71657014,
+              "converged": true,
+              "residual": 6.05320320085934e-09
+            }
+          ]
+        },
+        "von_mises_lateral": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 137205198.52789125,
+              "converged": true,
+              "residual": 5.338896832041528e-09
+            },
+            {
+              "value": 170348056.6791603,
+              "converged": true,
+              "residual": 2.13707765888315e-09
+            },
+            {
+              "value": 198672233.51242384,
+              "converged": true,
+              "residual": 2.0631183566187036e-09
+            }
+          ]
+        },
+        "frequency": {
+          "criterion_met": true,
+          "levels": [
+            {
+              "value": 327.1049280580754,
+              "converged": true,
+              "residual": 8.03973103383993e-09
+            },
+            {
+              "value": 322.6777960827614,
+              "converged": true,
+              "residual": 6.854989150591283e-09
+            },
+            {
+              "value": 320.789385776892,
+              "converged": true,
+              "residual": 9.498742783238548e-09
+            }
+          ]
+        },
+        "buckling": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 27.94857221275546,
+              "converged": true,
+              "residual": 7.586520243520637e-07
+            },
+            {
+              "value": 26.979280293882503,
+              "converged": true,
+              "residual": 7.393583823799953e-07
+            },
+            {
+              "value": 26.684894276604407,
+              "converged": true,
+              "residual": 7.712516724998806e-07
+            }
+          ]
+        },
+        "buckling_lateral": {
+          "criterion_met": false,
+          "levels": [
+            {
+              "value": 28.809952961715975,
+              "converged": true,
+              "residual": 9.991250076431192e-07
+            },
+            {
+              "value": 30.78614026697232,
+              "converged": true,
+              "residual": 9.392754856742319e-07
+            },
+            {
+              "value": 30.123976973284837,
+              "converged": true,
+              "residual": 9.2977622853027e-07
+            }
+          ]
+        }
+      }
+    },
+    {
+      "family": "channel",
+      "index": 1,
+      "design": {
+        "bf": 49.86260813239463,
+        "H": 46.56213119094461,
+        "tw": 2.876681014314321,
+        "tf": 2.7252181491678087
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.26327578475214003,
+        "disp_z_m": 0.0006099215449348133,
+        "disp_y_m": 0.0007835195779178036,
+        "vm_z_Pa": 39488795.46743031,
+        "vm_y_Pa": 78664655.01037887,
+        "f1_modal_Hz": 196.43087471084678,
+        "seconds": 0.011332125053741038,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      },
+      "shell": {
+        "mass_kg": 0.26327578475213936,
+        "disp_z_m": 0.005957813989744215,
+        "disp_y_m": 0.0008795404060351168,
+        "vm_z_Pa": 132484544.32665353,
+        "vm_y_Pa": 64518157.78518577,
+        "f1_modal_Hz": 308.24911336449793,
+        "seconds": 0.40327936597168446,
+        "dofs": 2496,
+        "nodes": 416,
+        "elements": 375,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.01,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      },
+      "shell_refined": {
+        "mass_kg": 0.2632757847521378,
+        "disp_z_m": 0.005959737579365862,
+        "disp_y_m": 0.0008934463648183919,
+        "vm_z_Pa": 150894552.66397095,
+        "vm_y_Pa": 76903615.73208606,
+        "seconds": 0.2013127349782735,
+        "dofs": 9180,
+        "nodes": 1530,
+        "elements": 1450,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.005,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      }
+    },
+    {
+      "family": "channel",
+      "index": 2,
+      "design": {
+        "bf": 43.22339359125994,
+        "H": 55.48152034212265,
+        "tw": 3.7104493415852384,
+        "tf": 3.814566786989065
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.3424350323506499,
+        "disp_z_m": 0.00036190467955018904,
+        "disp_y_m": 0.0008165475112453505,
+        "vm_z_Pa": 27266285.816243235,
+        "vm_y_Pa": 73833031.40617706,
+        "f1_modal_Hz": 257.3488484001127,
+        "seconds": 0.004541893023997545,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      },
+      "shell": {
+        "mass_kg": 0.3424350323506503,
+        "disp_z_m": 0.0026542164898342717,
+        "disp_y_m": 0.0008899951212602904,
+        "vm_z_Pa": 73489760.0338658,
+        "vm_y_Pa": 60935213.66025469,
+        "f1_modal_Hz": 379.97100510409103,
+        "seconds": 0.3470778400078416,
+        "dofs": 2652,
+        "nodes": 442,
+        "elements": 400,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.01,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      },
+      "shell_refined": {
+        "mass_kg": 0.34243503235064854,
+        "disp_z_m": 0.002626932864764563,
+        "disp_y_m": 0.00090548010126717,
+        "vm_z_Pa": 86109847.62319082,
+        "vm_y_Pa": 71068860.15894596,
+        "seconds": 0.1998851289972663,
+        "dofs": 9180,
+        "nodes": 1530,
+        "elements": 1450,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.005,
+        "model_warning": "Shell: local connections and through-thickness stress require solid verification"
+      }
+    },
+    {
+      "family": "channel",
+      "index": 3,
+      "design": {
+        "bf": 44.80849754554401,
+        "H": 58.48408277300164,
+        "tw": 1.670067298258428,
+        "tf": 1.9556694288107201
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.17982108518616005,
+        "disp_z_m": 0.000590876258206971,
+        "disp_y_m": 0.0013846898576883452,
+        "vm_z_Pa": 44936468.42566619,
+        "vm_y_Pa": 130080294.51533689,
+        "f1_modal_Hz": 116.14653782071302,
+        "seconds": 0.004544997005723417,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    },
+    {
+      "family": "channel",
+      "index": 4,
+      "design": {
+        "bf": 36.558493044936895,
+        "H": 39.29239107589939,
+        "tw": 3.085504708225579,
+        "tf": 1.6949466682341385
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.15842710545750002,
+        "disp_z_m": 0.0014589736236246917,
+        "disp_y_m": 0.002586557307686841,
+        "vm_z_Pa": 88139639.09364764,
+        "vm_y_Pa": 216172059.05052537,
+        "f1_modal_Hz": 229.4303506572787,
+        "seconds": 0.0036492040380835533,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    },
+    {
+      "family": "channel",
+      "index": 5,
+      "design": {
+        "bf": 41.105286122742086,
+        "H": 51.705732204332975,
+        "tw": 2.3632860940379112,
+        "tf": 2.437505350173243
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.20996795520665998,
+        "disp_z_m": 0.0006363312138174803,
+        "disp_y_m": 0.0014296265027653214,
+        "vm_z_Pa": 45538061.23062151,
+        "vm_y_Pa": 124702681.32645078,
+        "f1_modal_Hz": 171.67098914457216,
+        "seconds": 0.004077492980286479,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    },
+    {
+      "family": "channel",
+      "index": 6,
+      "design": {
+        "bf": 30.56033699116113,
+        "H": 45.261607961891514,
+        "tw": 3.4527875743887106,
+        "tf": 3.3276581744400286
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.22726436848911008,
+        "disp_z_m": 0.0007978167619616752,
+        "disp_y_m": 0.0025112501267775277,
+        "vm_z_Pa": 53295894.63962311,
+        "vm_y_Pa": 167832088.91132545,
+        "f1_modal_Hz": 300.0618557882859,
+        "seconds": 0.003556804032996297,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    },
+    {
+      "family": "channel",
+      "index": 7,
+      "design": {
+        "bf": 35.42638167083008,
+        "H": 37.98495150287411,
+        "tw": 2.0780536050252563,
+        "tf": 3.126120778901492
+      },
+      "outcome": "UNVERIFIED",
+      "beam": {
+        "mass_kg": 0.19401971651145,
+        "disp_z_m": 0.0012093903450286763,
+        "disp_y_m": 0.002074986848170389,
+        "vm_z_Pa": 65042266.82269798,
+        "vm_y_Pa": 144295536.51040846,
+        "f1_modal_Hz": 266.9256903445118,
+        "seconds": 0.0037103559589013457,
+        "dofs": 66,
+        "nodes": 11,
+        "elements": 10,
+        "backends": [
+          "CPU",
+          "CPU"
+        ],
+        "mesh_size_m": 0.025,
+        "model_warning": "Beam: global response only; local wall buckling and channel warping require shell"
+      }
+    }
+  ],
+  "shell_benchmarks": [
+    {
+      "h": ".005",
+      "backend": "cpu",
+      "repeat": 0,
+      "seconds": 0.46446224593091756,
+      "code": 0,
+      "output": "h 0.005 type 0 backend CPU dofs 11016 elements 1800 total 0.170470517 mesh 0.000162287964 assembly 0.039480843 solve 0.127858724 recovery 0.00227862899 iterations 38 residual 7.55733816e-09 memory 8636904 device_peak 0 displacement 0.000446177068 eigen 0\n"
+    },
+    {
+      "h": ".005",
+      "backend": "cpu",
+      "repeat": 1,
+      "seconds": 0.46744924189988524,
+      "code": 0,
+      "output": "h 0.005 type 0 backend CPU dofs 11016 elements 1800 total 0.171409367 mesh 0.000158337061 assembly 0.039750027 solve 0.128568485 recovery 0.00232416508 iterations 38 residual 7.55733816e-09 memory 8636904 device_peak 0 displacement 0.000446177068 eigen 0\n"
+    },
+    {
+      "h": ".005",
+      "backend": "cpu",
+      "repeat": 2,
+      "seconds": 0.4613445089198649,
+      "code": 0,
+      "output": "h 0.005 type 0 backend CPU dofs 11016 elements 1800 total 0.170462244 mesh 0.000167776016 assembly 0.03955574 solve 0.127632914 recovery 0.00228816492 iterations 38 residual 7.55733816e-09 memory 8636904 device_peak 0 displacement 0.000446177068 eigen 0\n"
+    },
+    {
+      "h": ".005",
+      "backend": "cuda",
+      "repeat": 0,
+      "seconds": 0.4438322039786726,
+      "code": 0,
+      "output": "h 0.005 type 0 backend CUDA dofs 11016 elements 1800 total 0.146552678 mesh 0.000173088047 assembly 0.0392893871 solve 0.103453429 recovery 0.00232322002 iterations 38 residual 7.55748073e-09 memory 8636904 device_peak 7851280 displacement 0.000446177068 eigen 0\n"
+    },
+    {
+      "h": ".005",
+      "backend": "cuda",
+      "repeat": 1,
+      "seconds": 0.4440154990879819,
+      "code": 0,
+      "output": "h 0.005 type 0 backend CUDA dofs 11016 elements 1800 total 0.146795175 mesh 0.000156961032 assembly 0.039785627 solve 0.103243012 recovery 0.00231326895 iterations 38 residual 7.55748073e-09 memory 8636904 device_peak 7851280 displacement 0.000446177068 eigen 0\n"
+    },
+    {
+      "h": ".005",
+      "backend": "cuda",
+      "repeat": 2,
+      "seconds": 0.4354338829871267,
+      "code": 0,
+      "output": "h 0.005 type 0 backend CUDA dofs 11016 elements 1800 total 0.142999376 mesh 0.000164592988 assembly 0.039335098 solve 0.099815054 recovery 0.00242989196 iterations 38 residual 7.55748073e-09 memory 8636904 device_peak 7851280 displacement 0.000446177068 eigen 0\n"
+    },
+    {
+      "h": ".0022",
+      "backend": "cpu",
+      "repeat": 0,
+      "seconds": 1.9571683760732412,
+      "code": 0,
+      "output": "h 0.0022 type 0 backend CPU dofs 56580 elements 9348 total 1.66534206 mesh 0.000766785 assembly 0.205680982 solve 1.44312623 recovery 0.0116356701 iterations 81 residual 8.60567071e-09 memory 44684916 device_peak 0 displacement 0.0004497406 eigen 0\n"
+    },
+    {
+      "h": ".0022",
+      "backend": "cpu",
+      "repeat": 1,
+      "seconds": 1.9505269079236314,
+      "code": 0,
+      "output": "h 0.0022 type 0 backend CPU dofs 56580 elements 9348 total 1.65029199 mesh 0.000717825023 assembly 0.203877025 solve 1.43082962 recovery 0.0114618611 iterations 81 residual 8.60567071e-09 memory 44684916 device_peak 0 displacement 0.0004497406 eigen 0\n"
+    },
+    {
+      "h": ".0022",
+      "backend": "cpu",
+      "repeat": 2,
+      "seconds": 1.9517738230060786,
+      "code": 0,
+      "output": "h 0.0022 type 0 backend CPU dofs 56580 elements 9348 total 1.66287866 mesh 0.000753553933 assembly 0.20350571 solve 1.44337432 recovery 0.011448197 iterations 81 residual 8.60567071e-09 memory 44684916 device_peak 0 displacement 0.0004497406 eigen 0\n"
+    },
+    {
+      "h": ".0022",
+      "backend": "cuda",
+      "repeat": 0,
+      "seconds": 1.6399537369143218,
+      "code": 0,
+      "output": "h 0.0022 type 0 backend CUDA dofs 56580 elements 9348 total 1.34916502 mesh 0.000762848998 assembly 0.204377423 solve 1.12626294 recovery 0.011553974 iterations 81 residual 8.60567271e-09 memory 44684916 device_peak 40583692 displacement 0.0004497406 eigen 0\n"
+    },
+    {
+      "h": ".0022",
+      "backend": "cuda",
+      "repeat": 1,
+      "seconds": 1.628846011008136,
+      "code": 0,
+      "output": "h 0.0022 type 0 backend CUDA dofs 56580 elements 9348 total 1.3401364 mesh 0.000739682 assembly 0.203885372 solve 1.11816911 recovery 0.011567494 iterations 81 residual 8.60567271e-09 memory 44684916 device_peak 40583692 displacement 0.0004497406 eigen 0\n"
+    },
+    {
+      "h": ".0022",
+      "backend": "cuda",
+      "repeat": 2,
+      "seconds": 1.6419788720086217,
+      "code": 0,
+      "output": "h 0.0022 type 0 backend CUDA dofs 56580 elements 9348 total 1.34778567 mesh 0.000751552987 assembly 0.205104141 solve 1.12401093 recovery 0.011397333 iterations 81 residual 8.60567271e-09 memory 44684916 device_peak 40583692 displacement 0.0004497406 eigen 0\n"
+    },
+    {
+      "h": ".001",
+      "backend": "cpu",
+      "repeat": 0,
+      "seconds": 84.66614893206861,
+      "code": 0,
+      "output": "h 0.001 type 0 backend CPU dofs 265056 elements 44000 total 84.3244754 mesh 0.00333362201 assembly 0.959488256 solve 83.2975942 recovery 0.054411508 iterations 3628 residual 9.85032054e-09 memory 209988064 device_peak 0 displacement 0.000452789884 eigen 0\n"
+    },
+    {
+      "h": ".001",
+      "backend": "cpu",
+      "repeat": 1,
+      "seconds": 83.81836404104251,
+      "code": 0,
+      "output": "h 0.001 type 0 backend CPU dofs 265056 elements 44000 total 83.4406908 mesh 0.00357859803 assembly 0.951142714 solve 82.4200283 recovery 0.054090885 iterations 3628 residual 9.85032054e-09 memory 209988064 device_peak 0 displacement 0.000452789884 eigen 0\n"
+    },
+    {
+      "h": ".001",
+      "backend": "cpu",
+      "repeat": 2,
+      "seconds": 83.65117654507048,
+      "code": 0,
+      "output": "h 0.001 type 0 backend CPU dofs 265056 elements 44000 total 83.270932 mesh 0.00359088497 assembly 0.955086216 solve 82.2455275 recovery 0.0535903929 iterations 3628 residual 9.85032054e-09 memory 209988064 device_peak 0 displacement 0.000452789884 eigen 0\n"
+    },
+    {
+      "h": ".001",
+      "backend": "cuda",
+      "repeat": 0,
+      "seconds": 10.960673524066806,
+      "code": 0,
+      "output": "h 0.001 type 0 backend CUDA dofs 265056 elements 44000 total 10.5909935 mesh 0.00353808398 assembly 0.957143593 solve 9.54878048 recovery 0.0538878479 iterations 3628 residual 9.81788284e-09 memory 209988064 device_peak 197012584 displacement 0.000452789884 eigen 0\n"
+    },
+    {
+      "h": ".001",
+      "backend": "cuda",
+      "repeat": 1,
+      "seconds": 11.08160118595697,
+      "code": 0,
+      "output": "h 0.001 type 0 backend CUDA dofs 265056 elements 44000 total 10.6926032 mesh 0.00355387491 assembly 0.95093649 solve 9.65849951 recovery 0.05375439 iterations 3628 residual 9.81788284e-09 memory 209988064 device_peak 197012584 displacement 0.000452789884 eigen 0\n"
+    },
+    {
+      "h": ".001",
+      "backend": "cuda",
+      "repeat": 2,
+      "seconds": 11.138302028994076,
+      "code": 0,
+      "output": "h 0.001 type 0 backend CUDA dofs 265056 elements 44000 total 10.7512954 mesh 0.00346158794 assembly 0.952940387 solve 9.71453717 recovery 0.053582037 iterations 3628 residual 9.81788284e-09 memory 209988064 device_peak 197012584 displacement 0.000452789884 eigen 0\n"
+    },
+    {
+      "h": "0.0007",
+      "backend": "cpu",
+      "repeat": 0,
+      "seconds": 0.4113828049739823,
+      "code": 1,
+      "output": ""
+    },
+    {
+      "h": "0.0007",
+      "backend": "cuda",
+      "repeat": 0,
+      "seconds": 0.40478326298762113,
+      "code": 1,
+      "output": ""
+    },
+    {
+      "h": ".0016",
+      "type": 0,
+      "backend": "cpu",
+      "repeat": 0,
+      "seconds": 4.61379176704213,
+      "code": 0,
+      "output": "h 0.0016 type 0 backend CPU dofs 106176 elements 17584 total 4.29928378 mesh 0.00143747299 assembly 0.403393684 solve 3.86421449 recovery 0.021251647 iterations 109 residual 8.65705689e-09 memory 83986112 device_peak 0 displacement 0.000452694755 eigen 0\n"
+    },
+    {
+      "h": ".0016",
+      "type": 0,
+      "backend": "cpu",
+      "repeat": 1,
+      "seconds": 4.638632227899507,
+      "code": 0,
+      "output": "h 0.0016 type 0 backend CPU dofs 106176 elements 17584 total 4.30347242 mesh 0.00145297695 assembly 0.403126193 solve 3.86809244 recovery 0.0213167031 iterations 109 residual 8.65705689e-09 memory 83986112 device_peak 0 displacement 0.000452694755 eigen 0\n"
+    },
+    {
+      "h": ".0016",
+      "type": 0,
+      "backend": "cpu",
+      "repeat": 2,
+      "seconds": 4.63149628508836,
+      "code": 0,
+      "output": "h 0.0016 type 0 backend CPU dofs 106176 elements 17584 total 4.30052629 mesh 0.00140200101 assembly 0.401611516 solve 3.86750629 recovery 0.021265854 iterations 109 residual 8.65705689e-09 memory 83986112 device_peak 0 displacement 0.000452694755 eigen 0\n"
+    },
+    {
+      "h": ".0016",
+      "type": 0,
+      "backend": "cuda",
+      "repeat": 0,
+      "seconds": 4.649222597014159,
+      "code": 0,
+      "output": "h 0.0016 type 0 backend CUDA dofs 106176 elements 17584 total 4.31966369 mesh 0.00140496099 assembly 0.404173756 solve 3.87726188 recovery 0.021194941 iterations 109 residual 8.65622046e-09 memory 83986112 device_peak 76264648 displacement 0.000452694755 eigen 0\n"
+    },
+    {
+      "h": ".0016",
+      "type": 0,
+      "backend": "cuda",
+      "repeat": 1,
+      "seconds": 4.572418608004227,
+      "code": 0,
+      "output": "h 0.0016 type 0 backend CUDA dofs 106176 elements 17584 total 4.24660255 mesh 0.00141988904 assembly 0.403801608 solve 3.80568324 recovery 0.021248478 iterations 109 residual 8.65622046e-09 memory 83986112 device_peak 76264648 displacement 0.000452694755 eigen 0\n"
+    },
+    {
+      "h": ".0016",
+      "type": 0,
+      "backend": "cuda",
+      "repeat": 2,
+      "seconds": 4.607636308996007,
+      "code": 0,
+      "output": "h 0.0016 type 0 backend CUDA dofs 106176 elements 17584 total 4.28027669 mesh 0.00141971302 assembly 0.401781075 solve 3.84056036 recovery 0.0211854379 iterations 109 residual 8.65622046e-09 memory 83986112 device_peak 76264648 displacement 0.000452694755 eigen 0\n"
+    },
+    {
+      "h": ".005",
+      "type": 1,
+      "backend": "cpu",
+      "repeat": 0,
+      "seconds": 1.274292621994391,
+      "code": 0,
+      "output": "h 0.005 type 1 backend CPU dofs 11016 elements 1800 total 0.948134125 mesh 0.000159311923 assembly 0.0562230119 solve 0.890527641 recovery 1.50396954e-06 iterations 421 residual 1.75944941e-07 memory 15681960 device_peak 0 displacement 0 eigen 673.569672\n"
+    },
+    {
+      "h": ".005",
+      "type": 1,
+      "backend": "cuda",
+      "repeat": 0,
+      "seconds": 4.010516544920392,
+      "code": 0,
+      "output": "h 0.005 type 1 backend CUDA dofs 11016 elements 1800 total 3.68824218 mesh 0.000156719936 assembly 0.0563115559 solve 3.62966643 recovery 1.45600643e-06 iterations 421 residual 1.75944924e-07 memory 15681960 device_peak 7851280 displacement 0 eigen 673.569672\n"
+    },
+    {
+      "h": ".005",
+      "type": 3,
+      "backend": "cpu",
+      "repeat": 0,
+      "seconds": 10.418463134090416,
+      "code": 0,
+      "output": "h 0.005 type 3 backend CPU dofs 11016 elements 1800 total 10.0998102 mesh 0.000157471979 assembly 0.04196985 solve 10.036132 recovery 0.020641277 iterations 4427 residual 9.77574228e-07 memory 8636904 device_peak 0 displacement 0.000446177068 eigen 24.7730066\n"
+    },
+    {
+      "h": ".005",
+      "type": 3,
+      "backend": "cuda",
+      "repeat": 0,
+      "seconds": 40.33049160800874,
+      "code": 0,
+      "output": "h 0.005 type 3 backend CUDA dofs 11016 elements 1800 total 40.0043596 mesh 0.000165008008 assembly 0.0421315141 solve 39.9389016 recovery 0.0208958851 iterations 4427 residual 9.77574222e-07 memory 8636904 device_peak 7851280 displacement 0.000446177068 eigen 24.7730066\n"
+    },
+    {
+      "h": ".0022",
+      "type": 1,
+      "backend": "cpu",
+      "repeat": 0,
+      "seconds": 8.898387991008349,
+      "code": 0,
+      "output": "h 0.0022 type 1 backend CPU dofs 56580 elements 9348 total 8.57367963 mesh 0.00075140805 assembly 0.294926596 solve 8.26947356 recovery 0.000484513002 iterations 835 residual 7.37426824e-07 memory 81136212 device_peak 0 displacement 0 eigen 672.452922\n"
+    },
+    {
+      "h": ".0022",
+      "type": 1,
+      "backend": "cuda",
+      "repeat": 0,
+      "seconds": 10.127149506937712,
+      "code": 0,
+      "output": "h 0.0022 type 1 backend CUDA dofs 56580 elements 9348 total 9.80162295 mesh 0.000754432986 assembly 0.295262976 solve 9.49415124 recovery 0.000487696961 iterations 835 residual 7.37427238e-07 memory 81136212 device_peak 40583692 displacement 0 eigen 672.452922\n"
+    },
+    {
+      "h": ".0022",
+      "type": 3,
+      "backend": "cpu",
+      "repeat": 0,
+      "seconds": 81.82841930002905,
+      "code": 0,
+      "output": "h 0.0022 type 3 backend CPU dofs 56580 elements 9348 total 81.4926703 mesh 0.000758080045 assembly 0.219278404 solve 81.1564581 recovery 0.109107881 iterations 8014 residual 7.52572582e-07 memory 44684916 device_peak 0 displacement 0.0004497406 eigen 23.828894\n"
+    },
+    {
+      "h": ".0022",
+      "type": 3,
+      "backend": "cuda",
+      "repeat": 0,
+      "seconds": 104.06492509192321,
+      "code": 0,
+      "output": "h 0.0022 type 3 backend CUDA dofs 56580 elements 9348 total 103.721672 mesh 0.000764207914 assembly 0.221895166 solve 103.378314 recovery 0.109641854 iterations 8014 residual 7.52572583e-07 memory 44684916 device_peak 40583692 displacement 0.0004497406 eigen 23.828894\n"
+    }
+  ],
+  "cuda_checkers": [
+    {
+      "checker": "memcheck",
+      "code": 0,
+      "seconds": 20.513681899989024
+    },
+    {
+      "checker": "racecheck",
+      "code": 0,
+      "seconds": 69.1806174890371
+    },
+    {
+      "checker": "initcheck",
+      "code": 0,
+      "seconds": 12.902390214032494
+    },
+    {
+      "checker": "synccheck",
+      "code": 0,
+      "seconds": 14.90226756397169
+    }
+  ],
+  "box_solid_comparison": [
+    {
+      "case": "A",
+      "design": {
+        "W": 40,
+        "H": 30,
+        "tw": 3,
+        "tf": 3
+      },
+      "0.02-static": {
+        "dofs": 6480,
+        "elements": 1248,
+        "nonzeros": 480816,
+        "residual": 8.112062344299387e-09,
+        "maximum_displacement_m": 0.0015279102917748583,
+        "maximum_von_mises_Pa": 70103924.18268558,
+        "mass_kg": 0.25920000000000315,
+        "timing": {
+          "mesh": 0.000829072087071836,
+          "assembly": 0.024250828893855214,
+          "linear": 1.1676816050894558,
+          "recovery": 0.002244272967800498
+        },
+        "iterations": 125,
+        "seconds": 1.1958087390521541
+      },
+      "0.02-lateral": {
+        "dofs": 6480,
+        "elements": 1248,
+        "nonzeros": 480816,
+        "residual": 6.208530693036416e-09,
+        "maximum_displacement_m": 0.000960576354842596,
+        "maximum_von_mises_Pa": 59506187.61741778,
+        "mass_kg": 0.25920000000000315,
+        "timing": {
+          "mesh": 0.000857375911436975,
+          "assembly": 0.0006479520816355944,
+          "linear": 1.0371018709847704,
+          "recovery": 0.0022215689532458782
+        },
+        "iterations": 125,
+        "seconds": 1.0414094729349017
+      },
+      "0.015-static": {
+        "dofs": 30240,
+        "elements": 6528,
+        "nonzeros": 2392416,
+        "residual": 9.613659028230385e-09,
+        "maximum_displacement_m": 0.0015443343697748504,
+        "maximum_von_mises_Pa": 74429448.98500301,
+        "mass_kg": 0.25919999999999704,
+        "timing": {
+          "mesh": 0.0042407698929309845,
+          "assembly": 0.1285440189531073,
+          "linear": 5.375499602057971,
+          "recovery": 0.011386997997760773
+        },
+        "iterations": 297,
+        "seconds": 5.520448605064303
+      },
+      "0.015-lateral": {
+        "dofs": 30240,
+        "elements": 6528,
+        "nonzeros": 2392416,
+        "residual": 9.299672734831396e-09,
+        "maximum_displacement_m": 0.0009725324275768948,
+        "maximum_von_mises_Pa": 62177152.56054557,
+        "mass_kg": 0.25919999999999704,
+        "timing": {
+          "mesh": 0.00418529799208045,
+          "assembly": 0.003024096949957311,
+          "linear": 3.6643350130179897,
+          "recovery": 0.011359366006217897
+        },
+        "iterations": 295,
+        "seconds": 3.683720703003928
+      },
+      "modal_h_03": {
+        "modal_Hz": [
+          511.30125285935685,
+          643.2601415239856,
+          2715.849287949083
+        ],
+        "f1_modal_Hz": 511.30125285935685,
+        "modal_residual": 3.577206854691998e-07,
+        "modal_iterations": 2247
+      }
+    },
+    {
+      "case": "B",
+      "design": {
+        "W": 51.8963,
+        "H": 59.7784,
+        "tw": 1.41402,
+        "tf": 1.6367
+      },
+      "0.02-static": {
+        "dofs": 23328,
+        "elements": 4992,
+        "nonzeros": 1836000,
+        "residual": 9.307445175198458e-09,
+        "maximum_displacement_m": 0.000502267023388827,
+        "maximum_von_mises_Pa": 41461777.18000228,
+        "mass_kg": 0.22253113031849503,
+        "timing": {
+          "mesh": 0.003247793996706605,
+          "assembly": 0.09848598390817642,
+          "linear": 7.058937259949744,
+          "recovery": 0.008708212058991194
+        },
+        "iterations": 784,
+        "seconds": 7.1698497460456565
+      },
+      "0.02-lateral": {
+        "dofs": 23328,
+        "elements": 4992,
+        "nonzeros": 1836000,
+        "residual": 9.889629272473896e-09,
+        "maximum_displacement_m": 0.0006662121095142199,
+        "maximum_von_mises_Pa": 47982121.534472585,
+        "mass_kg": 0.22253113031849503,
+        "timing": {
+          "mesh": 0.003066962002776563,
+          "assembly": 0.0023279209854081273,
+          "linear": 6.349264929071069,
+          "recovery": 0.008697987999767065
+        },
+        "iterations": 776,
+        "seconds": 6.3638358319876716
+      },
+      "0.015-static": {
+        "dofs": 30240,
+        "elements": 6528,
+        "nonzeros": 2392416,
+        "residual": 8.703113089228782e-09,
+        "maximum_displacement_m": 0.000512832540578039,
+        "maximum_von_mises_Pa": 42242839.753443666,
+        "mass_kg": 0.2225311303184919,
+        "timing": {
+          "mesh": 0.004268610035069287,
+          "assembly": 0.12700850691180676,
+          "linear": 8.062834011972882,
+          "recovery": 0.011380420997738838
+        },
+        "iterations": 835,
+        "seconds": 8.20601483003702
+      },
+      "0.015-lateral": {
+        "dofs": 30240,
+        "elements": 6528,
+        "nonzeros": 2392416,
+        "residual": 9.692104826617514e-09,
+        "maximum_displacement_m": 0.0006815203046531579,
+        "maximum_von_mises_Pa": 48888768.94660336,
+        "mass_kg": 0.2225311303184919,
+        "timing": {
+          "mesh": 0.004195538000203669,
+          "assembly": 0.0030210090335458517,
+          "linear": 7.293797555030324,
+          "recovery": 0.011387764941900969
+        },
+        "iterations": 836,
+        "seconds": 7.31324881198816
+      },
+      "modal_h_03": {
+        "modal_Hz": [
+          865.1830364628531,
+          974.0602262692578,
+          2318.8262495441477
+        ],
+        "f1_modal_Hz": 865.1830364628531,
+        "modal_residual": 2.8162550600022363e-07,
+        "modal_iterations": 7476
+      }
+    },
+    {
+      "case": "C",
+      "design": {
+        "W": 25,
+        "H": 51.4,
+        "tw": 1.4,
+        "tf": 1.4
+      },
+      "0.02-static": {
+        "dofs": 23328,
+        "elements": 4992,
+        "nonzeros": 1836000,
+        "residual": 4.5408949071944625e-09,
+        "maximum_displacement_m": 0.0011508670664987085,
+        "maximum_von_mises_Pa": 91723219.96047464,
+        "mass_kg": 0.13910399999999845,
+        "timing": {
+          "mesh": 0.0032619850244373083,
+          "assembly": 0.09759370191022754,
+          "linear": 8.757495798054151,
+          "recovery": 0.008788515930064023
+        },
+        "iterations": 786,
+        "seconds": 8.867560688988306
+      },
+      "0.02-lateral": {
+        "dofs": 23328,
+        "elements": 4992,
+        "nonzeros": 1836000,
+        "residual": 9.161256684462771e-09,
+        "maximum_displacement_m": 0.0035487465889885114,
+        "maximum_von_mises_Pa": 140659568.30566508,
+        "mass_kg": 0.13910399999999845,
+        "timing": {
+          "mesh": 0.0030519210267812014,
+          "assembly": 0.0023408810375258327,
+          "linear": 8.03470759303309,
+          "recovery": 0.008697442943230271
+        },
+        "iterations": 791,
+        "seconds": 8.049239566083997
+      },
+      "0.015-static": {
+        "dofs": 30240,
+        "elements": 6528,
+        "nonzeros": 2392416,
+        "residual": 9.6898740530759e-09,
+        "maximum_displacement_m": 0.001159689252339964,
+        "maximum_von_mises_Pa": 93588812.14672406,
+        "mass_kg": 0.1391040000000003,
+        "timing": {
+          "mesh": 0.004275009036064148,
+          "assembly": 0.13059976103249937,
+          "linear": 10.88270250998903,
+          "recovery": 0.011358659947291017
+        },
+        "iterations": 843,
+        "seconds": 11.02938369999174
+      },
+      "0.015-lateral": {
+        "dofs": 30240,
+        "elements": 6528,
+        "nonzeros": 2392416,
+        "residual": 9.576093911646214e-09,
+        "maximum_displacement_m": 0.003576886314655777,
+        "maximum_von_mises_Pa": 143067956.20630723,
+        "mass_kg": 0.1391040000000003,
+        "timing": {
+          "mesh": 0.0042295380262658,
+          "assembly": 0.0030602250481024384,
+          "linear": 10.133258656016551,
+          "recovery": 0.011394595028832555
+        },
+        "iterations": 860,
+        "seconds": 10.152388790040277
+      },
+      "modal_h_03": {
+        "modal_Hz": [
+          462.93675523983995,
+          805.3060032381222,
+          2406.679130983256
+        ],
+        "f1_modal_Hz": 462.93675523983995,
+        "modal_residual": 2.6791733716630513e-07,
+        "modal_iterations": 7194
+      }
+    }
+  ],
+  "B_finer_solid": {
+    "design": {
+      "W": 51.8963,
+      "H": 59.7784,
+      "tw": 1.41402,
+      "tf": 1.6367
+    },
+    "size": 0.01,
+    "seconds": 102.03433509694878,
+    "result": {
+      "elements": 38400,
+      "dofs": 166464,
+      "nonzeros": 13687488,
+      "iterations": 15721,
+      "residual": 4.777484788175244e-09,
+      "maximum_displacement_m": 0.0005862514560067509,
+      "maximum_von_mises_Pa": 95296852.44759695,
+      "solver": {
+        "requested": 4,
+        "selected": 3,
+        "fallbacks": 2,
+        "solves": 2,
+        "scaled": true,
+        "reordered": true,
+        "assembly_reused": false,
+        "reused": true,
+        "warm_start": false,
+        "factor_attempts": 1,
+        "shift": 0.01,
+        "drop_tolerance": 0.001,
+        "factor_entries": 7432082,
+        "diagonal_min": 1607045161.896463,
+        "diagonal_max": 67958031661.74086,
+        "scale_min": 3.836008883694325e-06,
+        "scale_max": 2.4945140774536348e-05,
+        "pivot_min": 0.05263227517840699,
+        "pivot_max": 1.01,
+        "setup_seconds": 4.433232994982973,
+        "iterations": 7529,
+        "true_residual": 4.777484788175244e-09,
+        "residual_checks": 6,
+        "residual_replacements": 1,
+        "outcome": 0,
+        "ic_attempts": 0,
+        "ic_shift": 0,
+        "bandwidth_before": 145625,
+        "bandwidth_after": 12017,
+        "attempts": [
+          {
+            "policy": 2,
+            "outcome": 1,
+            "iterations": 8192,
+            "shift": 0.001,
+            "residual": 23.354565600737125
+          },
+          {
+            "policy": 3,
+            "outcome": 0,
+            "iterations": 7529,
+            "shift": 0.01,
+            "residual": 4.777484788175244e-09
+          }
+        ]
+      },
+      "timing": {
+        "mesh": 0.02647915098350495,
+        "assembly": 0.7040042319567874,
+        "linear": 101.23706117493566,
+        "recovery": 0.06621305109001696
+      }
+    }
+  },
+  "beam_large_benchmark": [
+    "h 0.00025 type 0 backend CPU dofs 6006 elements 1000 total 0.018736735 mesh 8.86080088e-05 assembly 0.00248400006 solve 0.015661039 recovery 0.000461232034 iterations 60 residual 5.03864691e-09 memory 2174750 device_peak 0 displacement 0.000316662844 eigen 0",
+    "h 0.0022 type 0 backend CUDA dofs 56580 elements 9348 total 1.32601517 mesh 0.00074332708 assembly 0.201368894 solve 1.10488572 recovery 0.011323967 iterations 81 residual 8.60567271e-09 memory 44684916 device_peak 40583692 displacement 0.0004497406 eigen 0",
+    "h 0.00025 type 1 backend CPU dofs 6006 elements 1000 total 0.327631869 mesh 8.65129987e-05 assembly 0.00459554105 solve 0.322941575 recovery 7.3609408e-07 iterations 1795 residual 1.77290441e-07 memory 3471182 device_peak 0 displacement 0 eigen 685.068549",
+    "h 0.00025 type 3 backend CPU dofs 6006 elements 1000 total 0.887316242 mesh 0.000106288935 assembly 0.00251793896 solve 0.882093562 recovery 0.00255344308 iterations 2141 residual 5.77108548e-07 memory 2174750 device_peak 0 displacement 5.11959371e-06 eigen 472.941553"
+  ],
+  "runtime_device": {
+    "gpu": "NVIDIA GB10",
+    "major": 12,
+    "minor": 1,
+    "integrated": true,
+    "managed": true,
+    "pageable": true,
+    "total_bytes": 130661134336,
+    "free_bytes": 111366221824,
+    "runtime": 13000,
+    "driver_api": 13000,
+    "toolkit": 13000
+  }
+}

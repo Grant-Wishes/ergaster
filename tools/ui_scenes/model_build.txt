@@ -1,0 +1,27 @@
+# a part from nothing: part, sketch, rectangle, finish, extrude, measure
+wait 10
+theme light
+shot b01-empty
+click "New part"
+wait 4
+shot b02-part
+click "Sketch"
+wait 4
+shot b03-sketch
+point 0 0 0
+point 0.08 0.05 0
+wait 3
+shot b04-rect
+click "Finish"
+wait 4
+shot b05-finished
+click "Extrude"
+wait 4
+shot b06-extruded
+click "Measure"
+wait 3
+point 0.01 0.01 0.008
+point 0.03 0.01 0.008
+wait 3
+shot b07-measured
+quit

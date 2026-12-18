@@ -1,0 +1,11 @@
+# the settings popover over the model (L1, L2): the same state as the old defect screenshot
+wait 10
+theme light
+click "Box 139.104 g"
+click "View settings"
+wait 4
+shot z01-settings-open
+clickxy 1140 150
+wait 3
+shot z02-after-click-on-popover-title
+quit

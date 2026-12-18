@@ -1,0 +1,166 @@
+{
+  "distribution": "Ubuntu 24.04 noble",
+  "packages": [
+    {
+      "package": "libgl-dev",
+      "version": "1.7.0-1build1",
+      "architecture": "arm64",
+      "file": "libgl-dev_1.7.0-1build1_arm64.deb",
+      "sha256": "9bc28c1265bb82ff2498c234893cbb891529e43fa6b100c007ba677c0a77bbc1"
+    },
+    {
+      "package": "libglx-dev",
+      "version": "1.7.0-1build1",
+      "architecture": "arm64",
+      "file": "libglx-dev_1.7.0-1build1_arm64.deb",
+      "sha256": "dc75223f01a41118e9ba8a7861ed9c0a01578c85cf303a9fecf48515b82fe352"
+    },
+    {
+      "package": "libx11-dev",
+      "version": "2:1.8.7-1build1",
+      "architecture": "arm64",
+      "file": "libx11-dev_2%3a1.8.7-1build1_arm64.deb",
+      "sha256": "69b028d3917aae9fb44b2c56aa94739c7a1711afd3c86ccc7117dbf63a91c3c3"
+    },
+    {
+      "package": "libxau-dev",
+      "version": "1:1.0.9-1build6",
+      "architecture": "arm64",
+      "file": "libxau-dev_1%3a1.0.9-1build6_arm64.deb",
+      "sha256": "246ffb5b49c3d26b243fe4ce18777815484112c64f167ef37cf48b805a6a4ca2"
+    },
+    {
+      "package": "libxcursor-dev",
+      "version": "1:1.2.1-1build1",
+      "architecture": "arm64",
+      "file": "libxcursor-dev_1%3a1.2.1-1build1_arm64.deb",
+      "sha256": "1421a6ae484c903f859c5158346755b2c344871f39a10c848136e91d374bbb56"
+    },
+    {
+      "package": "libxdmcp-dev",
+      "version": "1:1.1.3-0ubuntu6",
+      "architecture": "arm64",
+      "file": "libxdmcp-dev_1%3a1.1.3-0ubuntu6_arm64.deb",
+      "sha256": "dcbc325116fd8c91188a7dc7118dbfe8948ef349f337fbcc1a57e97d42139ac5"
+    },
+    {
+      "package": "libxext-dev",
+      "version": "2:1.3.4-1build2",
+      "architecture": "arm64",
+      "file": "libxext-dev_2%3a1.3.4-1build2_arm64.deb",
+      "sha256": "570434025b9ec5d99f72acee82c35d46e4f576c5034a802270d06794574ea0ff"
+    },
+    {
+      "package": "libxfixes-dev",
+      "version": "1:6.0.0-2build1",
+      "architecture": "arm64",
+      "file": "libxfixes-dev_1%3a6.0.0-2build1_arm64.deb",
+      "sha256": "48adc74f59a6fc6847168e74cc00450a8a5e60bc1992e412a3aa2d36b877ae6b"
+    },
+    {
+      "package": "libxi-dev",
+      "version": "2:1.8.1-1build1",
+      "architecture": "arm64",
+      "file": "libxi-dev_2%3a1.8.1-1build1_arm64.deb",
+      "sha256": "f7596e9d21f81ebef7149f07ca7014c0544fb732e234f5ce0ab19a6586a5b0c9"
+    },
+    {
+      "package": "libxrender-dev",
+      "version": "1:0.9.10-1.1build1",
+      "architecture": "arm64",
+      "file": "libxrender-dev_1%3a0.9.10-1.1build1_arm64.deb",
+      "sha256": "74a00e089f4d16c9de451dbf87a987cd0322ebef3ee89b2cf1f8c06bec5ebf2f"
+    },
+    {
+      "package": "x11proto-dev",
+      "version": "2023.2-1",
+      "architecture": "all",
+      "file": "x11proto-dev_2023.2-1_all.deb",
+      "sha256": "3bf13a2ffb79ecd4014d438936014e5863f79eb59ebf76e8f43356271c90e7ce"
+    },
+    {
+      "package": "xvfb",
+      "version": "2:21.1.12-1ubuntu1",
+      "architecture": "arm64",
+      "file": "xvfb_2%3a21.1.12-1ubuntu1_arm64.deb",
+      "sha256": "bf13f8db4c9c466b8aa0685aa634fe8c08f4a2c2e0c67b26f132c77f561add3b"
+    },
+    {
+      "package": "libgl-dev",
+      "version": "1.7.0-1build1",
+      "architecture": "amd64",
+      "file": "libgl-dev_1.7.0-1build1_amd64.deb",
+      "sha256": "b7145fd8f8abe20d5cb436d2eae9b3235bd91be6fbddac581620d16763bd9250"
+    },
+    {
+      "package": "libglx-dev",
+      "version": "1.7.0-1build1",
+      "architecture": "amd64",
+      "file": "libglx-dev_1.7.0-1build1_amd64.deb",
+      "sha256": "0e2654950a881c20b640a3af590add2e0b612b8c0fdd945761fc695e1b6eb797"
+    },
+    {
+      "package": "libx11-dev",
+      "version": "2:1.8.7-1build1",
+      "architecture": "amd64",
+      "file": "libx11-dev_2%3a1.8.7-1build1_amd64.deb",
+      "sha256": "1969e200607ffe34070b92fe1bd3ba76ac2e2bd2f3a54530800c5872076fad24"
+    },
+    {
+      "package": "libxau-dev",
+      "version": "1:1.0.9-1build6",
+      "architecture": "amd64",
+      "file": "libxau-dev_1%3a1.0.9-1build6_amd64.deb",
+      "sha256": "46783c6af2d87c06394d55dfaa21dac07396f13cfc5ea6afbd9313ab49fc0e50"
+    },
+    {
+      "package": "libxcursor-dev",
+      "version": "1:1.2.1-1build1",
+      "architecture": "amd64",
+      "file": "libxcursor-dev_1%3a1.2.1-1build1_amd64.deb",
+      "sha256": "f49821ee3023c74dd5a612881d44bcc0ed4f08723124e7e56b57ad615e8e240e"
+    },
+    {
+      "package": "libxdmcp-dev",
+      "version": "1:1.1.3-0ubuntu6",
+      "architecture": "amd64",
+      "file": "libxdmcp-dev_1%3a1.1.3-0ubuntu6_amd64.deb",
+      "sha256": "ba2f2230b391c292f5f399d6e04d48181be6b3100556f7870591ca95c9d00667"
+    },
+    {
+      "package": "libxext-dev",
+      "version": "2:1.3.4-1build2",
+      "architecture": "amd64",
+      "file": "libxext-dev_2%3a1.3.4-1build2_amd64.deb",
+      "sha256": "b5bdb6724f228cb8eee8cf39cbbe1289dd3f8f06dd022748312df7844c94dcf2"
+    },
+    {
+      "package": "libxfixes-dev",
+      "version": "1:6.0.0-2build1",
+      "architecture": "amd64",
+      "file": "libxfixes-dev_1%3a6.0.0-2build1_amd64.deb",
+      "sha256": "069723527566ef0fc12738f63b789110c211b85bf96c3dbe9a94d9e77f5c479b"
+    },
+    {
+      "package": "libxi-dev",
+      "version": "2:1.8.1-1build1",
+      "architecture": "amd64",
+      "file": "libxi-dev_2%3a1.8.1-1build1_amd64.deb",
+      "sha256": "a1f0f0b4a8c1c43e5300871464080920859d3fa466ef46a584fec800fe890860"
+    },
+    {
+      "package": "libxrender-dev",
+      "version": "1:0.9.10-1.1build1",
+      "architecture": "amd64",
+      "file": "libxrender-dev_1%3a0.9.10-1.1build1_amd64.deb",
+      "sha256": "839558c9de049636e13e22e409c04f3226614abf176c4a3b7088058576d74848"
+    },
+    {
+      "package": "xvfb",
+      "version": "2:21.1.12-1ubuntu1",
+      "architecture": "amd64",
+      "file": "xvfb_2%3a21.1.12-1ubuntu1_amd64.deb",
+      "sha256": "75e28c68d6eb71ae35fafac4b7a7d3690677702087953ff960d8519aa9ab496e"
+    }
+  ]
+}

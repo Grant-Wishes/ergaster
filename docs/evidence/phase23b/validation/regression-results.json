@@ -1,0 +1,62 @@
+[
+  {
+    "test": "test_shell_offsets",
+    "code": 0,
+    "seconds": 0.14757554000243545
+  },
+  {
+    "test": "test_submodel_closure",
+    "code": 0,
+    "seconds": 0.06758602103218436
+  },
+  {
+    "test": "test_submodel_transfer",
+    "code": 0,
+    "seconds": 0.46852121595293283
+  },
+  {
+    "test": "test_boundary_submodel",
+    "code": 0,
+    "seconds": 9.5604627719149
+  },
+  {
+    "test": "test_reduced_elements",
+    "code": 0,
+    "seconds": 0.0012120329774916172
+  },
+  {
+    "test": "test_reduced_structural",
+    "code": 0,
+    "seconds": 3.5842427799943835
+  },
+  {
+    "test": "test_mode_tracking",
+    "code": 0,
+    "seconds": 25.44893273105845
+  },
+  {
+    "test": "test_shell_verification",
+    "code": 0,
+    "seconds": 26.889134171186015
+  },
+  {
+    "test": "test_open_section",
+    "code": 0,
+    "seconds": 0.0019613930489867926
+  },
+  {
+    "test": "test_reduced_compute",
+    "code": 0,
+    "seconds": 0.0006756489165127277
+  },
+  {
+    "test": "test_formats",
+    "code": 0,
+    "seconds": 0.011685207951813936
+  },
+  {
+    "test": "bench_phase22",
+    "code": 0,
+    "seconds": 24.662952347192913
+  }
+]

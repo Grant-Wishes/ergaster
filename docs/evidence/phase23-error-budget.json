@@ -1,0 +1,914 @@
+{
+  "required_fixture_coverage": true,
+  "transfer_version": 2,
+  "cases": [
+    {
+      "family": 0,
+      "case": 0,
+      "source": "docs/evidence/phase23-flat-bending.jsonl",
+      "sha256": "8cf9e4434bd71a54c82f5e27f64d9fe6c1633ca860a2fa06dd43acf059795a35",
+      "roles": {
+        "load": {
+          "status": "LOCAL_REFINEMENT_UNVERIFIED",
+          "scope": "this fixture and selected path only; not a design or peak-stress certificate",
+          "tolerance": 0.03,
+          "error_budget": {
+            "global_model_discretization": {
+              "stress_change": 0.00012651417134505668,
+              "displacement_change": 0.0020605747049242925,
+              "resolutions_m": [
+                0.006,
+                0.003
+              ],
+              "passed": true
+            },
+            "transfer": {
+              "maximum_equilibrium_discrepancy": 5.37363406846e-08,
+              "junction_nodes": 0,
+              "maximum_competing_wall_displacement_m": 0,
+              "all_discrete_sections": true,
+              "equilibrium_passed": true,
+              "junction_verified": true
+            },
+            "cut_location": {
+              "stress_spread": 0.0052453286986793544,
+              "displacement_spread": 0.0009385540386013333,
+              "spans_m": [
+                0.018,
+                0.03,
+                0.042
+              ],
+              "passed": true
+            },
+            "local_T10_discretization": {
+              "numerical_evidence_verified_all_cuts": false,
+              "raw_peak_sequences": [
+                [
+                  32534190.8439,
+                  38682396.3397,
+                  92542817.0395
+                ],
+                [
+                  32503839.0444,
+                  38692791.7306,
+                  92241135.2471
+                ],
+                [
+                  32541160.1393,
+                  38663785.1217,
+                  92084728.3628
+                ]
+              ]
+            },
+            "full_solid_reference": {
+              "last_stress_change": 2.632586710414377e-07,
+              "maximum_selected_stress_discrepancy": 0.00524662280412,
+              "maximum_displacement_discrepancy": 0.00282210418753,
+              "passed": true
+            },
+            "hotspot_uncertainty": {
+              "status": "RAW_PEAK_NOT_CERTIFIED",
+              "scope": "selected through-thickness linearized path away from sharp corner; raw cut/support peak not substituted or waived"
+            }
+          },
+          "finest_levels": [
+            {
+              "kind": "local",
+              "family": 0,
+              "case": 0,
+              "role": 0,
+              "cut": 0,
+              "parent": 1,
+              "h": 0.0025,
+              "dofs": 14739,
+              "elements": 3072,
+              "stress": 37696747.7184,
+              "raw_peak": 92542817.0395,
+              "u": [
+                -8.45390255345e-11,
+                7.07778125078e-10,
+                -0.000107160061279
+              ],
+              "energy": 0.000881229976963,
+              "force_error": 5.37363406846e-08,
+              "moment_error": 4.5599589318e-08,
+              "stress_reference_error": 0.00524662280412,
+              "u_reference_error": 0.00282210418753,
+              "seconds": 1.21863332,
+              "mapping_jump_m": 0,
+              "junction_nodes": 0,
+              "discrete_interface": true
+            },
+            {
+              "kind": "local",
+              "family": 0,
+              "case": 0,
+              "role": 0,
+              "cut": 1,
+              "parent": 1,
+              "h": 0.0025,
+              "dofs": 21675,
+              "elements": 4608,
+              "stress": 37503056.9716,
+              "raw_peak": 92241135.2471,
+              "u": [
+                -1.10190640246e-10,
+                2.88090343283e-09,
+                -0.000107106777696
+              ],
+              "energy": 0.00144779175662,
+              "force_error": 9.61128207104e-09,
+              "moment_error": 3.36457131428e-09,
+              "stress_reference_error": 8.1536134551e-05,
+              "u_reference_error": 0.00232333845164,
+              "seconds": 2.36358194,
+              "mapping_jump_m": 0,
+              "junction_nodes": 0,
+              "discrete_interface": true
+            },
+            {
+              "kind": "local",
+              "family": 0,
+              "case": 0,
+              "role": 0,
+              "cut": 2,
+              "parent": 1,
+              "h": 0.0025,
+              "dofs": 30345,
+              "elements": 6528,
+              "stress": 37500047.6423,
+              "raw_peak": 92084728.3628,
+              "u": [
+                -1.08930284889e-10,
+                4.84915292056e-09,
+                -0.000107059665381
+              ],
+              "energy": 0.00200964950676,
+              "force_error": 9.56919532279e-09,
+              "moment_error": 2.45831265981e-09,
+              "stress_reference_error": 1.28735089788e-06,
+              "u_reference_error": 0.00188246784382,
+              "seconds": 3.91643121,
+              "mapping_jump_m": 0,
+              "junction_nodes": 0,
+              "discrete_interface": true
+            }
+          ]
+        },
+        "support": {
+          "status": "LOCAL_REFINEMENT_UNVERIFIED",
+          "scope": "this fixture and selected path only; not a design or peak-stress certificate",
+          "tolerance": 0.03,
+          "error_budget": {
+            "global_model_discretization": {
+              "stress_change": 0.002818074593680589,
+              "displacement_change": 0.006458102718961861,
+              "resolutions_m": [
+                0.006,
+                0.003
+              ],
+              "passed": true
+            },
+            "transfer": {
+              "maximum_equilibrium_discrepancy": 0.00956853924527,
+              "junction_nodes": 0,
+              "maximum_competing_wall_displacement_m": 0,
+              "all_discrete_sections": true,
+              "equilibrium_passed": true,
+              "junction_verified": true
+            },
+            "cut_location": {
+              "stress_spread": 0.0007859690571074349,
+              "displacement_spread": 0.00889301086779203,
+              "spans_m": [
+                0.018,
+                0.03,
+                0.042
+              ],
+              "passed": true
+            },
+            "local_T10_discretization": {
+              "numerical_evidence_verified_all_cuts": false,
+              "raw_peak_sequences": [
+                [
+                  34783762.3203,
+                  38528132.2571,
+                  91959889.882
+                ],
+                [
+                  34082115.4216,
+                  38405816.4453,
+                  91969065.5758
+                ],
+                [
+                  33847604.8193,
+                  38422169.8045,
+                  91993655.4945
+                ]
+              ]
+            },
+            "full_solid_reference": {
+              "last_stress_change": 0.001459855677099243,
+              "maximum_selected_stress_discrepancy": 0.00458805205421,
+              "maximum_displacement_discrepancy": 0.0141664955899,
+              "passed": true
+            },
+            "hotspot_uncertainty": {
+              "status": "RAW_PEAK_NOT_CERTIFIED",
+              "scope": "selected through-thickness linearized path away from sharp corner; raw cut/support peak not substituted or waived"
+            }
+          },
+          "finest_levels": [
+            {
+              "kind": "local",
+              "family": 0,
+              "case": 0,
+              "role": 1,
+              "cut": 0,
+              "parent": 1,
+              "h": 0.0025,
+              "dofs": 14739,
+              "elements": 3072,
+              "stress": 37516670.2248,
+              "raw_peak": 91959889.882,
+              "u": [
+                -2.13499435786e-10,
+                -1.36578288909e-10,
+                -6.6704437647e-06
+              ],
+              "energy": 0.000878769473646,
+              "force_error": 0.00728661243058,
+              "moment_error": 0.00956853924527,
+              "stress_reference_error": 0.00423734350749,
+              "u_reference_error": 0.0141664955899,
+              "seconds": 1.04542833,
+              "mapping_jump_m": 0,
+              "junction_nodes": 0,
+              "discrete_interface": true
+            },
+            {
+              "kind": "local",
+              "family": 0,
+              "case": 0,
+              "role": 1,
+              "cut": 1,
+              "parent": 1,
+              "h": 0.0025,
+              "dofs": 21675,
+              "elements": 4608,
+              "stress": 37529772.1244,
+              "raw_peak": 91969065.5758,
+              "u": [
+                -4.67219751774e-11,
+                3.62871911841e-10,
+                -6.62778944462e-06
+              ],
+              "energy": 0.00144625664985,
+              "force_error": 0.00203483759983,
+              "moment_error": 0.00426540915844,
+              "stress_reference_error": 0.00458805205421,
+              "u_reference_error": 0.00768096252174,
+              "seconds": 1.97123424,
+              "mapping_jump_m": 0,
+              "junction_nodes": 0,
+              "discrete_interface": true
+            },
+            {
+              "kind": "local",
+              "family": 0,
+              "case": 0,
+              "role": 1,
+              "cut": 2,
+              "parent": 1,
+              "h": 0.0025,
+              "dofs": 30345,
+              "elements": 6528,
+              "stress": 37500298.0505,
+              "raw_peak": 91993655.4945,
+              "u": [
+                -5.46152545087e-11,
+                4.94261935713e-10,
+                -6.61164988915e-06
+              ],
+              "energy": 0.00200815715813,
+              "force_error": 0.000840301128546,
+              "moment_error": 0.00265480064055,
+              "stress_reference_error": 0.00379909702263,
+              "u_reference_error": 0.00522704495242,
+              "seconds": 3.2871617,
+              "mapping_jump_m": 0,
+              "junction_nodes": 0,
+              "discrete_interface": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "family": 0,
+      "case": 1,
+      "source": "docs/evidence/phase23-flat-combined.jsonl",
+      "sha256": "83166fec6a5c4f7edc02c981efa8d14080f8f5efaa1cca5e97031bc83790fb00",
+      "roles": {
+        "load": {
+          "status": "LOCAL_REFINEMENT_UNVERIFIED",
+          "scope": "this fixture and selected path only; not a design or peak-stress certificate",
+          "tolerance": 0.03,
+          "error_budget": {
+            "global_model_discretization": {
+              "stress_change": 8.12222322304098e-05,
+              "displacement_change": 0.0035903166192842837,
+              "resolutions_m": [
+                0.006,
+                0.003
+              ],
+              "passed": true
+            },
+            "transfer": {
+              "maximum_equilibrium_discrepancy": 9.2758666622e-08,
+              "junction_nodes": 0,
+              "maximum_competing_wall_displacement_m": 0,
+              "all_discrete_sections": true,
+              "equilibrium_passed": true,
+              "junction_verified": true
+            },
+            "cut_location": {
+              "stress_spread": 0.006921973671370375,
+              "displacement_spread": 0.0005740191051330302,
+              "spans_m": [
+                0.018,
+                0.03,
+                0.042
+              ],
+              "passed": true
+            },
+            "local_T10_discretization": {
+              "numerical_evidence_verified_all_cuts": false,
+              "raw_peak_sequences": [
+                [
+                  11182736.3888,
+                  14406051.7664,
+                  35137183.1196
+                ],
+                [
+                  14874170.1647,
+                  18989190.5974,
+                  46086698.3068
+                ],
+                [
+                  18885816.6759,
+                  23650972.576,
+                  57024161.1388
+                ]
+              ]
+            },
+            "full_solid_reference": {
+              "last_stress_change": 0.004770784765576155,
+              "maximum_selected_stress_discrepancy": 0.00678466545236,
+              "maximum_displacement_discrepancy": 0.00296410523361,
+              "passed": true
+            },
+            "hotspot_uncertainty": {
+              "status": "RAW_PEAK_NOT_CERTIFIED",
+              "scope": "selected through-thickness linearized path away from sharp corner; raw cut/support peak not substituted or waived"
+            }
+          },
+          "finest_levels": [
+            {
+              "kind": "local",
+              "family": 0,
+              "case": 1,
+              "role": 0,
+              "cut": 0,
+              "parent": 1,
+              "h": 0.0025,
+              "dofs": 14739,
+              "elements": 3072,
+              "stress": 12090770.8768,
+              "raw_peak": 35137183.1196,
+              "u": [
+                -4.05596666778e-11,
+                2.80762796435e-10,
+                -6.85442010221e-05
+              ],
+              "energy": 7.91540610813e-05,
+              "force_error": 9.2758666622e-08,
+              "moment_error": 7.95387206771e-08,
+              "stress_reference_error": 0.00678466545236,
+              "u_reference_error": 0.00296410523361,
+              "seconds": 1.15183296,
+              "mapping_jump_m": 0,
+              "junction_nodes": 0,
+              "discrete_interface": true
+            },
+            {
+              "kind": "local",
+              "family": 0,
+              "case": 1,
+              "role": 0,
+              "cut": 1,
+              "parent": 1,
+              "h": 0.0025,
+              "dofs": 21675,
+              "elements": 4608,
+              "stress": 12010693.1533,
+              "raw_peak": 46086698.3068,
+              "u": [
+                -5.48188100511e-11,
+                1.49533999474e-09,
+                -6.85291186785e-05
+              ],
+              "energy": 0.000193961407677,
+              "force_error": 1.33019314359e-08,
+              "moment_error": 4.58475925519e-09,
+              "stress_reference_error": 0.00011668498063,
+              "u_reference_error": 0.00274322540399,
+              "seconds": 2.18831776,
+              "mapping_jump_m": 0,
+              "junction_nodes": 0,
+              "discrete_interface": true
+            },
+            {
+              "kind": "local",
+              "family": 0,
+              "case": 1,
+              "role": 0,
+              "cut": 2,
+              "parent": 1,
+              "h": 0.0025,
+              "dofs": 30345,
+              "elements": 6528,
+              "stress": 12007654.2105,
+              "raw_peak": 57024161.1388,
+              "u": [
+                -6.06138724868e-11,
+                3.09210605942e-09,
+                -6.85049784856e-05
+              ],
+              "energy": 0.000376613714228,
+              "force_error": 1.12968472547e-08,
+              "moment_error": 2.89205462415e-09,
+              "stress_reference_error": 0.000136364310849,
+              "u_reference_error": 0.00238989223636,
+              "seconds": 3.60859981,
+              "mapping_jump_m": 0,
+              "junction_nodes": 0,
+              "discrete_interface": true
+            }
+          ]
+        },
+        "support": {
+          "status": "LOCAL_REFINEMENT_UNVERIFIED",
+          "scope": "this fixture and selected path only; not a design or peak-stress certificate",
+          "tolerance": 0.03,
+          "error_budget": {
+            "global_model_discretization": {
+              "stress_change": 0.005254938482679966,
+              "displacement_change": 0.011750117845144846,
+              "resolutions_m": [
+                0.006,
+                0.003
+              ],
+              "passed": true
+            },
+            "transfer": {
+              "maximum_equilibrium_discrepancy": 0.00859673798187,
+              "junction_nodes": 0,
+              "maximum_competing_wall_displacement_m": 0,
+              "all_discrete_sections": true,
+              "equilibrium_passed": true,
+              "junction_verified": true
+            },
+            "cut_location": {
+              "stress_spread": 0.0009493560558324352,
+              "displacement_spread": 0.007820526843439632,
+              "spans_m": [
+                0.018,
+                0.03,
+                0.042
+              ],
+              "passed": true
+            },
+            "local_T10_discretization": {
+              "numerical_evidence_verified_all_cuts": false,
+              "raw_peak_sequences": [
+                [
+                  25304113.1673,
+                  27094451.8763,
+                  56922263.8121
+                ],
+                [
+                  24986687.9597,
+                  26957026.3926,
+                  45931929.7351
+                ],
+                [
+                  24747646.3651,
+                  26866558.5188,
+                  34911507.1238
+                ]
+              ]
+            },
+            "full_solid_reference": {
+              "last_stress_change": 0.001095955648548176,
+              "maximum_selected_stress_discrepancy": 0.00455431787429,
+              "maximum_displacement_discrepancy": 0.0123132912099,
+              "passed": true
+            },
+            "hotspot_uncertainty": {
+              "status": "RAW_PEAK_NOT_CERTIFIED",
+              "scope": "selected through-thickness linearized path away from sharp corner; raw cut/support peak not substituted or waived"
+            }
+          },
+          "finest_levels": [
+            {
+              "kind": "local",
+              "family": 0,
+              "case": 1,
+              "role": 1,
+              "cut": 0,
+              "parent": 1,
+              "h": 0.0025,
+              "dofs": 14739,
+              "elements": 3072,
+              "stress": 25513464.4567,
+              "raw_peak": 56922263.8121,
+              "u": [
+                -1.39113340278e-10,
+                -8.23258325862e-11,
+                -5.08687001607e-06
+              ],
+              "energy": 0.000439593845231,
+              "force_error": 0.00699269701148,
+              "moment_error": 0.00859673798187,
+              "stress_reference_error": 0.00455431787429,
+              "u_reference_error": 0.0123132912099,
+              "seconds": 0.995379215,
+              "mapping_jump_m": 0,
+              "junction_nodes": 0,
+              "discrete_interface": true
+            },
+            {
+              "kind": "local",
+              "family": 0,
+              "case": 1,
+              "role": 1,
+              "cut": 1,
+              "parent": 1,
+              "h": 0.0025,
+              "dofs": 21675,
+              "elements": 4608,
+              "stress": 25511041.4596,
+              "raw_peak": 45931929.7351,
+              "u": [
+                -3.08110382374e-11,
+                2.404636117e-10,
+                -5.05734662656e-06
+              ],
+              "energy": 0.000612364719617,
+              "force_error": 0.00248643375071,
+              "moment_error": 0.00425634914566,
+              "stress_reference_error": 0.00445891600318,
+              "u_reference_error": 0.00643763093381,
+              "seconds": 1.9645794,
+              "mapping_jump_m": 0,
+              "junction_nodes": 0,
+              "discrete_interface": true
+            },
+            {
+              "kind": "local",
+              "family": 0,
+              "case": 1,
+              "role": 1,
+              "cut": 2,
+              "parent": 1,
+              "h": 0.0025,
+              "dofs": 30345,
+              "elements": 6528,
+              "stress": 25489266.0676,
+              "raw_peak": 34911507.1238,
+              "u": [
+                -3.17488809775e-11,
+                3.23052067405e-10,
+                -5.04739892483e-06
+              ],
+              "energy": 0.000716888437873,
+              "force_error": 0.00146820097923,
+              "moment_error": 0.00302185745276,
+              "stress_reference_error": 0.0036015426716,
+              "u_reference_error": 0.00445793890251,
+              "seconds": 3.28069273,
+              "mapping_jump_m": 0,
+              "junction_nodes": 0,
+              "discrete_interface": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "family": 1,
+      "case": 1,
+      "source": "docs/evidence/phase23-box-combined.jsonl",
+      "sha256": "78655b0bf838b42b6b86160b1edec785e2d9f2c6f7cb36001e3b657f96b1041e",
+      "roles": {
+        "load": {
+          "status": "JUNCTION_MAPPING_UNVERIFIED",
+          "scope": "this fixture and selected path only; not a design or peak-stress certificate",
+          "tolerance": 0.03,
+          "error_budget": {
+            "global_model_discretization": {
+              "stress_change": 0.00528226806334935,
+              "displacement_change": 0.021769775625658246,
+              "resolutions_m": [
+                0.006,
+                0.003
+              ],
+              "passed": true
+            },
+            "transfer": {
+              "maximum_equilibrium_discrepancy": 4.36720991851e-08,
+              "junction_nodes": 202,
+              "maximum_competing_wall_displacement_m": 4.27602930924e-09,
+              "all_discrete_sections": true,
+              "equilibrium_passed": true,
+              "junction_verified": false
+            },
+            "cut_location": {
+              "stress_spread": 0.01113721898642331,
+              "displacement_spread": 0.007048425707570208,
+              "spans_m": [
+                0.018,
+                0.03,
+                0.042
+              ],
+              "passed": true
+            },
+            "local_T10_discretization": {
+              "numerical_evidence_verified_all_cuts": false,
+              "raw_peak_sequences": [
+                [
+                  1587775.56986,
+                  1596815.26677,
+                  1883897.24226
+                ],
+                [
+                  2001806.66769,
+                  2023758.63331,
+                  2322802.11463
+                ],
+                [
+                  2436796.74837,
+                  2460914.67215,
+                  2854319.29943
+                ]
+              ]
+            },
+            "full_solid_reference": {
+              "last_stress_change": 0.0007708450383401483,
+              "maximum_selected_stress_discrepancy": 0.0110948517196,
+              "maximum_displacement_discrepancy": 0.0210837565513,
+              "passed": true
+            },
+            "hotspot_uncertainty": {
+              "status": "RAW_PEAK_NOT_CERTIFIED",
+              "scope": "selected through-thickness linearized path away from sharp corner; raw cut/support peak not substituted or waived"
+            }
+          },
+          "finest_levels": [
+            {
+              "kind": "local",
+              "family": 1,
+              "case": 1,
+              "role": 0,
+              "cut": 0,
+              "parent": 1,
+              "h": 0.003,
+              "dofs": 48960,
+              "elements": 10752,
+              "stress": 890203.145809,
+              "raw_peak": 1883897.24226,
+              "u": [
+                3.20219468949e-07,
+                -2.22803284502e-09,
+                -1.37856877558e-06
+              ],
+              "energy": 1.61805439927e-06,
+              "force_error": 4.36720991851e-08,
+              "moment_error": 7.18304880028e-09,
+              "stress_reference_error": 0.0110948517196,
+              "u_reference_error": 0.0210837565513,
+              "seconds": 8.86711736,
+              "mapping_jump_m": 3.58447938396e-09,
+              "junction_nodes": 202,
+              "discrete_interface": true
+            },
+            {
+              "kind": "local",
+              "family": 1,
+              "case": 1,
+              "role": 0,
+              "cut": 1,
+              "parent": 1,
+              "h": 0.003,
+              "dofs": 68544,
+              "elements": 15360,
+              "stress": 880275.500117,
+              "raw_peak": 2322802.11463,
+              "u": [
+                3.19441585475e-07,
+                -2.06962225059e-09,
+                -1.37490332453e-06
+              ],
+              "energy": 3.75575318696e-06,
+              "force_error": 1.57632792509e-08,
+              "moment_error": 1.71079652941e-09,
+              "stress_reference_error": 0.000180991885342,
+              "u_reference_error": 0.0183858564367,
+              "seconds": 15.3192792,
+              "mapping_jump_m": 3.8955992557e-09,
+              "junction_nodes": 202,
+              "discrete_interface": true
+            },
+            {
+              "kind": "local",
+              "family": 1,
+              "case": 1,
+              "role": 0,
+              "cut": 2,
+              "parent": 1,
+              "h": 0.003,
+              "dofs": 94656,
+              "elements": 21504,
+              "stress": 880397.960923,
+              "raw_peak": 2854319.29943,
+              "u": [
+                3.18364740341e-07,
+                -2.00335653052e-09,
+                -1.36884085965e-06
+              ],
+              "energy": 7.11659945156e-06,
+              "force_error": 1.4956641834e-08,
+              "moment_error": 1.2771022631e-09,
+              "stress_reference_error": 4.19006111648e-05,
+              "u_reference_error": 0.0139474188318,
+              "seconds": 24.0797691,
+              "mapping_jump_m": 4.27602930924e-09,
+              "junction_nodes": 202,
+              "discrete_interface": true
+            }
+          ]
+        },
+        "support": {
+          "status": "JUNCTION_MAPPING_UNVERIFIED",
+          "scope": "this fixture and selected path only; not a design or peak-stress certificate",
+          "tolerance": 0.03,
+          "error_budget": {
+            "global_model_discretization": {
+              "stress_change": 0.021916333203624145,
+              "displacement_change": 0.02670466253233146,
+              "resolutions_m": [
+                0.006,
+                0.003
+              ],
+              "passed": true
+            },
+            "transfer": {
+              "maximum_equilibrium_discrepancy": 0.0145134920582,
+              "junction_nodes": 202,
+              "maximum_competing_wall_displacement_m": 4.27602930924e-09,
+              "all_discrete_sections": true,
+              "equilibrium_passed": true,
+              "junction_verified": false
+            },
+            "cut_location": {
+              "stress_spread": 0.004032789840527064,
+              "displacement_spread": 0.005688649075757163,
+              "spans_m": [
+                0.018,
+                0.03,
+                0.042
+              ],
+              "passed": true
+            },
+            "local_T10_discretization": {
+              "numerical_evidence_verified_all_cuts": true,
+              "raw_peak_sequences": [
+                [
+                  2380210.23246,
+                  2394672.49783,
+                  3093353.39378
+                ],
+                [
+                  2219247.19522,
+                  2371495.13549,
+                  2523058.79839
+                ],
+                [
+                  2214809.17984,
+                  2360289.13712,
+                  2517488.54403
+                ]
+              ]
+            },
+            "full_solid_reference": {
+              "last_stress_change": 0.0014426797473674636,
+              "maximum_selected_stress_discrepancy": 0.0217033624381,
+              "maximum_displacement_discrepancy": 0.0329791979169,
+              "passed": true
+            },
+            "hotspot_uncertainty": {
+              "status": "RAW_PEAK_NOT_CERTIFIED",
+              "scope": "selected through-thickness linearized path away from sharp corner; raw cut/support peak not substituted or waived"
+            }
+          },
+          "finest_levels": [
+            {
+              "kind": "local",
+              "family": 1,
+              "case": 1,
+              "role": 1,
+              "cut": 0,
+              "parent": 1,
+              "h": 0.003,
+              "dofs": 42432,
+              "elements": 9216,
+              "stress": 1885370.5871,
+              "raw_peak": 3093353.39378,
+              "u": [
+                1.04136382257e-07,
+                -5.00085005984e-09,
+                -1.29204115204e-07
+              ],
+              "energy": 8.19757695054e-06,
+              "force_error": 0.0131502678921,
+              "moment_error": 0.0145134920582,
+              "stress_reference_error": 0.0175830475032,
+              "u_reference_error": 0.0329791979169,
+              "seconds": 5.46252386,
+              "mapping_jump_m": 4.27602930924e-09,
+              "junction_nodes": 202,
+              "discrete_interface": true
+            },
+            {
+              "kind": "local",
+              "family": 1,
+              "case": 1,
+              "role": 1,
+              "cut": 1,
+              "parent": 1,
+              "h": 0.003,
+              "dofs": 68544,
+              "elements": 15360,
+              "stress": 1891299.05897,
+              "raw_peak": 2523058.79839,
+              "u": [
+                1.041191583e-07,
+                -5.06029728938e-09,
+                -1.28632548024e-07
+              ],
+              "energy": 1.16254691652e-05,
+              "force_error": 0.0129512750146,
+              "moment_error": 0.00529252329254,
+              "stress_reference_error": 0.0207827964054,
+              "u_reference_error": 0.0298236500462,
+              "seconds": 12.3438641,
+              "mapping_jump_m": 3.8955992557e-09,
+              "junction_nodes": 202,
+              "discrete_interface": true
+            },
+            {
+              "kind": "local",
+              "family": 1,
+              "case": 1,
+              "role": 1,
+              "cut": 2,
+              "parent": 1,
+              "h": 0.003,
+              "dofs": 94656,
+              "elements": 21504,
+              "stress": 1893004.67713,
+              "raw_peak": 2517488.54403,
+              "u": [
+                1.04109119534e-07,
+                -5.06756291157e-09,
+                -1.28266674339e-07
+              ],
+              "energy": 1.38047076344e-05,
+              "force_error": 0.0136759499515,
+              "moment_error": 0.0017324553287,
+              "stress_reference_error": 0.0217033624381,
+              "u_reference_error": 0.0278543965317,
+              "seconds": 22.6051651,
+              "mapping_jump_m": 3.58447938396e-09,
+              "junction_nodes": 202,
+              "discrete_interface": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "submodel_validation_ready": false,
+  "scientific_gate": "Requires bending, combined load and junction fixtures, both end regions, and independent junction kinematics tests. Single selected-path agreement cannot establish general-use readiness."
+}

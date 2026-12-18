@@ -1,0 +1,763 @@
+{
+ "a": "tmp/phase21/campaign-a",
+ "b": "tmp/phase21/campaign-b",
+ "tolerance": 0.001,
+ "checks": {
+  "same_candidate_identities": {
+   "ok": false,
+   "detail": {
+    "only_a": [],
+    "only_b": [
+     "box-43fe20a7"
+    ],
+    "n": [
+     84,
+     85
+    ]
+   }
+  },
+  "same_evidence_class_for_every_candidate": {
+   "ok": true,
+   "detail": []
+  },
+  "same_reason_for_every_candidate": {
+   "ok": true,
+   "detail": []
+  },
+  "masses_identical": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "screening_deflections_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "same_fronts": {
+   "ok": false,
+   "detail": {
+    "a": {
+     "certified": [
+      "box-71b24d47",
+      "box-6a07051d",
+      "ibeam-ad2a7da7",
+      "channel-52664dc3"
+     ],
+     "exploratory": [
+      "box-4421e788",
+      "box-71b24d47",
+      "box-6a07051d",
+      "box-f0a54fef",
+      "box-791bc201",
+      "box-a2c65a38",
+      "box-6721369e",
+      "box-4de0025c",
+      "box-c372ca5d",
+      "ibeam-ad2a7da7",
+      "box-42e3c1d2",
+      "channel-52664dc3",
+      "box-b4f9eae4",
+      "box-3686701b",
+      "box-314e2917",
+      "ibeam-52cc3e84",
+      "ibeam-c694d68f",
+      "ibeam-cdf3f397",
+      "ibeam-a098ebc5",
+      "ibeam-83bf3f18",
+      "ibeam-19d34e30",
+      "ibeam-49370ac1",
+      "ibeam-be22692f"
+     ]
+    },
+    "b": {
+     "certified": [
+      "box-43fe20a7",
+      "box-71b24d47",
+      "box-6a07051d",
+      "ibeam-ad2a7da7",
+      "channel-52664dc3"
+     ],
+     "exploratory": [
+      "box-4421e788",
+      "box-43fe20a7",
+      "box-71b24d47",
+      "box-6a07051d",
+      "box-f0a54fef",
+      "box-791bc201",
+      "box-a2c65a38",
+      "box-6721369e",
+      "box-4de0025c",
+      "box-c372ca5d",
+      "ibeam-ad2a7da7",
+      "box-42e3c1d2",
+      "channel-52664dc3",
+      "box-b4f9eae4",
+      "box-3686701b",
+      "box-314e2917",
+      "ibeam-52cc3e84",
+      "ibeam-c694d68f",
+      "ibeam-cdf3f397",
+      "ibeam-a098ebc5",
+      "ibeam-83bf3f18",
+      "ibeam-19d34e30",
+      "ibeam-49370ac1",
+      "ibeam-be22692f"
+     ]
+    }
+   }
+  },
+  "box_verification_present_in_both": {
+   "ok": true
+  },
+  "box_same_certified_candidates": {
+   "ok": true,
+   "detail": {
+    "a": [
+     "box-6a07051d",
+     "box-71b24d47"
+    ],
+    "b": [
+     "box-6a07051d",
+     "box-71b24d47"
+    ]
+   }
+  },
+  "box-6a07051d_same_outcome": {
+   "ok": true,
+   "detail": {
+    "a": [
+     "FEASIBLE",
+     "ALL_EXPLICIT_GATES_PASSED"
+    ],
+    "b": [
+     "FEASIBLE",
+     "ALL_EXPLICIT_GATES_PASSED"
+    ]
+   }
+  },
+  "box-6a07051d_same_gate_statuses": {
+   "ok": true,
+   "detail": {
+    "a": {
+     "geometry": "PASS",
+     "displacement_vertical": "PASS",
+     "stress_nominal_support_vertical": "PASS",
+     "stress_nominal_support_lateral": "PASS",
+     "modal": "PASS",
+     "buckling_vertical": "PASS",
+     "buckling_lateral": "PASS",
+     "t10": "PASS"
+    },
+    "b": {
+     "geometry": "PASS",
+     "displacement_vertical": "PASS",
+     "stress_nominal_support_vertical": "PASS",
+     "stress_nominal_support_lateral": "PASS",
+     "modal": "PASS",
+     "buckling_vertical": "PASS",
+     "buckling_lateral": "PASS",
+     "t10": "PASS"
+    }
+   }
+  },
+  "box-6a07051d_displacement_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "box-6a07051d_stress_nominal_support_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "box-6a07051d_stress_nominal_support_lateral_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "box-6a07051d_modal_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "box-6a07051d_buckling_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "box-6a07051d_buckling_vertical_same_mode_status": {
+   "ok": true,
+   "detail": [
+    "TRACKED",
+    "TRACKED"
+   ]
+  },
+  "box-6a07051d_buckling_lateral_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "box-6a07051d_buckling_lateral_same_mode_status": {
+   "ok": true,
+   "detail": [
+    "TRACKED",
+    "TRACKED"
+   ]
+  },
+  "box-71b24d47_same_outcome": {
+   "ok": true,
+   "detail": {
+    "a": [
+     "FEASIBLE",
+     "ALL_EXPLICIT_GATES_PASSED"
+    ],
+    "b": [
+     "FEASIBLE",
+     "ALL_EXPLICIT_GATES_PASSED"
+    ]
+   }
+  },
+  "box-71b24d47_same_gate_statuses": {
+   "ok": true,
+   "detail": {
+    "a": {
+     "geometry": "PASS",
+     "displacement_vertical": "PASS",
+     "stress_nominal_support_vertical": "PASS",
+     "stress_nominal_support_lateral": "PASS",
+     "modal": "PASS",
+     "buckling_vertical": "PASS",
+     "buckling_lateral": "PASS",
+     "t10": "PASS"
+    },
+    "b": {
+     "geometry": "PASS",
+     "displacement_vertical": "PASS",
+     "stress_nominal_support_vertical": "PASS",
+     "stress_nominal_support_lateral": "PASS",
+     "modal": "PASS",
+     "buckling_vertical": "PASS",
+     "buckling_lateral": "PASS",
+     "t10": "PASS"
+    }
+   }
+  },
+  "box-71b24d47_displacement_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "box-71b24d47_stress_nominal_support_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "box-71b24d47_stress_nominal_support_lateral_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "box-71b24d47_modal_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "box-71b24d47_buckling_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "box-71b24d47_buckling_vertical_same_mode_status": {
+   "ok": true,
+   "detail": [
+    "TRACKED",
+    "TRACKED"
+   ]
+  },
+  "box-71b24d47_buckling_lateral_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "box-71b24d47_buckling_lateral_same_mode_status": {
+   "ok": true,
+   "detail": [
+    "TRACKED",
+    "TRACKED"
+   ]
+  },
+  "box_same_winner": {
+   "ok": true,
+   "detail": [
+    "box-71b24d47",
+    "box-71b24d47"
+   ]
+  },
+  "ibeam_verification_present_in_both": {
+   "ok": true
+  },
+  "ibeam_same_certified_candidates": {
+   "ok": true,
+   "detail": {
+    "a": [
+     "ibeam-80e8f024",
+     "ibeam-ad2a7da7"
+    ],
+    "b": [
+     "ibeam-80e8f024",
+     "ibeam-ad2a7da7"
+    ]
+   }
+  },
+  "ibeam-80e8f024_same_outcome": {
+   "ok": true,
+   "detail": {
+    "a": [
+     "FEASIBLE",
+     "ALL_EXPLICIT_GATES_PASSED"
+    ],
+    "b": [
+     "FEASIBLE",
+     "ALL_EXPLICIT_GATES_PASSED"
+    ]
+   }
+  },
+  "ibeam-80e8f024_same_gate_statuses": {
+   "ok": true,
+   "detail": {
+    "a": {
+     "geometry": "PASS",
+     "displacement_vertical": "PASS",
+     "stress_nominal_support_vertical": "PASS",
+     "stress_nominal_support_lateral": "PASS",
+     "modal": "PASS",
+     "buckling_vertical": "PASS",
+     "buckling_lateral": "PASS",
+     "t10": "NOT_REQUIRED"
+    },
+    "b": {
+     "geometry": "PASS",
+     "displacement_vertical": "PASS",
+     "stress_nominal_support_vertical": "PASS",
+     "stress_nominal_support_lateral": "PASS",
+     "modal": "PASS",
+     "buckling_vertical": "PASS",
+     "buckling_lateral": "PASS",
+     "t10": "NOT_REQUIRED"
+    }
+   }
+  },
+  "ibeam-80e8f024_displacement_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "ibeam-80e8f024_stress_nominal_support_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "ibeam-80e8f024_stress_nominal_support_lateral_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "ibeam-80e8f024_modal_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "ibeam-80e8f024_buckling_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "ibeam-80e8f024_buckling_vertical_same_mode_status": {
+   "ok": true,
+   "detail": [
+    "TRACKED_CLUSTER",
+    "TRACKED_CLUSTER"
+   ]
+  },
+  "ibeam-80e8f024_buckling_lateral_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "ibeam-80e8f024_buckling_lateral_same_mode_status": {
+   "ok": true,
+   "detail": [
+    "TRACKED_CLUSTER",
+    "TRACKED_CLUSTER"
+   ]
+  },
+  "ibeam-ad2a7da7_same_outcome": {
+   "ok": true,
+   "detail": {
+    "a": [
+     "FEASIBLE",
+     "ALL_EXPLICIT_GATES_PASSED"
+    ],
+    "b": [
+     "FEASIBLE",
+     "ALL_EXPLICIT_GATES_PASSED"
+    ]
+   }
+  },
+  "ibeam-ad2a7da7_same_gate_statuses": {
+   "ok": true,
+   "detail": {
+    "a": {
+     "geometry": "PASS",
+     "displacement_vertical": "PASS",
+     "stress_nominal_support_vertical": "PASS",
+     "stress_nominal_support_lateral": "PASS",
+     "modal": "PASS",
+     "buckling_vertical": "PASS",
+     "buckling_lateral": "PASS",
+     "t10": "NOT_REQUIRED"
+    },
+    "b": {
+     "geometry": "PASS",
+     "displacement_vertical": "PASS",
+     "stress_nominal_support_vertical": "PASS",
+     "stress_nominal_support_lateral": "PASS",
+     "modal": "PASS",
+     "buckling_vertical": "PASS",
+     "buckling_lateral": "PASS",
+     "t10": "NOT_REQUIRED"
+    }
+   }
+  },
+  "ibeam-ad2a7da7_displacement_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "ibeam-ad2a7da7_stress_nominal_support_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "ibeam-ad2a7da7_stress_nominal_support_lateral_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "ibeam-ad2a7da7_modal_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "ibeam-ad2a7da7_buckling_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "ibeam-ad2a7da7_buckling_vertical_same_mode_status": {
+   "ok": true,
+   "detail": [
+    "TRACKED",
+    "TRACKED"
+   ]
+  },
+  "ibeam-ad2a7da7_buckling_lateral_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "ibeam-ad2a7da7_buckling_lateral_same_mode_status": {
+   "ok": true,
+   "detail": [
+    "TRACKED_CLUSTER",
+    "TRACKED_CLUSTER"
+   ]
+  },
+  "ibeam_same_winner": {
+   "ok": true,
+   "detail": [
+    "ibeam-80e8f024",
+    "ibeam-80e8f024"
+   ]
+  },
+  "channel_verification_present_in_both": {
+   "ok": true
+  },
+  "channel_same_certified_candidates": {
+   "ok": true,
+   "detail": {
+    "a": [
+     "channel-52664dc3"
+    ],
+    "b": [
+     "channel-52664dc3"
+    ]
+   }
+  },
+  "channel-52664dc3_same_outcome": {
+   "ok": true,
+   "detail": {
+    "a": [
+     "FEASIBLE",
+     "ALL_EXPLICIT_GATES_PASSED"
+    ],
+    "b": [
+     "FEASIBLE",
+     "ALL_EXPLICIT_GATES_PASSED"
+    ]
+   }
+  },
+  "channel-52664dc3_same_gate_statuses": {
+   "ok": true,
+   "detail": {
+    "a": {
+     "geometry": "PASS",
+     "displacement_vertical": "PASS",
+     "stress_nominal_support_vertical": "PASS",
+     "stress_nominal_support_lateral": "PASS",
+     "modal": "PASS",
+     "buckling_vertical": "PASS",
+     "buckling_lateral": "PASS",
+     "t10": "NOT_REQUIRED"
+    },
+    "b": {
+     "geometry": "PASS",
+     "displacement_vertical": "PASS",
+     "stress_nominal_support_vertical": "PASS",
+     "stress_nominal_support_lateral": "PASS",
+     "modal": "PASS",
+     "buckling_vertical": "PASS",
+     "buckling_lateral": "PASS",
+     "t10": "NOT_REQUIRED"
+    }
+   }
+  },
+  "channel-52664dc3_displacement_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "channel-52664dc3_stress_nominal_support_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "channel-52664dc3_stress_nominal_support_lateral_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "channel-52664dc3_modal_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "channel-52664dc3_buckling_vertical_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "channel-52664dc3_buckling_vertical_same_mode_status": {
+   "ok": true,
+   "detail": [
+    "TRACKED",
+    "TRACKED"
+   ]
+  },
+  "channel-52664dc3_buckling_lateral_bound_within_tolerance": {
+   "ok": true,
+   "detail": 0.0
+  },
+  "channel-52664dc3_buckling_lateral_same_mode_status": {
+   "ok": true,
+   "detail": [
+    "TRACKED",
+    "TRACKED"
+   ]
+  },
+  "channel_same_winner": {
+   "ok": true,
+   "detail": [
+    "channel-52664dc3",
+    "channel-52664dc3"
+   ]
+  },
+  "same_robust_winner": {
+   "ok": true,
+   "detail": [
+    "box-43fe20a7",
+    "box-43fe20a7"
+   ]
+  },
+  "box_robust_sample_identical": {
+   "ok": true,
+   "detail": [
+    40,
+    40
+   ]
+  },
+  "box_robust_model_estimate_within_tolerance": {
+   "ok": true
+  },
+  "ibeam_robust_sample_identical": {
+   "ok": true,
+   "detail": [
+    26,
+    26
+   ]
+  },
+  "ibeam_robust_model_estimate_within_tolerance": {
+   "ok": true
+  },
+  "channel_robust_sample_identical": {
+   "ok": true,
+   "detail": [
+    40,
+    40
+   ]
+  },
+  "channel_robust_model_estimate_within_tolerance": {
+   "ok": true
+  },
+  "same_committed_candidate": {
+   "ok": true,
+   "detail": [
+    "box-43fe20a7",
+    "box-43fe20a7"
+   ]
+  },
+  "both_commits_consistent": {
+   "ok": false
+  },
+  "same_audit_counts": {
+   "ok": true,
+   "detail": [
+    {
+     "promoted": {
+      "checks": 12,
+      "misses": 0,
+      "binomial_tail": 1.0000000000000004,
+      "tripped": false
+     },
+     "rejected": {
+      "checks": 16,
+      "misses": 0,
+      "binomial_tail": 1.0000000000000004,
+      "tripped": false
+     }
+    },
+    {
+     "promoted": {
+      "checks": 12,
+      "misses": 0,
+      "binomial_tail": 1.0000000000000004,
+      "tripped": false
+     },
+     "rejected": {
+      "checks": 16,
+      "misses": 0,
+      "binomial_tail": 1.0000000000000004,
+      "tripped": false
+     }
+    }
+   ]
+  }
+ },
+ "differences": [
+  {
+   "check": "same_candidate_identities",
+   "detail": {
+    "only_a": [],
+    "only_b": [
+     "box-43fe20a7"
+    ],
+    "n": [
+     84,
+     85
+    ]
+   }
+  },
+  {
+   "check": "same_fronts",
+   "detail": {
+    "a": {
+     "certified": [
+      "box-71b24d47",
+      "box-6a07051d",
+      "ibeam-ad2a7da7",
+      "channel-52664dc3"
+     ],
+     "exploratory": [
+      "box-4421e788",
+      "box-71b24d47",
+      "box-6a07051d",
+      "box-f0a54fef",
+      "box-791bc201",
+      "box-a2c65a38",
+      "box-6721369e",
+      "box-4de0025c",
+      "box-c372ca5d",
+      "ibeam-ad2a7da7",
+      "box-42e3c1d2",
+      "channel-52664dc3",
+      "box-b4f9eae4",
+      "box-3686701b",
+      "box-314e2917",
+      "ibeam-52cc3e84",
+      "ibeam-c694d68f",
+      "ibeam-cdf3f397",
+      "ibeam-a098ebc5",
+      "ibeam-83bf3f18",
+      "ibeam-19d34e30",
+      "ibeam-49370ac1",
+      "ibeam-be22692f"
+     ]
+    },
+    "b": {
+     "certified": [
+      "box-43fe20a7",
+      "box-71b24d47",
+      "box-6a07051d",
+      "ibeam-ad2a7da7",
+      "channel-52664dc3"
+     ],
+     "exploratory": [
+      "box-4421e788",
+      "box-43fe20a7",
+      "box-71b24d47",
+      "box-6a07051d",
+      "box-f0a54fef",
+      "box-791bc201",
+      "box-a2c65a38",
+      "box-6721369e",
+      "box-4de0025c",
+      "box-c372ca5d",
+      "ibeam-ad2a7da7",
+      "box-42e3c1d2",
+      "channel-52664dc3",
+      "box-b4f9eae4",
+      "box-3686701b",
+      "box-314e2917",
+      "ibeam-52cc3e84",
+      "ibeam-c694d68f",
+      "ibeam-cdf3f397",
+      "ibeam-a098ebc5",
+      "ibeam-83bf3f18",
+      "ibeam-19d34e30",
+      "ibeam-49370ac1",
+      "ibeam-be22692f"
+     ]
+    }
+   }
+  },
+  {
+   "check": "both_commits_consistent",
+   "detail": null
+  }
+ ],
+ "gate_bound_relative_differences": {
+  "displacement_vertical": {
+   "n": 5,
+   "max": 0.0,
+   "mean": 0.0
+  },
+  "stress_nominal_support_vertical": {
+   "n": 5,
+   "max": 0.0,
+   "mean": 0.0
+  },
+  "stress_nominal_support_lateral": {
+   "n": 5,
+   "max": 0.0,
+   "mean": 0.0
+  },
+  "modal": {
+   "n": 5,
+   "max": 0.0,
+   "mean": 0.0
+  },
+  "buckling_vertical": {
+   "n": 5,
+   "max": 0.0,
+   "mean": 0.0
+  },
+  "buckling_lateral": {
+   "n": 5,
+   "max": 0.0,
+   "mean": 0.0
+  }
+ },
+ "identical": false,
+ "checks_total": 75,
+ "checks_failed": 3
+}

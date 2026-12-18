@@ -1,0 +1,124 @@
+{
+ "directory": "build/autodesign/campaign1",
+ "checks": {
+  "identities_are_stable_digests": {
+   "ok": true
+  },
+  "certified_front_recomputed_equals_stored": {
+   "ok": true,
+   "detail": {
+    "recomputed": [
+     "box-291f30f1",
+     "ibeam-22be8333",
+     "ibeam-f77f7cc9"
+    ],
+    "stored": [
+     "box-291f30f1",
+     "ibeam-22be8333",
+     "ibeam-f77f7cc9"
+    ]
+   }
+  },
+  "exploratory_front_recomputed_equals_stored": {
+   "ok": true
+  },
+  "certified_front_only_certified": {
+   "ok": true,
+   "detail": [
+    "CERTIFIED"
+   ]
+  },
+  "no_infeasible_or_censored_in_any_front": {
+   "ok": true
+  },
+  "every_certified_record_has_all_required_gates_pass": {
+   "ok": true,
+   "detail": []
+  },
+  "verified_rows_without_certified_archive_record": {
+   "ok": true,
+   "detail": []
+  },
+  "no_certified_candidate_displaced_by_an_unverified_one": {
+   "ok": true,
+   "detail": []
+  },
+  "no_screened_dominates_certified": {
+   "ok": true
+  },
+  "infeasible_reasons_are_established": {
+   "ok": true,
+   "detail": {
+    "BEAM_FREQUENCY": 10,
+    "BEAM_DEFLECTION": 6,
+    "F2_F1": 115,
+    "F2_DISP_V": 42,
+    "F2_STRESS_L": 122,
+    "F3_VIOLATION": 4
+   }
+  },
+  "censored_candidates_have_no_violation_value": {
+   "ok": true,
+   "detail": 0
+  },
+  "no_evidence_factor_learned_from_a_censored_row": {
+   "ok": false,
+   "detail": [
+    "channel-5bfa5b28",
+    "channel-e6df02f2",
+    "channel-59306602",
+    "channel-e3c426e7",
+    "channel-fb5f49e0"
+   ]
+  },
+  "no_timeout_became_infeasible": {
+   "ok": true,
+   "detail": []
+  },
+  "no_solver_failure_became_infeasible": {
+   "ok": true
+  },
+  "unverified_candidates_stay_screened_with_attempt": {
+   "ok": true,
+   "detail": [
+    "box-6b61a8cc",
+    "box-a2d13552",
+    "box-41ae5b28",
+    "box-6f66980a",
+    "box-65ff3287"
+   ]
+  },
+  "every_cost_skip_rests_on_a_certified_dominating_leader": {
+   "ok": true,
+   "detail": []
+  }
+ },
+ "notes": [
+  {
+   "lighter_unverified_on_exploratory_front_than_a_certified_of_the_same_family": 132,
+   "meaning": "lighter hypotheses stay visible in the exploratory front; none of them removes a certified candidate (checked above)"
+  },
+  {
+   "cost_skips": []
+  }
+ ],
+ "counts": {
+  "archive_records": 2081,
+  "by_status": {
+   "CERTIFIED": 3,
+   "SCREENED": 1779,
+   "INFEASIBLE": 299,
+   "TIMEOUT": 0,
+   "SOLVER_FAILED": 0,
+   "MODEL_INVALID": 0
+  },
+  "certified_front": [
+   "box-291f30f1",
+   "ibeam-22be8333",
+   "ibeam-f77f7cc9"
+  ],
+  "exploratory_front_size": 190,
+  "verification_rows": 48
+ },
+ "passed": false
+}

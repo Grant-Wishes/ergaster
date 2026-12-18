@@ -1,0 +1,414 @@
+{
+ "etas": [
+  0.0003,
+  0.0001,
+  3e-05,
+  1e-05,
+  1e-06,
+  0.0
+ ],
+ "designs": {
+  "box-291f30f1": {
+   "0.0003": {
+    "ORDER_OUT_OF_RANGE": 470,
+    "OSCILLATORY": 374,
+    "ORDERS_INCOHERENT": 36
+   },
+   "0.0001": {
+    "ORDER_OUT_OF_RANGE": 423,
+    "OSCILLATORY": 372,
+    "ORDERS_INCOHERENT": 76,
+    "BOUNDED": 9
+   },
+   "3e-05": {
+    "ORDER_OUT_OF_RANGE": 378,
+    "OSCILLATORY": 372,
+    "BOUNDED": 93,
+    "ORDERS_INCOHERENT": 37
+   },
+   "1e-05": {
+    "ORDER_OUT_OF_RANGE": 357,
+    "OSCILLATORY": 372,
+    "BOUNDED": 125,
+    "ORDERS_INCOHERENT": 26
+   },
+   "1e-06": {
+    "ORDER_OUT_OF_RANGE": 346,
+    "OSCILLATORY": 372,
+    "BOUNDED": 145,
+    "ORDERS_INCOHERENT": 17
+   },
+   "0.0": {
+    "ORDER_OUT_OF_RANGE": 346,
+    "OSCILLATORY": 372,
+    "BOUNDED": 145,
+    "ORDERS_INCOHERENT": 17
+   }
+  },
+  "ibeam-22be8333": {
+   "0.0003": {
+    "OSCILLATORY": 542,
+    "ORDER_OUT_OF_RANGE": 508,
+    "ORDERS_INCOHERENT": 104,
+    "BOUNDED": 4,
+    "BAND_TOO_WIDE": 2
+   },
+   "0.0001": {
+    "OSCILLATORY": 539,
+    "ORDER_OUT_OF_RANGE": 453,
+    "ORDERS_INCOHERENT": 143,
+    "BOUNDED": 23,
+    "BAND_TOO_WIDE": 2
+   },
+   "3e-05": {
+    "OSCILLATORY": 538,
+    "ORDER_OUT_OF_RANGE": 406,
+    "ORDERS_INCOHERENT": 118,
+    "BOUNDED": 96,
+    "BAND_TOO_WIDE": 2
+   },
+   "1e-05": {
+    "OSCILLATORY": 538,
+    "ORDER_OUT_OF_RANGE": 388,
+    "ORDERS_INCOHERENT": 83,
+    "BOUNDED": 149,
+    "BAND_TOO_WIDE": 2
+   },
+   "1e-06": {
+    "OSCILLATORY": 538,
+    "ORDER_OUT_OF_RANGE": 382,
+    "ORDERS_INCOHERENT": 68,
+    "BOUNDED": 170,
+    "BAND_TOO_WIDE": 2
+   },
+   "0.0": {
+    "OSCILLATORY": 538,
+    "ORDER_OUT_OF_RANGE": 381,
+    "ORDERS_INCOHERENT": 67,
+    "BOUNDED": 172,
+    "BAND_TOO_WIDE": 2
+   }
+  },
+  "ibeam-f77f7cc9": {
+   "0.0003": {
+    "ORDER_OUT_OF_RANGE": 553,
+    "ORDERS_INCOHERENT": 71,
+    "OSCILLATORY": 531,
+    "BOUNDED": 1,
+    "BAND_TOO_WIDE": 4
+   },
+   "0.0001": {
+    "ORDER_OUT_OF_RANGE": 518,
+    "ORDERS_INCOHERENT": 92,
+    "OSCILLATORY": 528,
+    "BOUNDED": 17,
+    "BAND_TOO_WIDE": 5
+   },
+   "3e-05": {
+    "ORDER_OUT_OF_RANGE": 457,
+    "ORDERS_INCOHERENT": 89,
+    "OSCILLATORY": 528,
+    "BOUNDED": 81,
+    "BAND_TOO_WIDE": 5
+   },
+   "1e-05": {
+    "ORDER_OUT_OF_RANGE": 447,
+    "BOUNDED": 114,
+    "ORDERS_INCOHERENT": 66,
+    "OSCILLATORY": 528,
+    "BAND_TOO_WIDE": 5
+   },
+   "1e-06": {
+    "ORDER_OUT_OF_RANGE": 438,
+    "BOUNDED": 137,
+    "ORDERS_INCOHERENT": 52,
+    "OSCILLATORY": 528,
+    "BAND_TOO_WIDE": 5
+   },
+   "0.0": {
+    "ORDER_OUT_OF_RANGE": 436,
+    "BOUNDED": 139,
+    "ORDERS_INCOHERENT": 52,
+    "OSCILLATORY": 528,
+    "BAND_TOO_WIDE": 5
+   }
+  },
+  "box-85b1431c": {
+   "0.0003": {
+    "ORDER_OUT_OF_RANGE": 462,
+    "OSCILLATORY": 521,
+    "ORDERS_INCOHERENT": 41
+   },
+   "0.0001": {
+    "ORDER_OUT_OF_RANGE": 414,
+    "OSCILLATORY": 521,
+    "ORDERS_INCOHERENT": 79,
+    "BOUNDED": 10
+   },
+   "3e-05": {
+    "ORDER_OUT_OF_RANGE": 374,
+    "OSCILLATORY": 521,
+    "BOUNDED": 78,
+    "ORDERS_INCOHERENT": 51
+   },
+   "1e-05": {
+    "ORDER_OUT_OF_RANGE": 345,
+    "OSCILLATORY": 521,
+    "BOUNDED": 117,
+    "ORDERS_INCOHERENT": 41
+   },
+   "1e-06": {
+    "ORDER_OUT_OF_RANGE": 341,
+    "OSCILLATORY": 521,
+    "BOUNDED": 130,
+    "ORDERS_INCOHERENT": 32
+   },
+   "0.0": {
+    "ORDER_OUT_OF_RANGE": 340,
+    "OSCILLATORY": 521,
+    "BOUNDED": 133,
+    "ORDERS_INCOHERENT": 30
+   }
+  }
+ },
+ "series_total": {
+  "0.0003": {
+   "ORDER_OUT_OF_RANGE": 1993,
+   "OSCILLATORY": 1968,
+   "ORDERS_INCOHERENT": 252,
+   "BOUNDED": 5,
+   "BAND_TOO_WIDE": 6
+  },
+  "0.0001": {
+   "ORDER_OUT_OF_RANGE": 1808,
+   "OSCILLATORY": 1960,
+   "ORDERS_INCOHERENT": 390,
+   "BOUNDED": 59,
+   "BAND_TOO_WIDE": 7
+  },
+  "3e-05": {
+   "ORDER_OUT_OF_RANGE": 1615,
+   "OSCILLATORY": 1959,
+   "BOUNDED": 348,
+   "ORDERS_INCOHERENT": 295,
+   "BAND_TOO_WIDE": 7
+  },
+  "1e-05": {
+   "ORDER_OUT_OF_RANGE": 1537,
+   "OSCILLATORY": 1959,
+   "BOUNDED": 505,
+   "ORDERS_INCOHERENT": 216,
+   "BAND_TOO_WIDE": 7
+  },
+  "1e-06": {
+   "ORDER_OUT_OF_RANGE": 1507,
+   "OSCILLATORY": 1959,
+   "BOUNDED": 582,
+   "ORDERS_INCOHERENT": 169,
+   "BAND_TOO_WIDE": 7
+  },
+  "0.0": {
+   "ORDER_OUT_OF_RANGE": 1503,
+   "OSCILLATORY": 1959,
+   "BOUNDED": 589,
+   "ORDERS_INCOHERENT": 166,
+   "BAND_TOO_WIDE": 7
+  }
+ },
+ "lines_total": {
+  "0.0003": {
+   "lines_not": 1320
+  },
+  "0.0001": {
+   "lines_not": 1319,
+   "lines_all_series_bounded": 1
+  },
+  "3e-05": {
+   "lines_not": 1306,
+   "lines_all_series_bounded": 14
+  },
+  "1e-05": {
+   "lines_not": 1282,
+   "lines_all_series_bounded": 38
+  },
+  "1e-06": {
+   "lines_not": 1267,
+   "lines_all_series_bounded": 53
+  },
+  "0.0": {
+   "lines_not": 1266,
+   "lines_all_series_bounded": 54
+  }
+ },
+ "scatter_at_policy_eta": {
+  "ORDER_OUT_OF_RANGE": {
+   "n": 1993,
+   "largest_increment_over_value": {
+    "median": 0.0027959127747697876,
+    "q90": 0.011148384588373394
+   },
+   "last_increment_over_value": {
+    "median": 0.001339358532225895,
+    "q90": 0.0031371374796138737
+   }
+  },
+  "OSCILLATORY": {
+   "n": 1968,
+   "largest_increment_over_value": {
+    "median": 0.0023030068977184116,
+    "q90": 0.01673959459575514
+   },
+   "last_increment_over_value": {
+    "median": 0.0005341884929270357,
+    "q90": 0.0024457036872581875
+   }
+  },
+  "ORDERS_INCOHERENT": {
+   "n": 252,
+   "largest_increment_over_value": {
+    "median": 0.0047896536805175065,
+    "q90": 0.027986522026589154
+   },
+   "last_increment_over_value": {
+    "median": 0.0018445855909582894,
+    "q90": 0.005385688488820793
+   }
+  },
+  "BOUNDED": {
+   "n": 5,
+   "largest_increment_over_value": {
+    "median": 0.038313672227015746,
+    "q90": 0.046235151282351145
+   },
+   "last_increment_over_value": {
+    "median": 0.009038563091644268,
+    "q90": 0.012763576087561592
+   }
+  },
+  "BAND_TOO_WIDE": {
+   "n": 6,
+   "largest_increment_over_value": {
+    "median": 0.10220203687215546,
+    "q90": 0.21942886950740292
+   },
+   "last_increment_over_value": {
+    "median": 0.02975602413242032,
+    "q90": 0.03284436506643822
+   }
+  }
+ },
+ "by_series_kind": {
+  "0.0003": {
+   "m:BAND_TOO_WIDE": 6,
+   "m:BOUNDED": 1,
+   "m:ORDERS_INCOHERENT": 70,
+   "m:ORDER_OUT_OF_RANGE": 630,
+   "m:OSCILLATORY": 613,
+   "mb:BOUNDED": 4,
+   "mb:ORDERS_INCOHERENT": 142,
+   "mb:ORDER_OUT_OF_RANGE": 679,
+   "mb:OSCILLATORY": 495,
+   "nodal_m:ORDERS_INCOHERENT": 17,
+   "nodal_m:ORDER_OUT_OF_RANGE": 316,
+   "nodal_m:OSCILLATORY": 459,
+   "nodal_mb:ORDERS_INCOHERENT": 23,
+   "nodal_mb:ORDER_OUT_OF_RANGE": 368,
+   "nodal_mb:OSCILLATORY": 401
+  },
+  "0.0001": {
+   "m:BAND_TOO_WIDE": 7,
+   "m:BOUNDED": 6,
+   "m:ORDERS_INCOHERENT": 112,
+   "m:ORDER_OUT_OF_RANGE": 588,
+   "m:OSCILLATORY": 607,
+   "mb:BOUNDED": 48,
+   "mb:ORDERS_INCOHERENT": 181,
+   "mb:ORDER_OUT_OF_RANGE": 597,
+   "mb:OSCILLATORY": 494,
+   "nodal_m:BOUNDED": 2,
+   "nodal_m:ORDERS_INCOHERENT": 44,
+   "nodal_m:ORDER_OUT_OF_RANGE": 287,
+   "nodal_m:OSCILLATORY": 459,
+   "nodal_mb:BOUNDED": 3,
+   "nodal_mb:ORDERS_INCOHERENT": 53,
+   "nodal_mb:ORDER_OUT_OF_RANGE": 336,
+   "nodal_mb:OSCILLATORY": 400
+  },
+  "3e-05": {
+   "m:BAND_TOO_WIDE": 7,
+   "m:BOUNDED": 80,
+   "m:ORDERS_INCOHERENT": 103,
+   "m:ORDER_OUT_OF_RANGE": 524,
+   "m:OSCILLATORY": 606,
+   "mb:BOUNDED": 167,
+   "mb:ORDERS_INCOHERENT": 129,
+   "mb:ORDER_OUT_OF_RANGE": 530,
+   "mb:OSCILLATORY": 494,
+   "nodal_m:BOUNDED": 44,
+   "nodal_m:ORDERS_INCOHERENT": 29,
+   "nodal_m:ORDER_OUT_OF_RANGE": 260,
+   "nodal_m:OSCILLATORY": 459,
+   "nodal_mb:BOUNDED": 57,
+   "nodal_mb:ORDERS_INCOHERENT": 34,
+   "nodal_mb:ORDER_OUT_OF_RANGE": 301,
+   "nodal_mb:OSCILLATORY": 400
+  },
+  "1e-05": {
+   "m:BAND_TOO_WIDE": 7,
+   "m:BOUNDED": 132,
+   "m:ORDERS_INCOHERENT": 82,
+   "m:ORDER_OUT_OF_RANGE": 493,
+   "m:OSCILLATORY": 606,
+   "mb:BOUNDED": 226,
+   "mb:ORDERS_INCOHERENT": 99,
+   "mb:ORDER_OUT_OF_RANGE": 501,
+   "mb:OSCILLATORY": 494,
+   "nodal_m:BOUNDED": 64,
+   "nodal_m:ORDERS_INCOHERENT": 18,
+   "nodal_m:ORDER_OUT_OF_RANGE": 251,
+   "nodal_m:OSCILLATORY": 459,
+   "nodal_mb:BOUNDED": 83,
+   "nodal_mb:ORDERS_INCOHERENT": 17,
+   "nodal_mb:ORDER_OUT_OF_RANGE": 292,
+   "nodal_mb:OSCILLATORY": 400
+  },
+  "1e-06": {
+   "m:BAND_TOO_WIDE": 7,
+   "m:BOUNDED": 169,
+   "m:ORDERS_INCOHERENT": 59,
+   "m:ORDER_OUT_OF_RANGE": 479,
+   "m:OSCILLATORY": 606,
+   "mb:BOUNDED": 255,
+   "mb:ORDERS_INCOHERENT": 81,
+   "mb:ORDER_OUT_OF_RANGE": 490,
+   "mb:OSCILLATORY": 494,
+   "nodal_m:BOUNDED": 69,
+   "nodal_m:ORDERS_INCOHERENT": 15,
+   "nodal_m:ORDER_OUT_OF_RANGE": 249,
+   "nodal_m:OSCILLATORY": 459,
+   "nodal_mb:BOUNDED": 89,
+   "nodal_mb:ORDERS_INCOHERENT": 14,
+   "nodal_mb:ORDER_OUT_OF_RANGE": 289,
+   "nodal_mb:OSCILLATORY": 400
+  },
+  "0.0": {
+   "m:BAND_TOO_WIDE": 7,
+   "m:BOUNDED": 172,
+   "m:ORDERS_INCOHERENT": 57,
+   "m:ORDER_OUT_OF_RANGE": 478,
+   "m:OSCILLATORY": 606,
+   "mb:BOUNDED": 258,
+   "mb:ORDERS_INCOHERENT": 80,
+   "mb:ORDER_OUT_OF_RANGE": 488,
+   "mb:OSCILLATORY": 494,
+   "nodal_m:BOUNDED": 70,
+   "nodal_m:ORDERS_INCOHERENT": 15,
+   "nodal_m:ORDER_OUT_OF_RANGE": 248,
+   "nodal_m:OSCILLATORY": 459,
+   "nodal_mb:BOUNDED": 89,
+   "nodal_mb:ORDERS_INCOHERENT": 14,
+   "nodal_mb:ORDER_OUT_OF_RANGE": 289,
+   "nodal_mb:OSCILLATORY": 400
+  }
+ }
+}

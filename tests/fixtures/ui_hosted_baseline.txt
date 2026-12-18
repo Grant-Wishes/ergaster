@@ -1,0 +1,30 @@
+study: mechanics @ 1024x640 | cut=0 outside=0 under_status=0
+study: mechanics @ 1280x800 | cut=0 outside=0 under_status=0
+study: mechanics @ 1440x900 | cut=0 outside=0 under_status=0
+study: mechanics @ 1920x1080 | cut=0 outside=0 under_status=0
+study: mechanics @ 2560x1440 | cut=0 outside=0 under_status=0
+study: thermal @ 1024x640 | cut=2 outside=1 under_status=0
+study: thermal @ 1280x800 | cut=0 outside=0 under_status=0
+study: thermal @ 1440x900 | cut=0 outside=0 under_status=0
+study: thermal @ 1920x1080 | cut=0 outside=0 under_status=0
+study: thermal @ 2560x1440 | cut=0 outside=0 under_status=0
+study: fluids @ 1024x640 | cut=0 outside=0 under_status=0
+study: fluids @ 1280x800 | cut=0 outside=0 under_status=0
+study: fluids @ 1440x900 | cut=0 outside=0 under_status=0
+study: fluids @ 1920x1080 | cut=0 outside=0 under_status=0
+study: fluids @ 2560x1440 | cut=0 outside=0 under_status=0
+result: mechanics @ 1024x640 | cut=0 outside=0 under_status=0
+result: mechanics @ 1280x800 | cut=0 outside=0 under_status=0
+result: mechanics @ 1440x900 | cut=0 outside=0 under_status=0
+result: mechanics @ 1920x1080 | cut=0 outside=0 under_status=0
+result: mechanics @ 2560x1440 | cut=0 outside=0 under_status=0
+model: thermal network @ 1024x640 | cut=2 outside=1 under_status=0
+model: thermal network @ 1280x800 | cut=0 outside=0 under_status=0
+model: thermal network @ 1440x900 | cut=0 outside=0 under_status=0
+model: thermal network @ 1920x1080 | cut=0 outside=0 under_status=0
+model: thermal network @ 2560x1440 | cut=0 outside=0 under_status=0
+model: fluid network @ 1024x640 | cut=0 outside=0 under_status=0
+model: fluid network @ 1280x800 | cut=0 outside=0 under_status=0
+model: fluid network @ 1440x900 | cut=0 outside=0 under_status=0
+model: fluid network @ 1920x1080 | cut=0 outside=0 under_status=0
+model: fluid network @ 2560x1440 | cut=0 outside=0 under_status=0

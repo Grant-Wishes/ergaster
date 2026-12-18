@@ -1,0 +1,1323 @@
+{
+ "campaign": "AutoDesign campaign 1",
+ "invocations": [
+  {
+   "pid": 1109167,
+   "status": "killed",
+   "orphans_reaped": 0
+  },
+  {
+   "pid": 1168164,
+   "status": "killed",
+   "orphans_reaped": 3
+  },
+  {
+   "pid": 1170632,
+   "status": "killed",
+   "orphans_reaped": 3
+  },
+  {
+   "pid": 1228942,
+   "status": "completed",
+   "orphans_reaped": 3
+  },
+  {
+   "pid": 1257173,
+   "status": "failed",
+   "orphans_reaped": 0
+  },
+  {
+   "pid": 1284060,
+   "status": "failed",
+   "orphans_reaped": 0
+  },
+  {
+   "pid": 1284694,
+   "status": "completed",
+   "orphans_reaped": 0
+  },
+  {
+   "pid": 1284733,
+   "status": "finalization",
+   "orphans_reaped": 0
+  }
+ ],
+ "settings": {
+  "pop": 32,
+  "gens": 16,
+  "rounds": 2,
+  "refine_pop": 24,
+  "refine_gens": 8,
+  "promote": 18,
+  "calibrate_samples": 8,
+  "verify_k": {
+   "box": 3,
+   "ibeam": 3,
+   "channel": 3
+  },
+  "verify_rounds": 3,
+  "family_floor": 1,
+  "dominance": "certified",
+  "cert_workers": 4,
+  "budget_scale": 1.0,
+  "robust_geometry": 40,
+  "robust_scale": 100,
+  "robust_k": 3,
+  "robust_rounds": 2,
+  "robust_target": 0.99,
+  "buckling_order_margin": 1.25,
+  "completion_rounds": 1,
+  "robust_search": "if_needed",
+  "trap_pop": 32,
+  "trap_gens": 12,
+  "audit_rejections": 12,
+  "audit_stress_refine": 0,
+  "bands": "/data/lab/docs/evidence/phase21-f2-calibration.json"
+ },
+ "families": {
+  "box": {
+   "generated": 760,
+   "unique_evaluated": 693,
+   "status_counts": {
+    "CERTIFIED": 1,
+    "SCREENED": 676,
+    "INFEASIBLE": 16,
+    "TIMEOUT": 0,
+    "SOLVER_FAILED": 0,
+    "MODEL_INVALID": 0
+   },
+   "promoted_to_F3": 36,
+   "feasible_at_F3": 36,
+   "certification_attempts": 6,
+   "certified": 1,
+   "attempt_outcomes": {
+    "FEASIBLE": 1,
+    "UNVERIFIED": 5
+   },
+   "infeasible_attempts": 0,
+   "unverified_attempts": 5,
+   "timeouts": 0,
+   "solver_failures_in_ledger": 0,
+   "screening_rejections_F2": 0,
+   "lightest_exploratory_mass_kg": 0.15580816254596638,
+   "lightest_exploratory_id": "box-6b61a8cc",
+   "lightest_certified_mass_kg": 0.18212284811276994,
+   "best_certified": "box-291f30f1",
+   "nominal_winner": "box-291f30f1",
+   "cost_skip": null,
+   "rounds": 2,
+   "unverified_reasons": {
+    "buckling_lateral,buckling_vertical": 5
+   },
+   "selected": {
+    "id": "box-291f30f1",
+    "design_mm": {
+     "H": 59.458991110654324,
+     "W": 25.563596861470938,
+     "tf": 2.111464158162142,
+     "tw": 1.4651514028344514
+    },
+    "mass_kg": 0.18212284811276994,
+    "gates": {
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "fine": 0.0006391096335605308,
+      "conservative": 0.0006411719114653943
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 58113019.31705917,
+      "conservative": 58224320.22947291,
+      "stress_status": "CONVERGED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 110026389.15899727,
+      "conservative": 110566289.59982568,
+      "stress_status": "CONVERGED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "fine": 447.902355765748,
+      "conservative": 446.1305045201235,
+      "mode_status": "TRACKED"
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 27.473472758657532,
+      "conservative": 26.706389500256808,
+      "mode_status": "MODE_ORDER_CHANGED"
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 3.453172752053289,
+      "conservative": 3.407685325092753,
+      "mode_status": "TRACKED"
+     },
+     "t10": "PASS"
+    },
+    "selective_t10": null,
+    "certification_seconds": 344.1493255752139
+   },
+   "attempts": [
+    {
+     "id": "box-6b61a8cc",
+     "mass_kg": 0.15580816254596638,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 644.4212039599661,
+     "open_gates": {
+      "buckling_vertical": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "box-a2d13552",
+     "mass_kg": 0.15763260772514226,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 683.0683441988658,
+     "open_gates": {
+      "buckling_vertical": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "box-41ae5b28",
+     "mass_kg": 0.16498123569243497,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 693.8056328909006,
+     "open_gates": {
+      "buckling_vertical": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "box-6f66980a",
+     "mass_kg": 0.17931030180088747,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 712.3130380141083,
+     "open_gates": {
+      "buckling_vertical": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "box-291f30f1",
+     "mass_kg": 0.18212284811276994,
+     "outcome": "FEASIBLE",
+     "reason": "ALL_EXPLICIT_GATES_PASSED",
+     "seconds": 344.1493255752139,
+     "open_gates": {}
+    },
+    {
+     "id": "box-65ff3287",
+     "mass_kg": 0.18666933185523227,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 879.3877986350562,
+     "open_gates": {
+      "buckling_vertical": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    }
+   ]
+  },
+  "ibeam": {
+   "generated": 760,
+   "unique_evaluated": 693,
+   "status_counts": {
+    "CERTIFIED": 2,
+    "SCREENED": 566,
+    "INFEASIBLE": 125,
+    "TIMEOUT": 0,
+    "SOLVER_FAILED": 0,
+    "MODEL_INVALID": 0
+   },
+   "promoted_to_F3": 36,
+   "feasible_at_F3": 34,
+   "certification_attempts": 12,
+   "certified": 2,
+   "attempt_outcomes": {
+    "FEASIBLE": 2,
+    "UNVERIFIED": 10
+   },
+   "infeasible_attempts": 0,
+   "unverified_attempts": 10,
+   "timeouts": 0,
+   "solver_failures_in_ledger": 0,
+   "screening_rejections_F2": 123,
+   "lightest_exploratory_mass_kg": 0.14845581715333664,
+   "lightest_exploratory_id": "ibeam-86e8bcc1",
+   "lightest_certified_mass_kg": 0.2579891811472279,
+   "best_certified": "ibeam-22be8333",
+   "nominal_winner": "ibeam-22be8333",
+   "cost_skip": null,
+   "rounds": 4,
+   "unverified_reasons": {
+    "displacement_vertical,stress_nominal_support_lateral": 1,
+    "stress_nominal_support_lateral": 9
+   },
+   "selected": {
+    "id": "ibeam-22be8333",
+    "design_mm": {
+     "H": 69.60780866096363,
+     "bf": 51.934644528450974,
+     "tf": 2.1962912200309974,
+     "tw": 2.3626228970477947
+    },
+    "mass_kg": 0.2579891811472279,
+    "gates": {
+     "displacement_vertical": {
+      "status": "PASS",
+      "limit": 0.002,
+      "fine": 0.0003005886283358851,
+      "conservative": 0.0003010835233826492
+     },
+     "stress_nominal_support_vertical": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 29206368.54778575,
+      "conservative": 29235591.41582489,
+      "stress_status": "CONVERGED"
+     },
+     "stress_nominal_support_lateral": {
+      "status": "PASS",
+      "limit": 184000000.0,
+      "fine": 121019911.08208022,
+      "conservative": 131315270.11373354,
+      "stress_status": "CONVERGED"
+     },
+     "modal": {
+      "status": "PASS",
+      "limit": 400.0,
+      "fine": 490.65576142923214,
+      "conservative": 488.50189744230636,
+      "mode_status": "TRACKED"
+     },
+     "buckling_vertical": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 20.07065539383652,
+      "conservative": 19.594987925315717,
+      "mode_status": "TRACKED"
+     },
+     "buckling_lateral": {
+      "status": "PASS",
+      "limit": 1.5,
+      "fine": 6.617048059852781,
+      "conservative": 6.458393546273104,
+      "mode_status": "TRACKED_CLUSTER"
+     },
+     "t10": "NOT_REQUIRED"
+    },
+    "selective_t10": "PASS",
+    "certification_seconds": 181.93600750295445
+   },
+   "attempts": [
+    {
+     "id": "ibeam-86e8bcc1",
+     "mass_kg": 0.14845581715333664,
+     "outcome": "UNVERIFIED",
+     "reason": "displacement_vertical",
+     "seconds": 669.4625268881209,
+     "open_gates": {
+      "displacement_vertical": "UNVERIFIED",
+      "stress_nominal_support_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "ibeam-bb742b49",
+     "mass_kg": 0.15516799823417082,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 714.9907113180961,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "ibeam-5628f8cc",
+     "mass_kg": 0.16259962004458867,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 621.2342607551254,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "ibeam-3d2786a7",
+     "mass_kg": 0.16432101051460335,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 629.9019360619131,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "ibeam-ee952c1c",
+     "mass_kg": 0.16537072705724584,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 157.7853511821013,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "ibeam-6d0bcd37",
+     "mass_kg": 0.1688198725060253,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 569.6337445529643,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "ibeam-2768f04f",
+     "mass_kg": 0.17531491502694027,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 181.47612663987093,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "ibeam-67e93ce1",
+     "mass_kg": 0.17968080361395292,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 618.5279587020632,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "ibeam-40ae0318",
+     "mass_kg": 0.1996271161424829,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 187.25858703511767,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "ibeam-7287fa8e",
+     "mass_kg": 0.21983188507512869,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 180.83085221005604,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "ibeam-22be8333",
+     "mass_kg": 0.2579891811472279,
+     "outcome": "FEASIBLE",
+     "reason": "ALL_EXPLICIT_GATES_PASSED",
+     "seconds": 181.93600750295445,
+     "open_gates": {}
+    },
+    {
+     "id": "ibeam-f77f7cc9",
+     "mass_kg": 0.26829021213746523,
+     "outcome": "FEASIBLE",
+     "reason": "ALL_EXPLICIT_GATES_PASSED",
+     "seconds": 194.6800620551221,
+     "open_gates": {}
+    }
+   ]
+  },
+  "channel": {
+   "generated": 760,
+   "unique_evaluated": 695,
+   "status_counts": {
+    "CERTIFIED": 0,
+    "SCREENED": 537,
+    "INFEASIBLE": 158,
+    "TIMEOUT": 0,
+    "SOLVER_FAILED": 0,
+    "MODEL_INVALID": 0
+   },
+   "promoted_to_F3": 36,
+   "feasible_at_F3": 34,
+   "certification_attempts": 30,
+   "certified": 0,
+   "attempt_outcomes": {
+    "TIMEOUT": 5,
+    "UNVERIFIED": 25
+   },
+   "infeasible_attempts": 0,
+   "unverified_attempts": 25,
+   "timeouts": 5,
+   "solver_failures_in_ledger": 3,
+   "screening_rejections_F2": 156,
+   "lightest_exploratory_mass_kg": 0.23134993257969697,
+   "lightest_exploratory_id": "channel-f33907c7",
+   "lightest_certified_mass_kg": null,
+   "best_certified": null,
+   "nominal_winner": null,
+   "cost_skip": null,
+   "rounds": 10,
+   "unverified_reasons": {
+    "buckling_lateral,stress_nominal_support_lateral": 13,
+    "buckling_lateral": 10,
+    "buckling_lateral,buckling_vertical": 1,
+    "buckling_lateral,modal,stress_nominal_support_lateral": 1
+   },
+   "attempts": [
+    {
+     "id": "channel-f33907c7",
+     "mass_kg": 0.23134993257969697,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 1281.0554416130763,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-5bfa5b28",
+     "mass_kg": 0.2366869772973365,
+     "outcome": "TIMEOUT",
+     "reason": "buckling_lateral",
+     "seconds": 0.0022279960103332996,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "TIMEOUT"
+     }
+    },
+    {
+     "id": "channel-f4e1c97f",
+     "mass_kg": 0.2367039244737495,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 1342.2450893600471,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-145e7588",
+     "mass_kg": 0.24409370361858126,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 1022.5000559301116,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-48a96f3e",
+     "mass_kg": 0.2459911586684318,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 441.61223845696077,
+     "open_gates": {
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-81c246d1",
+     "mass_kg": 0.24641910418857957,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 1225.7410767399706,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-ac063c63",
+     "mass_kg": 0.24801897854057342,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 966.0880859100726,
+     "open_gates": {
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-0df17920",
+     "mass_kg": 0.26118342253854254,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 991.8323900939431,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-3c09b9cf",
+     "mass_kg": 0.264532540966413,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 982.0036898760591,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-bc2c648f",
+     "mass_kg": 0.2659517919455798,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 1244.5340200220235,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-1ada328b",
+     "mass_kg": 0.27260541924046555,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 1261.7954941999633,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-a0d01a71",
+     "mass_kg": 0.28255383646184606,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 1417.2578489449807,
+     "open_gates": {
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-13b01aed",
+     "mass_kg": 0.28432124852152174,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 336.7110865791328,
+     "open_gates": {
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-786e5217",
+     "mass_kg": 0.2858505382559378,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 1297.3283344910014,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-78bef914",
+     "mass_kg": 0.2862914131443255,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 1390.9497048291378,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-e6df02f2",
+     "mass_kg": 0.29778612473659666,
+     "outcome": "TIMEOUT",
+     "reason": "buckling_lateral",
+     "seconds": 0.0014884250704199076,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "TIMEOUT"
+     }
+    },
+    {
+     "id": "channel-f3023a21",
+     "mass_kg": 0.3000453541500648,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 1683.5925076799467,
+     "open_gates": {
+      "buckling_vertical": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-3a74a317",
+     "mass_kg": 0.30887001252814966,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 1223.6808557149488,
+     "open_gates": {
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-aa6c048c",
+     "mass_kg": 0.31828813489714336,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 1265.8805827859323,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "modal": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-e39683f9",
+     "mass_kg": 0.3198542448519205,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 499.4067322621122,
+     "open_gates": {
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-7eef8f30",
+     "mass_kg": 0.3225050910424146,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 1726.361127562821,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-b52bcc55",
+     "mass_kg": 0.3233515416877875,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 1725.145907626953,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-c7e241eb",
+     "mass_kg": 0.3300314406569226,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 1403.6267823390663,
+     "open_gates": {
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-b3af9e93",
+     "mass_kg": 0.33981629320054196,
+     "outcome": "UNVERIFIED",
+     "reason": "stress_nominal_support_lateral",
+     "seconds": 1772.462581653148,
+     "open_gates": {
+      "stress_nominal_support_lateral": "UNVERIFIED",
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-f56dbcb5",
+     "mass_kg": 0.343674768969925,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 1394.0721452850848,
+     "open_gates": {
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-de23d440",
+     "mass_kg": 0.35621995007281515,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 1428.442687490955,
+     "open_gates": {
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-56a7ec92",
+     "mass_kg": 0.3604928356009088,
+     "outcome": "UNVERIFIED",
+     "reason": "BUCKLING_UNVERIFIED",
+     "seconds": 346.6539870859124,
+     "open_gates": {
+      "buckling_lateral": "UNVERIFIED"
+     }
+    },
+    {
+     "id": "channel-59306602",
+     "mass_kg": 0.4250934173543961,
+     "outcome": "TIMEOUT",
+     "reason": "CAMPAIGN_TIME_BUDGET",
+     "seconds": 17.682326595997438,
+     "open_gates": {
+      "campaign_budget": "TIMEOUT"
+     }
+    },
+    {
+     "id": "channel-e3c426e7",
+     "mass_kg": 0.43321103982748416,
+     "outcome": "TIMEOUT",
+     "reason": "CAMPAIGN_TIME_BUDGET",
+     "seconds": 17.351273073116317,
+     "open_gates": {
+      "campaign_budget": "TIMEOUT"
+     }
+    },
+    {
+     "id": "channel-fb5f49e0",
+     "mass_kg": 0.433280412345051,
+     "outcome": "TIMEOUT",
+     "reason": "CAMPAIGN_TIME_BUDGET",
+     "seconds": 17.249759540893137,
+     "open_gates": {
+      "campaign_budget": "TIMEOUT"
+     }
+    }
+   ]
+  }
+ },
+ "fronts": {
+  "certified": [
+   {
+    "id": "box-291f30f1",
+    "family": "box",
+    "mass_kg": 0.18212284811276994,
+    "disp_m": 0.0006391096335605308,
+    "disp_opt_m": 0.0006370473556556672,
+    "disp_cons_m": 0.0006411719114653943
+   },
+   {
+    "id": "ibeam-22be8333",
+    "family": "ibeam",
+    "mass_kg": 0.2579891811472279,
+    "disp_m": 0.0003005886283358851,
+    "disp_opt_m": 0.00030009373328912097,
+    "disp_cons_m": 0.0003010835233826492
+   },
+   {
+    "id": "ibeam-f77f7cc9",
+    "family": "ibeam",
+    "mass_kg": 0.26829021213746523,
+    "disp_m": 0.00028942698912161596,
+    "disp_opt_m": 0.0002889555260719534,
+    "disp_cons_m": 0.0002898984521712785
+   }
+  ],
+  "exploratory_count": 190,
+  "exploratory_by_family": {
+   "box": 36,
+   "ibeam": 154,
+   "channel": 0
+  },
+  "exploratory_lightest": [
+   {
+    "id": "ibeam-86e8bcc1",
+    "family": "ibeam",
+    "mass_kg": 0.14845581715333664,
+    "disp_m": 0.001995170604869375,
+    "status": "SCREENED"
+   },
+   {
+    "id": "ibeam-e59bf417",
+    "family": "ibeam",
+    "mass_kg": 0.1500612468485444,
+    "disp_m": 0.0017345437397382469,
+    "status": "SCREENED"
+   },
+   {
+    "id": "ibeam-a19cf61e",
+    "family": "ibeam",
+    "mass_kg": 0.15006830967369236,
+    "disp_m": 0.0016166343136643862,
+    "status": "SCREENED"
+   },
+   {
+    "id": "ibeam-50836529",
+    "family": "ibeam",
+    "mass_kg": 0.1515290896582484,
+    "disp_m": 0.0015988687448008827,
+    "status": "SCREENED"
+   },
+   {
+    "id": "ibeam-7f869b3f",
+    "family": "ibeam",
+    "mass_kg": 0.15231292187823772,
+    "disp_m": 0.001589180498338275,
+    "status": "SCREENED"
+   },
+   {
+    "id": "box-6b61a8cc",
+    "family": "box",
+    "mass_kg": 0.15580816254596638,
+    "disp_m": 0.000754732459501572,
+    "status": "SCREENED"
+   },
+   {
+    "id": "box-c2f3c799",
+    "family": "box",
+    "mass_kg": 0.1558167426172542,
+    "disp_m": 0.0007896023656910354,
+    "status": "SCREENED"
+   },
+   {
+    "id": "box-1ef1a927",
+    "family": "box",
+    "mass_kg": 0.15648633548063598,
+    "disp_m": 0.0007707887416157755,
+    "status": "SCREENED"
+   },
+   {
+    "id": "box-8d9a4711",
+    "family": "box",
+    "mass_kg": 0.1571642819613721,
+    "disp_m": 0.000769066230765954,
+    "status": "SCREENED"
+   },
+   {
+    "id": "box-881b4e32",
+    "family": "box",
+    "mass_kg": 0.15742038053701424,
+    "disp_m": 0.000761079822335142,
+    "status": "SCREENED"
+   }
+  ]
+ },
+ "robust": {
+  "tightened": {
+   "limits": {
+    "delta_max": 0.001714615126159805,
+    "f_min": 415.261477392359,
+    "sigma_allow": 184000000.0
+   },
+   "cv": {
+    "disp": 0.0715574061288667,
+    "f1": 0.01640313563237205
+   }
+  },
+  "family_winners": {
+   "box": {
+    "id": "box-291f30f1",
+    "mass_kg": 0.18212284811276994,
+    "status": "ROBUST_DEMONSTRATED",
+    "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.098; model estimate of the reliability under the stated E/density/load scatter 1.0000",
+    "geometry": {
+     "passes": 40,
+     "fraction": 1.0,
+     "lower_bound_numerical_as_failure": 0.9278424754944854,
+     "upper_bound_numerical_as_pass": 1.0,
+     "confidence": 0.95,
+     "samples_needed_for_target_at_zero_failures": 299
+    },
+    "worst_margin": {
+     "deflection": 0.6429496653336163,
+     "frequency": 0.09793785352374215,
+     "stress_vertical": 0.650267397679802,
+     "stress_lateral": 0.3153890791391072
+    },
+    "model": 1.0
+   },
+   "ibeam": {
+    "id": "ibeam-22be8333",
+    "mass_kg": 0.2579891811472279,
+    "status": "ROBUST_DEMONSTRATED",
+    "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.182; model estimate of the reliability under the stated E/density/load scatter 1.0000",
+    "geometry": {
+     "passes": 40,
+     "fraction": 1.0,
+     "lower_bound_numerical_as_failure": 0.9278424754944854,
+     "upper_bound_numerical_as_pass": 1.0,
+     "confidence": 0.95,
+     "samples_needed_for_target_at_zero_failures": 299
+    },
+    "worst_margin": {
+     "deflection": 0.836953782172041,
+     "frequency": 0.1906159124464598,
+     "stress_vertical": 0.8289267722854182,
+     "stress_lateral": 0.18208066741390122
+    },
+    "model": 1.0
+   }
+  },
+  "robust": {
+   "id": "box-291f30f1",
+   "family": "box",
+   "source": "lightest certified candidate whose certified bounds meet the tightened limits",
+   "status": "ROBUST_DEMONSTRATED",
+   "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.098; model estimate of the reliability under the stated E/density/load scatter 1.0000"
+  },
+  "tightened_search": null,
+  "certified_meeting_tightened_limits": [
+   "box-291f30f1",
+   "ibeam-22be8333",
+   "ibeam-f77f7cc9"
+  ]
+ },
+ "commit": {
+  "candidate": "box-291f30f1",
+  "family": "box",
+  "label": "robust",
+  "project": "build/autodesign/campaign1/final/box-291f30f1-robust.lab",
+  "committed_revision": "3",
+  "saved": "3",
+  "verification": {
+   "parameters_match": true,
+   "max_deviation_from_unrounded_design_m": 8.889345676221794e-09,
+   "reopened_revision": "2",
+   "saved_revision_is_the_committed_one": true,
+   "audit_actions": 34,
+   "audit_has_draft_commit_save_in_order": true,
+   "audit_parameter_sets_match_design": true,
+   "consistent": true
+  },
+  "baseline_untouched": true,
+  "robustness": {
+   "status": "ROBUST_DEMONSTRATED",
+   "statement": "40 of 40 evaluated geometries meet every limit at nominal E, density and load; one-sided 95% lower bound of the geometry pass fraction 0.928 (a bound of 0.99 would need 299 independent samples with no failure); smallest sampled margin 0.098; model estimate of the reliability under the stated E/density/load scatter 1.0000",
+   "seed": "20261015-box-robust",
+   "definition": "ROBUST_DEMONSTRATED: of N geometries sampled within the manufacturing tolerance and evaluated at F2 as ratios to the nominal response times the certified bounds, the one-sided 95 % Clopper-Pearson lower bound of the fraction meeting every limit at nominal E, density and load is at least 0.90 (with N = 40 this requires 40 of 40: 39 of 40 gives 0.89) AND the model estimate over the stated E/density/load scatter is at least 0.99. It is not a demonstrated reliability of 0.99."
+  },
+  "refused_before": [],
+  "outcome": null
+ },
+ "budget": {
+  "studies": 13,
+  "decisions": {
+   "CACHED": 13
+  },
+  "timeouts": 0,
+  "mispredicted": 0,
+  "scale": 1.0,
+  "backend": "cuda",
+  "model_version": 1,
+  "extensions": []
+ },
+ "failures": {
+  "evaluation_failures": 3,
+  "by_outcome": {
+   "SOLVER_FAILED": 3
+  }
+ },
+ "summary_keys": [
+  "families",
+  "seed",
+  "settings",
+  "fronts",
+  "censored",
+  "budget",
+  "store",
+  "guard",
+  "gpu",
+  "farm",
+  "robust_evaluations",
+  "overall_best",
+  "finalists",
+  "totals",
+  "performance",
+  "stage_seconds",
+  "wall_seconds_this_invocation",
+  "invocations",
+  "invocation_seconds",
+  "wall_seconds_all_invocations"
+ ],
+ "performance": {
+  "evaluations": {
+   "F1": {
+    "n": 695,
+    "mean_s": 0.009812947547250836,
+    "median_s": 0.009085722034797072,
+    "max_s": 0.025166687089949846,
+    "per_minute_per_worker": 6114.370805620928
+   },
+   "F2": {
+    "n": 84,
+    "mean_s": 0.08282314219866835,
+    "median_s": 0.07469186547677964,
+    "max_s": 0.1696177499834448,
+    "per_minute_per_worker": 724.435205030952
+   },
+   "F2+modal": {
+    "n": 1459,
+    "mean_s": 1.7942890938466531,
+    "median_s": 1.5390755599364638,
+    "max_s": 5.1221393130254,
+    "per_minute_per_worker": 33.43942746225477
+   },
+   "F3": {
+    "n": 19,
+    "mean_s": 0.34779222234838497,
+    "median_s": 0.3274624499026686,
+    "max_s": 0.6741220648400486,
+    "per_minute_per_worker": 172.51679636440443
+   },
+   "F3+modal": {
+    "n": 152,
+    "mean_s": 34.41540330856744,
+    "median_s": 34.6333629245637,
+    "max_s": 95.6327560141217,
+    "per_minute_per_worker": 1.743405400832931
+   },
+   "F4": {
+    "n": 1,
+    "mean_s": 5.669350159820169,
+    "median_s": 5.669350159820169,
+    "max_s": 5.669350159820169,
+    "per_minute_per_worker": 10.583223528021277
+   },
+   "REF+modal": {
+    "n": 24,
+    "mean_s": 14.517124336659132,
+    "median_s": 12.334447076893412,
+    "max_s": 35.57421520515345,
+    "per_minute_per_worker": 4.133049949051272
+   },
+   "T4": {
+    "n": 389,
+    "mean_s": 7.844440161906528,
+    "median_s": 9.58355954894796,
+    "max_s": 21.8360128919594,
+    "per_minute_per_worker": 7.648729388155277
+   }
+  },
+  "certification_pool": {
+   "workers": 4,
+   "certifications_run": 0,
+   "certifications_reused": 0,
+   "study_seconds": 0
+  },
+  "study_seconds_by_family": {},
+  "studies": {
+   "static": {
+    "n": 0,
+    "mean_s": 0.0
+   },
+   "modal": {
+    "n": 0,
+    "mean_s": 0.0
+   },
+   "buckling": {
+    "n": 0,
+    "mean_s": 0.0
+   }
+  }
+ },
+ "guard": {
+  "promoted": {
+   "checks": 0,
+   "misses": 0,
+   "binomial_tail": 1.0,
+   "tripped": false
+  },
+  "rejected": {
+   "checks": 0,
+   "misses": 0,
+   "binomial_tail": 1.0,
+   "tripped": false
+  }
+ },
+ "stage_seconds": {
+  "ladder": 0.0,
+  "calibrate": 0.0,
+  "search-box": 178.8,
+  "search-ibeam": 302.5,
+  "search-channel": 599.2,
+  "verify-box": 881.1,
+  "verify-ibeam": 1533.9,
+  "verify-channel": 3233.4,
+  "audit": 61.2,
+  "trap": 451.8,
+  "robust": 8.4,
+  "commit": 0.2
+ },
+ "baseline": {
+  "start_commit": "8e25dc94c34935e653751e137043ce14707a15cb",
+  "fix_commit": "237729613bb1ca10e10c41c1247ca0ef73ca0b1a",
+  "production_code_changed": true,
+  "fix": "campaign.commit_design published the box as a 15 mm solid (idealization 0) although the record called it a beam; the modal solve of the 1.2 mm-web solid stagnated and the final commit failed; now published as the F1 beam with the clamp rotations fixed"
+ },
+ "operational_decisions": {
+  "verify_rounds": "3 -> 10 (wrapper; no gate changed) after three rounds certified nothing in any family",
+  "channel_family_denial_threshold": "2 -> unlimited for the channel pass (breaker left the remaining candidates with 900 s, below the cost of one channel buckling ladder)",
+  "sub_budgets_s": {
+   "invocation_5_pass": 9000,
+   "channel_pass": 3300,
+   "final_stages": 4800
+  }
+ },
+ "wall": {
+  "driver_invocation_minutes": [
+   74.2,
+   46.9,
+   128.0,
+   53.9,
+   12.0,
+   7.3,
+   0.0,
+   2.3
+  ],
+  "driver_minutes_total": 324.7
+ },
+ "audit": {
+  "passed": false,
+  "failed_checks": [
+   "no_evidence_factor_learned_from_a_censored_row"
+  ],
+  "checks": {
+   "identities_are_stable_digests": true,
+   "certified_front_recomputed_equals_stored": true,
+   "exploratory_front_recomputed_equals_stored": true,
+   "certified_front_only_certified": true,
+   "no_infeasible_or_censored_in_any_front": true,
+   "every_certified_record_has_all_required_gates_pass": true,
+   "verified_rows_without_certified_archive_record": true,
+   "no_certified_candidate_displaced_by_an_unverified_one": true,
+   "no_screened_dominates_certified": true,
+   "infeasible_reasons_are_established": true,
+   "censored_candidates_have_no_violation_value": true,
+   "no_evidence_factor_learned_from_a_censored_row": false,
+   "no_timeout_became_infeasible": true,
+   "no_solver_failure_became_infeasible": true,
+   "unverified_candidates_stay_screened_with_attempt": true,
+   "every_cost_skip_rests_on_a_certified_dominating_leader": true
+  },
+  "notes": [
+   {
+    "lighter_unverified_on_exploratory_front_than_a_certified_of_the_same_family": 132,
+    "meaning": "lighter hypotheses stay visible in the exploratory front; none of them removes a certified candidate (checked above)"
+   },
+   {
+    "cost_skips": []
+   }
+  ],
+  "strict_check_observation": {
+   "check": "no_evidence_factor_learned_from_a_censored_row",
+   "rows": [
+    "channel-5bfa5b28",
+    "channel-e6df02f2",
+    "channel-59306602",
+    "channel-e3c426e7",
+    "channel-fb5f49e0"
+   ],
+   "meaning": "the displacement evidence factor (disp_upper/F3 displacement) is a scheduling anticipation: it only filters which untested F3-feasible designs enter the next verification round; the displacement gate had completed in those rows (the censoring is in buckling_lateral or the sub-budget cut); it changes no class and no gate"
+  }
+ },
+ "replay": {
+  "passed": true,
+  "checks": {
+   "every_definitive_certification_replays_from_stored_studies_identically": true,
+   "archive_classes_of_attempted_candidates_follow_their_evidence": true,
+   "only_attempted_candidates_are_certified": true,
+   "box_best_certified_is_the_lightest_verified_row": true,
+   "ibeam_best_certified_is_the_lightest_verified_row": true,
+   "channel_best_certified_is_the_lightest_verified_row": true,
+   "robust_statements_recomputed_from_the_ledger_are_identical": true,
+   "committed_candidate_is_the_first_publishable_of_the_ranking": true,
+   "committed_project_reopens_consistent": true
+  },
+  "certifications": {
+   "attempted_rows": 48,
+   "replayed_from_cache": 45,
+   "mismatches": 0,
+   "needs_a_solve": 0,
+   "skipped": 3
+  },
+  "excluded_from_replay": [
+   "channel-59306602",
+   "channel-e3c426e7",
+   "channel-fb5f49e0"
+  ],
+  "finding": "a ladder served from the study cache does not tell the budget that a buckling cluster is unidentifiable (mode_status), so the replay of 5 box candidates needed the cached status supplied; the live run learned it"
+ },
+ "performance_detail": {
+  "F1_per_min_per_worker": 6114,
+  "F2_modal_mean_s": 1.79,
+  "F2_modal_per_min_per_worker": 33.4,
+  "F3_modal_mean_s": 34.4,
+  "F3_modal_n": 152,
+  "refined_shell_modal_mean_s": 14.5,
+  "T4_mean_s": 7.8,
+  "buckling_study_s_RUN_EXTENDED": {
+   "box": {
+    "n": 5,
+    "mean": 626,
+    "max": 879
+   },
+   "ibeam": {
+    "n": 24,
+    "mean": 191,
+    "max": 403
+   },
+   "channel": {
+    "n": 44,
+    "mean": 653,
+    "max": 1389
+   }
+  },
+  "modal_study_s": {
+   "box": 22,
+   "ibeam": 14,
+   "channel": 24
+  },
+  "T10_selective_s": 189,
+  "static_gate_studies_s": "1-4 each (10 per candidate)",
+  "certification_seconds_recorded": {
+   "box": 3957,
+   "ibeam": 4908,
+   "channel": 29723
+  },
+  "robust_stage_s": 8.4,
+  "trap_stage_s": 452,
+  "audit_stage_s": 61,
+  "gpu_main_verify_invocation": {
+   "limit": 4,
+   "max_concurrent": 3,
+   "utilisation": 0.63,
+   "wait_total_s": 0.0004,
+   "limit_respected": true
+  },
+  "gpu_trap_robust_invocation": {
+   "limit": 4,
+   "max_concurrent": 4,
+   "utilisation": 0.09,
+   "wait_total_s": 161.8,
+   "wait_max_s": 9.7,
+   "limit_respected": true
+  },
+  "farm_last_invocation": {
+   "solves_requested": 639,
+   "cache_hits": 83,
+   "host_restarts": 42,
+   "failures": 0,
+   "solver_seconds": 3329.3506780622993,
+   "wall_seconds": 531.2098163440824,
+   "api_calls": 13500,
+   "sessions": 169,
+   "campaign_invocations": 5,
+   "wall_clock_seconds": 4531.899806022644
+  }
+ }
+}

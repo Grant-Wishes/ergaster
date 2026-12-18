@@ -1,0 +1,116 @@
+{
+  "starting_commit": "140c0cf01f83fb76a47b687a0e2812e861c9ef57",
+  "core_commit": "705df0522e17e4a7babfc047f83989751ddca6f4",
+  "date": "2026-10-18",
+  "scope": "Bounded transfer acceptance and elastic corotational shell core; no general hotspot certification or nonlinear offset junctions",
+  "files": {
+    "acceptance.json": {
+      "bytes": 2797,
+      "sha256": "a0c06abf1ef70f2f4436e8013c54f256b8ac9137dfff0134ca29273e1e10bba6"
+    },
+    "box-small.jsonl": {
+      "bytes": 18441,
+      "sha256": "bdd3971cdfca77d0847bf533a08261a55cdc15c7a61818cd9a9555a893e9e7fd"
+    },
+    "ibeam.jsonl": {
+      "bytes": 18444,
+      "sha256": "504842838518d459b1b5643489f491c725de40c513fcff0b0a58d9edd6ed1325"
+    },
+    "channel.jsonl": {
+      "bytes": 28970,
+      "sha256": "846b970355e1de74a99277240320cf70ac378609d56cb2d376b0ccadba3a0111"
+    },
+    "box139.json": {
+      "bytes": 538811,
+      "sha256": "f1df8278e69003f8e5ab935045efae1d15eae038e47d3a35744087fa59e977b6"
+    },
+    "nonlinear-element.txt": {
+      "bytes": 961,
+      "sha256": "96058fded0219eff2be497be510024a23d4b7d4dbb645240c269d9865707ac2d"
+    },
+    "nonlinear-strip.txt": {
+      "bytes": 8975,
+      "sha256": "11d6ab4b02d2e2793eaa855734b1edf9ba301be135af83a7b8fce96dd57736a5"
+    },
+    "nonlinear-plate4-8.txt": {
+      "bytes": 2706,
+      "sha256": "c0106a1da2777d5ca7ec7f7b52b6307bbfb52c0adb5013ff4795c36a164c9484"
+    },
+    "nonlinear-plate16.txt": {
+      "bytes": 1355,
+      "sha256": "cc274cbdd83d36386b907e8372768bfb591e69631a907e9a733ebb36c1c2dc7d"
+    },
+    "nonlinear-linear-limit.txt": {
+      "bytes": 982,
+      "sha256": "690afacbc5216a1e972dc0f796007664447a239d317e6604da935dde75edf6ed"
+    },
+    "nonlinear-failures.txt": {
+      "bytes": 239,
+      "sha256": "594ab171d594501a23224d3a3d66115ec4c1feeac9d5ee373f2820ea28bc1a65"
+    },
+    "nonlinear-api.txt": {
+      "bytes": 364,
+      "sha256": "a7c55ee23fbc67af581a792db40417e2c5b40898027307df9c0964481e28b86a"
+    },
+    "native-ui.txt": {
+      "bytes": 4403,
+      "sha256": "cef5f121a9b0663f802b0c5bb50962808ee512434569a4bbfc81cdc90b3b460c"
+    },
+    "regression.json": {
+      "bytes": 1673,
+      "sha256": "37fbfee070118789375066cd12f2ffa7b46f37d079f71b5398799f85989d74ed"
+    },
+    "phase22-canonical.txt": {
+      "bytes": 1650,
+      "sha256": "1232cfb1b2a9e691845426874cbb3f805b1d424c891147690cfd8553ed085ba1"
+    },
+    "sanitizers-shell.json": {
+      "bytes": 313,
+      "sha256": "b334101b783a679a85f11c6deb3065d4c8f06532cff50e2f450d7eed390d1440"
+    },
+    "sanitizers-solid.json": {
+      "bytes": 491,
+      "sha256": "5c9134538f776cbd3847cc61d154f8ef82a53e6afc404127f98eef217f772941"
+    },
+    "sanitizers-api.txt": {
+      "bytes": 365,
+      "sha256": "354ad384dcad2abf9eb7a5dd026b9eddf506ccefea066978daf43b79156d829e"
+    },
+    "sanitizers-transfer.txt": {
+      "bytes": 663,
+      "sha256": "08de69a12d2125e3afd9c43409e6b02ea814dcdf3734c312d606982ad10b7e6b"
+    },
+    "sanitizers-linear-shell.txt": {
+      "bytes": 1071,
+      "sha256": "feb3da34ff8672e3566160400d6abc191968ad6ead569a0afeb909f2d60cdbde"
+    },
+    "cuda-smoke.txt": {
+      "bytes": 305,
+      "sha256": "2801dd8226848e068d470040bffce67552ed008a42040b1a376ff7dcc5dbbc44"
+    },
+    "cuda-transfer.txt": {
+      "bytes": 664,
+      "sha256": "c2bd9c64c0270736e370f78e433fba8bed59d413c72776facd65087c1771c17c"
+    },
+    "local-policy.txt": {
+      "bytes": 109,
+      "sha256": "26fa9f01033429b81f8303f1d3ec971bd9ec3d0c2080cd9b4a88c3bfcf13f399"
+    },
+    "submodel-policy.txt": {
+      "bytes": 76,
+      "sha256": "bca903701fc3d359d04cb8559d21e9739f049b6c3c87efbb7ae5e34618c6b44e"
+    },
+    "submodel-closure.txt": {
+      "bytes": 1092,
+      "sha256": "21e98f6c99250394d4b15ffef14f85a4499f079a4a8fa5622744d37a9e0586c2"
+    },
+    "submodel-transfer.txt": {
+      "bytes": 664,
+      "sha256": "c2bd9c64c0270736e370f78e433fba8bed59d413c72776facd65087c1771c17c"
+    },
+    "shell-offsets.txt": {
+      "bytes": 1081,
+      "sha256": "57982274c72f7d8797940896a3a27c4d20b9f656a19a62076183ed317d515c2f"
+    }
+  }
+}

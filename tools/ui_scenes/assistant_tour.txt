@@ -1,0 +1,29 @@
+# the Assistant chapter on the demo (the Box with its persisted tasks): the proposal, the run that could not judge, the sentence, the settings
+wait 10
+theme light
+click "Assistant"
+wait 6
+shot a01-proposal
+click "Thinnest wall of the Box with a buckling factor of at least 3 in every load case"
+wait 4
+shot a02-not-determinable
+click "+ New task"
+wait 4
+shot a03-sentence
+click "what changes"
+wait 4
+shot a04-what-changes
+key ESC
+wait 3
+click "View settings"
+wait 3
+click "Assistant settings (advanced)"
+wait 4
+shot a05-settings
+click "OpenAI"
+wait 3
+shot a06-openai
+click "Run"
+wait 3
+shot a07-run-without-credentials
+quit

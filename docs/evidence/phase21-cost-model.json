@@ -1,0 +1,284 @@
+{
+ "model": {
+  "version": 1,
+  "source": "docs/evidence/phase21-cost-model.json (CUDA ladders of channel lhs7, vertical and lateral, 10/5/2.5/1.25 mm; I-beam ladders of the Phase 21 integration run; Phase 20 buckling solves of the I and channel references, CPU and CUDA)",
+  "seconds_per_dof_iteration": {
+   "cuda": 1.25e-07,
+   "cpu": 2e-07
+  },
+  "iterations_at_10mm": 4000.0,
+  "iteration_exponent": 0.77,
+  "dof_factor": 1.1,
+  "finest_mode_factor": 0.9,
+  "resolve_factor": 1.25,
+  "range": [
+   0.2,
+   2.0
+  ]
+ },
+ "tiers": {
+  "box": {
+   "static": [
+    600,
+    1200
+   ],
+   "modal": [
+    600,
+    1200
+   ],
+   "buckling": [
+    900,
+    1800
+   ]
+  },
+  "ibeam": {
+   "static": [
+    600,
+    1200
+   ],
+   "modal": [
+    600,
+    1200
+   ],
+   "buckling": [
+    900,
+    1800
+   ]
+  },
+  "channel": {
+   "static": [
+    600,
+    1200
+   ],
+   "modal": [
+    600,
+    1200
+   ],
+   "buckling": [
+    900,
+    2400
+   ]
+  }
+ },
+ "ladders": [
+  {
+   "source": "phase21 diagnosis (idle)",
+   "candidate": "channel lhs7",
+   "case": "lateral",
+   "family": "channel",
+   "seconds": 944.0,
+   "predicted_central_s": 639.4774816497371,
+   "low_s": 127.89549632994743,
+   "high_s": 1278.9549632994742,
+   "actual_over_central": 1.4762052254985578,
+   "inside_range": true,
+   "finest_dofs_estimate": 117434.18881350396,
+   "mode_status": "CLUSTER_TRUNCATED",
+   "note": "10/5/2.5/1.25 mm + the 8-mode re-solve of the finest level"
+  },
+  {
+   "source": "phase21 diagnosis (idle)",
+   "candidate": "channel lhs7",
+   "case": "vertical",
+   "family": "channel",
+   "seconds": 264.0,
+   "predicted_central_s": 639.4774816497371,
+   "low_s": 127.89549632994743,
+   "high_s": 1278.9549632994742,
+   "actual_over_central": 0.4128370545885797,
+   "inside_range": true,
+   "finest_dofs_estimate": 117434.18881350396,
+   "mode_status": "TRACKED",
+   "note": "10/5/2.5/1.25 mm (the cluster is complete: no re-solve needed)"
+  },
+  {
+   "source": "bounded campaign A",
+   "candidate": "box-71b24d47",
+   "case": "vertical",
+   "family": "box",
+   "seconds": 308.33793557598256,
+   "predicted_central_s": 936.9511389471243,
+   "low_s": 187.39022778942487,
+   "high_s": 1873.9022778942485,
+   "actual_over_central": 0.32908646220599047,
+   "inside_range": true,
+   "finest_dofs_estimate": 172062.50433758245,
+   "mode_status": "TRACKED",
+   "note": "concurrent with other ladders on 2 device slots"
+  },
+  {
+   "source": "bounded campaign A",
+   "candidate": "channel-52664dc3",
+   "case": "vertical",
+   "family": "channel",
+   "seconds": 453.06020701210946,
+   "predicted_central_s": 759.9834299953311,
+   "low_s": 151.99668599906622,
+   "high_s": 1519.9668599906622,
+   "actual_over_central": 0.5961448488618927,
+   "inside_range": true,
+   "finest_dofs_estimate": 139564.00369714687,
+   "mode_status": "TRACKED",
+   "note": "concurrent with other ladders on 2 device slots"
+  },
+  {
+   "source": "bounded campaign A",
+   "candidate": "box-71b24d47",
+   "case": "lateral",
+   "family": "box",
+   "seconds": 215.42688840301707,
+   "predicted_central_s": 936.9511389471243,
+   "low_s": 187.39022778942487,
+   "high_s": 1873.9022778942485,
+   "actual_over_central": 0.2299232899648297,
+   "inside_range": true,
+   "finest_dofs_estimate": 172062.50433758245,
+   "mode_status": "TRACKED",
+   "note": "concurrent with other ladders on 2 device slots"
+  },
+  {
+   "source": "bounded campaign A",
+   "candidate": "box-6a07051d",
+   "case": "vertical",
+   "family": "box",
+   "seconds": 320.4264872530475,
+   "predicted_central_s": 934.5969610161824,
+   "low_s": 186.9193922032365,
+   "high_s": 1869.1939220323648,
+   "actual_over_central": 0.34284991351207633,
+   "inside_range": true,
+   "finest_dofs_estimate": 171630.18109935112,
+   "mode_status": "TRACKED",
+   "note": "concurrent with other ladders on 2 device slots"
+  },
+  {
+   "source": "bounded campaign A",
+   "candidate": "channel-52664dc3",
+   "case": "lateral",
+   "family": "channel",
+   "seconds": 530.8418207610957,
+   "predicted_central_s": 759.9834299953311,
+   "low_s": 151.99668599906622,
+   "high_s": 1519.9668599906622,
+   "actual_over_central": 0.6984913089017702,
+   "inside_range": true,
+   "finest_dofs_estimate": 139564.00369714687,
+   "mode_status": "TRACKED",
+   "note": "concurrent with other ladders on 2 device slots"
+  },
+  {
+   "source": "bounded campaign A",
+   "candidate": "box-6a07051d",
+   "case": "lateral",
+   "family": "box",
+   "seconds": 226.40129574993625,
+   "predicted_central_s": 934.5969610161824,
+   "low_s": 186.9193922032365,
+   "high_s": 1869.1939220323648,
+   "actual_over_central": 0.2422448447764813,
+   "inside_range": true,
+   "finest_dofs_estimate": 171630.18109935112,
+   "mode_status": "TRACKED",
+   "note": "concurrent with other ladders on 2 device slots"
+  },
+  {
+   "source": "bounded campaign A",
+   "candidate": "box-43fe20a7",
+   "case": "vertical",
+   "family": "box",
+   "seconds": 284.517584746005,
+   "predicted_central_s": 922.362784140624,
+   "low_s": 184.4725568281248,
+   "high_s": 1844.725568281248,
+   "actual_over_central": 0.3084660283763436,
+   "inside_range": true,
+   "finest_dofs_estimate": 169383.4864487816,
+   "mode_status": "TRACKED",
+   "note": "concurrent with other ladders on 2 device slots"
+  },
+  {
+   "source": "bounded campaign A",
+   "candidate": "box-43fe20a7",
+   "case": "lateral",
+   "family": "box",
+   "seconds": 191.5533241610974,
+   "predicted_central_s": 922.362784140624,
+   "low_s": 184.4725568281248,
+   "high_s": 1844.725568281248,
+   "actual_over_central": 0.20767677041476673,
+   "inside_range": true,
+   "finest_dofs_estimate": 169383.4864487816,
+   "mode_status": "TRACKED",
+   "note": "concurrent with other ladders on 2 device slots"
+  },
+  {
+   "source": "single-family smoke (I-beam)",
+   "candidate": "ibeam-43f40413",
+   "case": "vertical",
+   "family": "ibeam",
+   "seconds": 322.35320010897703,
+   "predicted_central_s": 672.7914810078119,
+   "low_s": 134.55829620156237,
+   "high_s": 1345.5829620156237,
+   "actual_over_central": 0.4791279455948316,
+   "inside_range": true,
+   "finest_dofs_estimate": 123552.0,
+   "mode_status": "TRACKED",
+   "note": "concurrent with other ladders on 2 device slots"
+  },
+  {
+   "source": "single-family smoke (I-beam)",
+   "candidate": "ibeam-b1d468dd",
+   "case": "vertical",
+   "family": "ibeam",
+   "seconds": 348.0555995409377,
+   "predicted_central_s": 678.3675032286892,
+   "low_s": 135.67350064573785,
+   "high_s": 1356.7350064573784,
+   "actual_over_central": 0.5130782324984136,
+   "inside_range": true,
+   "finest_dofs_estimate": 124575.98546486034,
+   "mode_status": "CLUSTER_SPLIT",
+   "note": "concurrent with other ladders on 2 device slots"
+  },
+  {
+   "source": "single-family smoke (I-beam)",
+   "candidate": "ibeam-43f40413",
+   "case": "lateral",
+   "family": "ibeam",
+   "seconds": 208.25823874003254,
+   "predicted_central_s": 672.7914810078119,
+   "low_s": 134.55829620156237,
+   "high_s": 1345.5829620156237,
+   "actual_over_central": 0.3095435132859752,
+   "inside_range": true,
+   "finest_dofs_estimate": 123552.0,
+   "mode_status": "TRACKED_CLUSTER",
+   "note": "concurrent with other ladders on 2 device slots"
+  },
+  {
+   "source": "single-family smoke (I-beam)",
+   "candidate": "ibeam-b1d468dd",
+   "case": "lateral",
+   "family": "ibeam",
+   "seconds": 219.35377842979506,
+   "predicted_central_s": 678.3675032286892,
+   "low_s": 135.67350064573785,
+   "high_s": 1356.7350064573784,
+   "actual_over_central": 0.3233553750522852,
+   "inside_range": true,
+   "finest_dofs_estimate": 124575.98546486034,
+   "mode_status": "TRACKED_CLUSTER",
+   "note": "concurrent with other ladders on 2 device slots"
+  }
+ ],
+ "summary": {
+  "n": 14,
+  "actual_over_central_min": 0.20767677041476673,
+  "actual_over_central_max": 1.4762052254985578,
+  "median": 0.3359681878590334,
+  "inside_range": 14,
+  "refused": 0,
+  "timeouts": 0
+ }
+}

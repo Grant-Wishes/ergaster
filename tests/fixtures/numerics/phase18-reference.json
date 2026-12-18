@@ -1,0 +1,35 @@
+{
+  "precision": "FP64",
+  "static_relative_residual": 1e-8,
+  "eigen_relative_residual": 1e-6,
+  "scope": "linear isotropic prismatic beam and flat rectangular shell; not collapse or arbitrary warping",
+  "beam": {
+    "tip_deflection": "P*(L^3/(3*E*I)+L/(G*As))",
+    "distributed_deflection": "q*(L^4/(8*E*I)+L^2/(2*G*As))",
+    "torsion_rotation": "T*L/(G*J)",
+    "slender_frequency_Hz": 16.35979861,
+    "frequency_equation": "1.875104068711961^2/(2*pi*L^2)*sqrt(E*I/(rho*A))",
+    "pinned_column_N": 3289.868134,
+    "fixed_free_column_N": 822.4670334,
+    "column_equation": "pi^2*E*I/(effective_length^2)",
+    "references": ["https://teachbooks.tudelft.nl/computational-modelling/structural_linear/timoshenko.html"]
+  },
+  "square_plate": {
+    "E_Pa": 200000000000,
+    "nu": 0.3,
+    "rho_kg_m3": 7800,
+    "side_m": 1,
+    "thickness_m": 0.01,
+    "pressure_Pa": 1,
+    "boundary": "simply supported, unconstrained normal slope, in-plane rigid modes removed",
+    "D": "E*t^3/(12*(1-nu^2))",
+    "pressure_deflection_m": 2.218044553e-7,
+    "pressure_equation": "Navier odd double series: 0.004062352660675*q*a^4/D",
+    "frequency_Hz": 48.14001819,
+    "frequency_equation": "pi/a^2*sqrt(D/(rho*t))",
+    "buckling_line_load_N_m": 723047.9415,
+    "buckling_equation": "4*pi^2*D/a^2",
+    "regime": "thin Kirchhoff reference approached by the Reissner-Mindlin element; small rotary/shear corrections remain",
+    "refinement_divisions": [4, 8, 16]
+  }
+}

@@ -1,0 +1,10 @@
+#include "lab/broadphase.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#define CHECK(x) do{if(!(x)){fprintf(stderr,"FAIL broadphase %d %s\n",__LINE__,#x);exit(1);}}while(0)
+typedef struct {bool pairs[128][128];size_t count;} Pairs;
+static bool pair(void *ctx,LabId a,LabId b){Pairs *p=ctx;CHECK(a<b&&a<=128&&b<=128);CHECK(!p->pairs[a-1][b-1]);p->pairs[a-1][b-1]=true;p->count++;return true;}
+static bool overlap(LabAabb a,LabAabb b){return a.minimum.x<=b.maximum.x&&a.maximum.x>=b.minimum.x&&a.minimum.y<=b.maximum.y&&a.maximum.y>=b.minimum.y&&a.minimum.z<=b.maximum.z&&a.maximum.z>=b.minimum.z;}
+int main(void){LabBroadphase *b=lab_broadphase_create(128);CHECK(b);LabAabb boxes[128];size_t handles[128];unsigned rng=1234567;for(unsigned i=0;i<128;i++){rng=1664525*rng+1013904223;double x=(rng%100)/10.;rng=1664525*rng+1013904223;double y=(rng%100)/10.;boxes[i]=(LabAabb){{x,y,0},{x+1,y+1,1}};CHECK(!lab_broadphase_insert(b,i+1,boxes[i],&handles[i]).code);}size_t extra;CHECK(lab_broadphase_insert(b,129,boxes[0],&extra).code==LAB_CONFLICT);for(unsigned pass=0;pass<10;pass++){Pairs actual={0};CHECK(!lab_broadphase_pairs(b,pair,&actual).code);size_t count=0;for(unsigned i=0;i<128;i++)for(unsigned j=i+1;j<128;j++){bool expected=overlap(boxes[i],boxes[j]);CHECK(actual.pairs[i][j]==expected);count+=expected;}CHECK(count==actual.count);for(unsigned i=0;i<128;i++){boxes[i].minimum.x+=i&1?.02:-.03;boxes[i].maximum.x+=i&1?.02:-.03;CHECK(!lab_broadphase_update(b,handles[i],boxes[i]).code);}}
+ LabId ids[128];size_t found;CHECK(!lab_broadphase_query(b,boxes[0],ids,128,&found).code);CHECK(found>0);CHECK(lab_broadphase_query(b,boxes[0],NULL,0,&found).code==LAB_CONFLICT);CHECK(!lab_broadphase_remove(b,handles[0]).code);CHECK(lab_broadphase_update(b,handles[0],boxes[0]).code==LAB_NOT_FOUND);CHECK(!lab_broadphase_insert(b,200,boxes[0],&extra).code);CHECK(extra==handles[0]);lab_broadphase_destroy(b);puts("PASS broadphase: insertion/removal/reuse, coherent updates, capacity, overlap queries; 10 deterministic 128-proxy comparisons against brute force");}

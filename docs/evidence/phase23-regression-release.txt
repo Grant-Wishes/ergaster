@@ -1,0 +1,97 @@
+START release-core
+PASS release-core (391.9s)
+START release-agent_protocol
+PASS release-agent_protocol (0.3s)
+START release-agent_schema
+PASS release-agent_schema (0.0s)
+START release-agent_providers
+PASS release-agent_providers (0.9s)
+START release-portable_golden
+PASS release-portable_golden (0.1s)
+START release-thermal_agent
+PASS release-thermal_agent (3.1s)
+START release-structural_agent
+PASS release-structural_agent (0.3s)
+START release-fluid_agent
+PASS release-fluid_agent (12.2s)
+START release-thermal_fem_agent
+PASS release-thermal_fem_agent (0.1s)
+START release-verification_agent
+PASS release-verification_agent (5.1s)
+START release-compute_agent
+PASS release-compute_agent (8.9s)
+START release-nonlinear_agent
+PASS release-nonlinear_agent (3.4s)
+START release-advanced_fluid_agent
+PASS release-advanced_fluid_agent (0.1s)
+START release-fluid_transfer_agent
+PASS release-fluid_transfer_agent (48.5s)
+START release-autodesign
+PASS release-autodesign (0.9s)
+START release-autodesign_campaign
+PASS release-autodesign_campaign (0.4s)
+START release-autodesign_driver
+PASS release-autodesign_driver (243.1s)
+START release-autodesign_pool
+PASS release-autodesign_pool (20.7s)
+START release-reduced_agent
+PASS release-reduced_agent (1.6s)
+START release-fidelity_agent
+PASS release-fidelity_agent (12.2s)
+START release-open_section_agent
+PASS release-open_section_agent (3.8s)
+START release-local_verification
+PASS release-local_verification (0.0s)
+START release-submodel_validation
+PASS release-submodel_validation (0.0s)
+START release-boundary_agent
+PASS release-boundary_agent (19.4s)
+START release-native-dark-foundation
+PASS release-native-dark-foundation (0.7s)
+START release-native-dark-cad-
+PASS release-native-dark-cad- (1.0s)
+START release-native-dark-mechanics-
+PASS release-native-dark-mechanics- (0.7s)
+START release-native-dark-electrical-
+PASS release-native-dark-electrical- (0.9s)
+START release-native-dark-agent-
+PASS release-native-dark-agent- (0.9s)
+START release-native-dark-thermal-
+PASS release-native-dark-thermal- (0.8s)
+START release-native-dark-structural-
+PASS release-native-dark-structural- (5.7s)
+START release-native-dark-fluid-
+PASS release-native-dark-fluid- (2.8s)
+START release-native-light-foundation
+PASS release-native-light-foundation (0.7s)
+START release-native-light-cad-
+PASS release-native-light-cad- (1.0s)
+START release-native-light-mechanics-
+PASS release-native-light-mechanics- (0.7s)
+START release-native-light-electrical-
+PASS release-native-light-electrical- (0.9s)
+START release-native-light-agent-
+PASS release-native-light-agent- (0.9s)
+START release-native-light-thermal-
+PASS release-native-light-thermal- (0.8s)
+START release-native-light-structural-
+PASS release-native-light-structural- (5.8s)
+START release-native-light-fluid-
+PASS release-native-light-fluid- (2.8s)
+START check_portability
+PASS check_portability (0.0s)
+START verify_vendor
+PASS verify_vendor (0.0s)
+START generate_shaders
+PASS generate_shaders (0.0s)
+START generate_thermal_records
+PASS generate_thermal_records (0.0s)
+START generate_structural_records
+PASS generate_structural_records (0.0s)
+START generate_fluid_records
+PASS generate_fluid_records (0.0s)
+START generate_thermal_fem_records
+PASS generate_thermal_fem_records (0.0s)
+START generate_verification_records
+PASS generate_verification_records (0.0s)
+PASS Current regression matrix; Linux, native macOS not tested

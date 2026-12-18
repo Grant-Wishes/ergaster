@@ -1,0 +1,86 @@
+increment 0.002 load 0.002 accepted 1 iterations 4 residual 1.14585581e-13 correction 4.63920293e-16
+increment 0.003 load 0.005 accepted 1 iterations 3 residual 1.73017152e-13 correction 2.05363238e-15
+increment 0.0045 load 0.0095 accepted 1 iterations 3 residual 3.19444707e-13 correction 8.92409656e-16
+increment 0.00675 load 0.01625 accepted 1 iterations 3 residual 4.58200152e-13 correction 2.16828753e-15
+increment 0.010125 load 0.026375 accepted 1 iterations 3 residual 9.23162205e-13 correction 1.79066115e-15
+increment 0.0151875 load 0.0415625 accepted 1 iterations 3 residual 1.1678396e-12 correction 1.0622975e-15
+increment 0.0227813 load 0.0643438 accepted 1 iterations 3 residual 1.61844906e-12 correction 7.57522342e-16
+increment 0.0341719 load 0.0985156 accepted 1 iterations 3 residual 2.20556782e-12 correction 3.33875281e-15
+increment 0.0512578 load 0.149773 accepted 1 iterations 3 residual 6.43769837e-12 correction 1.6130959e-14
+increment 0.0768867 load 0.22666 accepted 1 iterations 3 residual 4.97245342e-12 correction 7.40329956e-14
+increment 0.1 load 0.32666 accepted 1 iterations 3 residual 1.45932371e-11 correction 2.4654496e-13
+increment 0.1 load 0.42666 accepted 1 iterations 3 residual 1.47267913e-11 correction 3.45101869e-13
+increment 0.1 load 0.52666 accepted 1 iterations 3 residual 1.14863446e-11 correction 3.70582741e-13
+increment 0.1 load 0.62666 accepted 1 iterations 3 residual 2.55631313e-11 correction 3.8931282e-13
+increment 0.1 load 0.72666 accepted 1 iterations 3 residual 2.48668261e-11 correction 4.04260122e-13
+increment 0.1 load 0.82666 accepted 1 iterations 3 residual 3.32678881e-11 correction 4.10455254e-13
+increment 0.1 load 0.92666 accepted 1 iterations 3 residual 2.55747768e-11 correction 4.21266975e-13
+increment 0.0733398 load 1 accepted 1 iterations 3 residual 3.00379535e-11 correction 1.77157882e-13
+increment 0.002 load 0.002 accepted 1 iterations 5 residual 9.7140667e-14 correction 1.29240595e-15
+increment 0.003 load 0.005 accepted 1 iterations 4 residual 1.44154423e-13 correction 1.94327673e-13
+increment 0.0045 load 0.0095 accepted 1 iterations 4 residual 3.17840182e-13 correction 6.73844987e-12
+increment 0.00675 load 0.01625 accepted 1 iterations 4 residual 4.80123772e-13 correction 1.05828199e-10
+increment 0.010125 load 0.026375 accepted 1 iterations 4 residual 8.47464216e-13 correction 1.17549713e-09
+increment 0.0151875 load 0.0415625 accepted 1 iterations 5 residual 7.37628622e-13 correction 1.39260312e-13
+increment 0.0227813 load 0.0643438 accepted 1 iterations 5 residual 1.85155958e-12 correction 3.8738779e-12
+increment 0.0341719 load 0.0985156 accepted 1 iterations 5 residual 4.97541252e-12 correction 4.38302729e-09
+increment 0.0512578 load 0.149773 accepted 1 iterations 6 residual 4.35856527e-12 correction 1.06350674e-13
+increment 0.0512578 load 0.201031 accepted 1 iterations 6 residual 8.87469316e-12 correction 8.66404706e-13
+increment 0.0512578 load 0.252289 accepted 1 iterations 6 residual 5.98109396e-12 correction 1.52516161e-13
+increment 0.0512578 load 0.303547 accepted 1 iterations 6 residual 1.07601856e-11 correction 1.24743523e-13
+increment 0.0512578 load 0.354805 accepted 1 iterations 6 residual 1.31233248e-11 correction 7.17149411e-13
+increment 0.0512578 load 0.406063 accepted 1 iterations 6 residual 1.3871233e-11 correction 9.30808533e-13
+increment 0.0512578 load 0.45732 accepted 1 iterations 6 residual 1.95332503e-11 correction 7.15379302e-13
+increment 0.0512578 load 0.508578 accepted 1 iterations 6 residual 1.26023679e-11 correction 4.16774985e-13
+increment 0.0512578 load 0.559836 accepted 1 iterations 6 residual 2.54794565e-11 correction 2.02056851e-13
+increment 0.0512578 load 0.611094 accepted 1 iterations 6 residual 1.98635734e-11 correction 8.85271276e-14
+increment 0.0512578 load 0.662352 accepted 1 iterations 6 residual 2.10506768e-11 correction 3.77553984e-14
+increment 0.0512578 load 0.713609 accepted 1 iterations 6 residual 3.2705495e-11 correction 1.51091309e-14
+increment 0.0512578 load 0.764867 accepted 1 iterations 6 residual 2.45589441e-11 correction 5.39328704e-15
+increment 0.0512578 load 0.816125 accepted 1 iterations 6 residual 2.66987294e-11 correction 3.13842854e-15
+increment 0.0512578 load 0.867383 accepted 1 iterations 6 residual 2.94154741e-11 correction 2.31812451e-15
+increment 0.0512578 load 0.918641 accepted 1 iterations 6 residual 3.19737845e-11 correction 1.15017927e-15
+increment 0.0512578 load 0.969898 accepted 1 iterations 6 residual 2.6090581e-11 correction 5.66809947e-16
+increment 0.0301016 load 1 accepted 1 iterations 5 residual 2.07954473e-11 correction 6.05657976e-10
+increment 0.002 load 0.002 accepted 1 iterations 5 residual 1.27929601e-13 correction 1.00345844e-15
+increment 0.003 load 0.005 accepted 1 iterations 4 residual 2.07313418e-13 correction 1.92470768e-13
+increment 0.0045 load 0.0095 accepted 1 iterations 4 residual 8.10756526e-13 correction 6.63881693e-12
+increment 0.00675 load 0.01625 accepted 1 iterations 4 residual 9.52061138e-13 correction 1.04016197e-10
+increment 0.010125 load 0.026375 accepted 1 iterations 4 residual 1.78702265e-12 correction 1.15444177e-09
+increment 0.0151875 load 0.0415625 accepted 1 iterations 5 residual 4.29654418e-12 correction 1.45414965e-13
+increment 0.0227813 load 0.0643438 accepted 1 iterations 5 residual 3.2966137e-12 correction 3.80696913e-12
+increment 0.0341719 load 0.0985156 accepted 1 iterations 5 residual 5.31369878e-12 correction 4.67056161e-09
+increment 0.0512578 load 0.149773 accepted 1 iterations 6 residual 1.03000301e-11 correction 1.17641127e-13
+increment 0.0512578 load 0.201031 accepted 1 iterations 6 residual 1.88146969e-11 correction 9.17112128e-13
+increment 0.0512578 load 0.252289 accepted 1 iterations 6 residual 1.01799323e-11 correction 1.63129714e-13
+increment 0.0512578 load 0.303547 accepted 1 iterations 6 residual 1.82100066e-11 correction 1.29192063e-13
+increment 0.0512578 load 0.354805 accepted 1 iterations 6 residual 3.2612688e-11 correction 7.43248216e-13
+increment 0.0512578 load 0.406063 accepted 1 iterations 6 residual 2.73994e-11 correction 9.63233639e-13
+increment 0.0512578 load 0.45732 accepted 1 iterations 6 residual 2.11869655e-11 correction 7.36887809e-13
+increment 0.0512578 load 0.508578 accepted 1 iterations 6 residual 4.57690843e-11 correction 4.25448292e-13
+increment 0.0512578 load 0.559836 accepted 1 iterations 6 residual 3.4827036e-11 correction 2.073812e-13
+increment 0.0512578 load 0.611094 accepted 1 iterations 6 residual 4.82455031e-11 correction 9.0772311e-14
+increment 0.0512578 load 0.662352 accepted 1 iterations 6 residual 5.60420398e-11 correction 3.70945658e-14
+increment 0.0512578 load 0.713609 accepted 1 iterations 6 residual 4.72303675e-11 correction 1.49707202e-14
+increment 0.0512578 load 0.764867 accepted 1 iterations 6 residual 6.81703282e-11 correction 5.69361723e-15
+increment 0.0512578 load 0.816125 accepted 1 iterations 6 residual 7.52033143e-11 correction 2.34998442e-15
+increment 0.0512578 load 0.867383 accepted 1 iterations 6 residual 4.54634898e-11 correction 8.65103255e-16
+increment 0.0512578 load 0.918641 accepted 1 iterations 6 residual 6.09450606e-11 correction 3.06219597e-16
+increment 0.0512578 load 0.969898 accepted 1 iterations 6 residual 6.1236022e-11 correction 3.45233148e-16
+increment 0.0301016 load 1 accepted 1 iterations 5 residual 7.62054656e-11 correction 6.03102974e-10
+prescribed membrane reaction 2000000 expected 2000000
+strip n 8 load 0.001 nonlinear 1 shortening 6.60210122e-07 w 0.00332051212
+current force/moment equilibrium 1.30104264e-18 1.09920299e-17
+strip dof 108 accepted 18 rejected 0 Newton 55 assembly 6.52207 solve 0.00287044 total 6.52546 energy 1.66025597e-06 work 1.66025597e-06 residual 8.49832391e-16
+energy parts membrane 5.50198134e-18 bending 1.66015597e-06 shear 9.99999868e-11 drilling 3.43749623e-39 normalized work error 5.11868295e-10
+strip n 8 load 4 nonlinear 1 shortening 3.27621814 w 6.69320038
+current force/moment equilibrium 4.93030874e-16 2.17803091e-15
+strip dof 108 accepted 26 rejected 0 Newton 143 assembly 17.928 solve 0.00937715 total 17.9384 energy 9.23179425 work 9.24110632 residual 0.00931207008
+energy parts membrane 0.000339943302 bending 9.23067014 shear 0.000784163855 drilling -2.03738285e-26 normalized work error 0.00100869558
+Sze Liu Lo 2004 table 2 reference U 3.286 W 6.698; errors 0.0029768286 0.000716574679
+strip n 16 load 4 nonlinear 1 shortening 3.28617855 w 6.69837891
+current force/moment equilibrium 1.44355496e-15 3.3793411e-15
+strip dof 306 accepted 26 rejected 0 Newton 143 assembly 72.0683 solve 0.656882 total 72.7278 energy 9.22878523 work 9.23812973 residual 0.00934449857
+energy parts membrane 0.000340956667 bending 9.22766254 shear 0.000781731697 drilling -2.80766416e-25 normalized work error 0.00101253831
+Sze Liu Lo 2004 table 2 reference U 3.286 W 6.698; errors 5.43358923e-05 5.65704914e-05
+nonlinear shell integrated Newton/load/displacement/storage: PASS

@@ -1,0 +1,200 @@
+{
+  "archive_version": 1,
+  "host": "Linux ARM64; cross-platform values use tolerances, not bit identity",
+  "document_version": 8,
+  "notes": "Compact measured references; test sources define complete geometry, parameters and enforce thresholds. Recorded errors are not universal accuracy guarantees.",
+  "cases": [
+    {
+      "id": "T10-polynomial-patch",
+      "test": "test_t10",
+      "reference": "Quadratic barycentric polynomial differentiation",
+      "expected_error": 0,
+      "absolute_tolerance": 1e-12,
+      "unit": "strain",
+      "observed_error": 4.44e-16,
+      "solver": 2
+    },
+    {
+      "id": "cantilever-T10",
+      "test": "test_t10",
+      "reference": "Euler-Bernoulli FL^3/(3EI); finite clamp/shear effects remain",
+      "expected": 3e-06,
+      "relative_tolerance": 0.01,
+      "unit": "m",
+      "observed_values": [
+        2.9933774e-06,
+        3.00340009e-06
+      ],
+      "solver": 2
+    },
+    {
+      "id": "cantilever-modal-T10",
+      "test": "test_t10",
+      "reference": "1.8751040687^2/(2*pi*L^2)*sqrt(EI/(rho*A))",
+      "expected": 363.55108,
+      "relative_tolerance": 0.01,
+      "unit": "Hz",
+      "observed_values": [
+        365.071601,
+        364.217379
+      ],
+      "solver": 2
+    },
+    {
+      "id": "heat-linear-gradient",
+      "test": "test_thermal_fem",
+      "reference": "T(x)=300+100*x, L=1 m, constant conductivity",
+      "expected_error": 0,
+      "absolute_tolerance": 1e-06,
+      "unit": "K",
+      "observed_errors": [
+        6.3334937e-10,
+        4.4587978e-09
+      ],
+      "solver": 1
+    },
+    {
+      "id": "heat-source-spatial",
+      "test": "test_thermal_fem",
+      "reference": "T=300+q*x*(L-x)/(2*k)",
+      "unit": "K RMS",
+      "observed_errors": [
+        0.1639408,
+        0.0409638492,
+        0.010248707
+      ],
+      "required_behavior": "error decreases under independent spatial refinement",
+      "solver": 1
+    },
+    {
+      "id": "heat-transient-slab",
+      "test": "test_thermal_fem",
+      "reference": "Fourier sine series of one-dimensional heat equation; fixed spatial mesh",
+      "unit": "K max",
+      "timesteps_s": [
+        0.01,
+        0.005,
+        0.0025
+      ],
+      "observed_errors": [
+        2.1684993,
+        1.1242609,
+        0.57586968
+      ],
+      "required_behavior": "error decreases under time refinement",
+      "solver": 1
+    },
+    {
+      "id": "thermal-gradient-free-expansion",
+      "test": "test_thermal_fem",
+      "reference": "Compatible quadratic displacement for linear isotropic temperature field",
+      "expected_error": 0,
+      "absolute_tolerance": 1e-09,
+      "unit": "m",
+      "observed_error": 4.4064852e-13,
+      "solver": 2
+    },
+    {
+      "id": "free-fall-smooth",
+      "test": "test_mechanics_accuracy",
+      "reference": "z=-g*t^2/2, g=9.80665, t=1 s",
+      "expected": -4.903325,
+      "absolute_tolerance": 1e-12,
+      "unit": "m",
+      "solver": 2
+    },
+    {
+      "id": "square-duct-3D",
+      "test": "test_cfd3",
+      "reference": "u=16*a/(nu*pi^4)*sum_odd_mn sin(m*pi*y)sin(n*pi*z)/(m*n*(m^2+n^2)); unit square",
+      "unit": "m/s RMS",
+      "cross_sections": [
+        4,
+        8
+      ],
+      "observed_errors": [
+        0.0052758295,
+        0.0014325892
+      ],
+      "required_behavior": "fine/coarse error < .35",
+      "solver": 2
+    },
+    {
+      "id": "heated-channel-3D",
+      "test": "test_cfd3",
+      "reference": "Q=mdot*cp*(Tout-Tin), imposed uniform velocity and wall heat flux",
+      "expected": 320,
+      "absolute_tolerance": 0.01,
+      "unit": "K",
+      "observed_errors": [
+        1.12782118e-06,
+        6.10782536e-09
+      ],
+      "solver": 2
+    },
+    {
+      "id": "limited-scalar-transport",
+      "test": "test_transport_accuracy",
+      "reference": "Periodic sine translated by u*t; conservative minmod flux",
+      "unit": "K RMS",
+      "observed_errors": [
+        0.171407,
+        0.0466264,
+        0.0176866
+      ],
+      "required_behavior": "minmod < upwind; refinement improves error; unit step stays bounded",
+      "solver": 2
+    },
+    {
+      "id": "strong-heated-resistor",
+      "test": "test_strong_coupling",
+      "reference": "theta+alpha*theta^2/2=V^2*t/(Rref*C)",
+      "unit": "K",
+      "timesteps_s": [
+        0.01,
+        0.005,
+        0.0025
+      ],
+      "observed_errors": [
+        1.1461854,
+        0.600580856,
+        0.309264364
+      ],
+      "required_behavior": "time refinement improves error; Aitken/fixed relaxation agree",
+      "solver": 1
+    },
+    {
+      "id": "stiff-circuits",
+      "test": "tools/validation/ngspice_compare.py",
+      "reference": "Contained ngspice 42 oracle; supported models only",
+      "unit": "V",
+      "maximum_sample_error": 0.000277960105,
+      "comparisons": 85,
+      "production_dependency": false
+    },
+    {
+      "id": "cavity-advection-comparison",
+      "test": "test_cfd_validation --scheme-only",
+      "reference": "Ghia et al. Re=100 centerline data in tests/fixtures/cfd-ghia-re100.csv; t=30 s",
+      "unit": "m/s RMS",
+      "grids": [
+        16,
+        32
+      ],
+      "upwind_errors": [
+        0.02870656,
+        0.0144679353
+      ],
+      "minmod_errors": [
+        0.0142179849,
+        0.00254444251
+      ],
+      "required_behavior": "both schemes refine; fine minmod RMS < 0.8 times fine upwind; max centerline error < 0.05 m/s; divergence < 1e-7 /s; common actual dt=0.0025 s for both schemes and grids",
+      "solver": 2,
+      "timesteps_s": [
+        0.0025,
+        0.0025
+      ]
+    }
+  ]
+}

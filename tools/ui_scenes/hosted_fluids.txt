@@ -1,0 +1,13 @@
+# the CFD toolbar in Study and in Result (L6)
+wait 10
+theme light
+click "Study"
+click "Fluids"
+wait 4
+shot f01-fluids-study
+click "Run CFD"
+wait 60
+click "Result"
+wait 6
+shot f02-fluids-result
+quit

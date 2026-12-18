@@ -1,0 +1,30 @@
+# Mechanical acceptance: dimensions SI internally, generic example material.
+begin
+part.create Base
+sketch.create 1 XY BaseProfile
+sketch.rect 2 "-50 mm" "-50 mm" "100 mm" "100 mm"
+feature.extrude 2 "250 mm" BaseSolid
+material.create "Generic polymer example" 1000
+material.assign 1 5
+body.add 1 static
+collider.set 7 box auto
+part.create Arm
+param.set 9 arm_length length "300 mm"
+sketch.create 9 XY ArmProfile
+sketch.rect 11 0 "-15 mm" arm_length "30 mm"
+feature.extrude 11 "20 mm" ArmSolid
+entity.move 9 0 0 0.25
+material.assign 9 5
+body.add 9 dynamic
+collider.set 15 box auto
+joint.add revolute 15 7 0 1 0
+joint.anchor 17 0 0 0 0 0 0.25
+joint.limits 17 -0.7 0.7
+actuator.add 17 torque -0.4 1 0
+entity.create generic Ground
+body.add 19 static
+collider.set 20 plane manual
+sim.preset accurate
+commit
+save build/motorized-arm.lab
+mech.mass 15

@@ -1,0 +1,4 @@
+{
+  "source_digest": "5f9e4acd3d75afc3d2fa4230aa2f334aeab45e78d119188738030cd90fd8abdf",
+  "note": "source fingerprint includes Makefile, src, include, tests, tools, examples; docs excluded"
+}

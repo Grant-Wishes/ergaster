@@ -1,0 +1,1066 @@
+{
+ "scope": "F2-rejected candidates re-evaluated at the calibration reference (shell 2.5 mm)",
+ "rejected": 26,
+ "audited": 26,
+ "false_rejections": [],
+ "rejected_quantity_confirmed": 26,
+ "errors": [],
+ "candidates": [
+  {
+   "family": "channel",
+   "label": "reference",
+   "design": {
+    "bf": 30,
+    "H": 40,
+    "tw": 3,
+    "tf": 3
+   },
+   "f2_reasons": [
+    "disp_v",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.002464101956607774,
+     "limit": 0.002,
+     "violated": true
+    },
+    "stress_v": {
+     "value": 121925537.52336945,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 184585151.0831163,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "f1": {
+     "value": 320.789385776892,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "disp_v": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs2",
+   "design": {
+    "bf": 34.08172739735058,
+    "H": 60.35674487947078,
+    "tw": 3.6208446469318982,
+    "tf": 4.997228808586828
+   },
+   "f2_reasons": [
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.00028983710651344925,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 25386302.982638784,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 119294381.6659964,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "f1": {
+     "value": 350.27116147501863,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "channel",
+   "label": "lhs1",
+   "design": {
+    "bf": 50.601354941962036,
+    "H": 38.63487600841359,
+    "tw": 3.180048800369786,
+    "tf": 2.7947207368459615
+   },
+   "f2_reasons": [
+    "disp_v",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.002612853923168916,
+     "limit": 0.002,
+     "violated": true
+    },
+    "stress_v": {
+     "value": 116995789.78347509,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 74026759.45948029,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "f1": {
+     "value": 268.14244374184864,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "disp_v": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs3",
+   "design": {
+    "bf": 47.603569367414806,
+    "H": 28.548543123484826,
+    "tw": 4.336546245939442,
+    "tf": 1.7656211155556958
+   },
+   "f2_reasons": [
+    "disp_v"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.0021403603241299442,
+     "limit": 0.002,
+     "violated": true
+    },
+    "stress_v": {
+     "value": 97220841.28311285,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 177301901.51654524,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "f1": {
+     "value": 469.2548468567934,
+     "limit": 400.0,
+     "violated": false
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "disp_v": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs4",
+   "design": {
+    "bf": 46.52285958943089,
+    "H": 55.06597128507562,
+    "tw": 3.835138071124648,
+    "tf": 1.2532411354021888
+   },
+   "f2_reasons": [
+    "stress_l",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.0006144476260730371,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 51950274.20917724,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 260005044.81241852,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "f1": {
+     "value": 359.22442183403115,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "stress_l": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "channel",
+   "label": "lhs3",
+   "design": {
+    "bf": 47.603569367414806,
+    "H": 28.548543123484826,
+    "tw": 4.336546245939442,
+    "tf": 1.7656211155556958
+   },
+   "f2_reasons": [
+    "disp_v",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.004906800076226852,
+     "limit": 0.002,
+     "violated": true
+    },
+    "stress_v": {
+     "value": 178467743.3965062,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 124578227.85870442,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "f1": {
+     "value": 246.35323034078252,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "disp_v": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs6",
+   "design": {
+    "bf": 24.072454746669088,
+    "H": 43.03766214744354,
+    "tw": 2.3170431052844918,
+    "tf": 4.4202545536453846
+   },
+   "f2_reasons": [
+    "stress_l",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.000937510117813669,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 61728801.99297641,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 261621153.88886192,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "f1": {
+     "value": 263.5940204510367,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "stress_l": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "channel",
+   "label": "lhs4",
+   "design": {
+    "bf": 46.52285958943089,
+    "H": 55.06597128507562,
+    "tw": 3.835138071124648,
+    "tf": 1.2532411354021888
+   },
+   "f2_reasons": [
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.0011881711384444014,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 85599472.05930743,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 162629774.97326237,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "f1": {
+     "value": 378.1794555942821,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs7",
+   "design": {
+    "bf": 32.543868980558145,
+    "H": 55.755088600268074,
+    "tw": 5.938207669049872,
+    "tf": 3.6980006977284594
+   },
+   "f2_reasons": [
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.00035611368801756477,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 30343417.64731268,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 170763209.9244995,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "f1": {
+     "value": 285.0300093418471,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs8",
+   "design": {
+    "bf": 17.132431068347643,
+    "H": 62.369927157567574,
+    "tw": 2.799146560453641,
+    "tf": 5.974257560677969
+   },
+   "f2_reasons": [
+    "stress_l",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.0004274296509597447,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 39262143.27166406,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 363593423.27320474,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "f1": {
+     "value": 170.29967707552433,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "stress_l": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "channel",
+   "label": "lhs6",
+   "design": {
+    "bf": 24.072454746669088,
+    "H": 43.03766214744354,
+    "tw": 2.3170431052844918,
+    "tf": 4.4202545536453846
+   },
+   "f2_reasons": [
+    "stress_l",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.0018344914125795159,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 95161802.87266201,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 202384917.90284416,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "f1": {
+     "value": 342.0634283507709,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "stress_l": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs9",
+   "design": {
+    "bf": 21.596771256547633,
+    "H": 51.490371921114416,
+    "tw": 1.4223893692082752,
+    "tf": 2.1307714908411066
+   },
+   "f2_reasons": [
+    "stress_l",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.0012100062652178824,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 94478386.17332043,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 673839903.0658017,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "f1": {
+     "value": 211.90658303113992,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "stress_l": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "channel",
+   "label": "lhs8",
+   "design": {
+    "bf": 17.132431068347643,
+    "H": 62.369927157567574,
+    "tw": 2.799146560453641,
+    "tf": 5.974257560677969
+   },
+   "f2_reasons": [
+    "stress_l",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.0006666908354641966,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 52807494.26619316,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 277319448.59121627,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "f1": {
+     "value": 232.5252592289553,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "stress_l": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "channel",
+   "label": "lhs9",
+   "design": {
+    "bf": 21.596771256547633,
+    "H": 51.490371921114416,
+    "tw": 1.4223893692082752,
+    "tf": 2.1307714908411066
+   },
+   "f2_reasons": [
+    "disp_v",
+    "stress_l",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.003016570861733833,
+     "limit": 0.002,
+     "violated": true
+    },
+    "stress_v": {
+     "value": 188784505.50388,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "stress_l": {
+     "value": 460659762.82142186,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "f1": {
+     "value": 288.6703298691495,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "disp_v": true,
+    "stress_l": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs11",
+   "design": {
+    "bf": 29.752614555516182,
+    "H": 32.13290638774639,
+    "tw": 4.733119119279469,
+    "tf": 5.237144692106473
+   },
+   "f2_reasons": [
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.0012419698525223146,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 63057593.64665405,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 146757007.7951434,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "f1": {
+     "value": 327.077313111774,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs12",
+   "design": {
+    "bf": 17.73996305337799,
+    "H": 22.293447527384966,
+    "tw": 1.6802199945985992,
+    "tf": 1.6733526890255057
+   },
+   "f2_reasons": [
+    "disp_v",
+    "stress_v",
+    "stress_l",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.010255415080129926,
+     "limit": 0.002,
+     "violated": true
+    },
+    "stress_v": {
+     "value": 371484519.480718,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "stress_l": {
+     "value": 1229880807.9778156,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "f1": {
+     "value": 185.09269751910634,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "disp_v": true,
+    "stress_v": true,
+    "stress_l": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "channel",
+   "label": "lhs10",
+   "design": {
+    "bf": 39.039174662041944,
+    "H": 29.17951374128029,
+    "tw": 2.3843013193038685,
+    "tf": 4.69115056140894
+   },
+   "f2_reasons": [
+    "disp_v",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.003118834887983677,
+     "limit": 0.002,
+     "violated": true
+    },
+    "stress_v": {
+     "value": 105906601.96969508,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 84562156.4932281,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "f1": {
+     "value": 259.39775496326024,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "disp_v": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs13",
+   "design": {
+    "bf": 52.309036692612665,
+    "H": 24.201616661179973,
+    "tw": 5.197147151351926,
+    "tf": 5.463156017145383
+   },
+   "f2_reasons": [
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.001503463303507686,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 57355858.837316975,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 47939381.78499115,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "f1": {
+     "value": 383.1349295301612,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "channel",
+   "label": "lhs11",
+   "design": {
+    "bf": 29.752614555516182,
+    "H": 32.13290638774639,
+    "tw": 4.733119119279469,
+    "tf": 5.237144692106473
+   },
+   "f2_reasons": [
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.001917453578772382,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 84793379.88153331,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 120156573.18663844,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "f1": {
+     "value": 354.3028323300924,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "channel",
+   "label": "lhs12",
+   "design": {
+    "bf": 17.73996305337799,
+    "H": 22.293447527384966,
+    "tw": 1.6802199945985992,
+    "tf": 1.6733526890255057
+   },
+   "f2_reasons": [
+    "disp_v",
+    "stress_v",
+    "stress_l",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.017416344433267172,
+     "limit": 0.002,
+     "violated": true
+    },
+    "stress_v": {
+     "value": 518059820.93662924,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "stress_l": {
+     "value": 901622165.1194221,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "f1": {
+     "value": 233.5820405306677,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "disp_v": true,
+    "stress_v": true,
+    "stress_l": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs15",
+   "design": {
+    "bf": 38.01204235430998,
+    "H": 37.37295460630177,
+    "tw": 5.080867829450366,
+    "tf": 2.57746372795272
+   },
+   "f2_reasons": [
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.0010377303862645413,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 61192952.57463726,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 186053124.36396754,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "f1": {
+     "value": 358.42108553610666,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "ibeam",
+   "label": "lhs16",
+   "design": {
+    "bf": 26.33860346750646,
+    "H": 43.68186183097363,
+    "tw": 3.1471773571164414,
+    "tf": 3.8465605316487768
+   },
+   "f2_reasons": [
+    "stress_l",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.0008534259233069101,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 57554341.22606146,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 255024552.02229428,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "f1": {
+     "value": 270.4429250908545,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "stress_l": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "channel",
+   "label": "lhs13",
+   "design": {
+    "bf": 52.309036692612665,
+    "H": 24.201616661179973,
+    "tw": 5.197147151351926,
+    "tf": 5.463156017145383
+   },
+   "f2_reasons": [
+    "disp_v",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.0027918350996865254,
+     "limit": 0.002,
+     "violated": true
+    },
+    "stress_v": {
+     "value": 86863579.41031526,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 42118790.772784814,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "f1": {
+     "value": 232.95066637575007,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "disp_v": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "channel",
+   "label": "lhs14",
+   "design": {
+    "bf": 41.974422901607625,
+    "H": 47.12948068354824,
+    "tw": 2.026036091411616,
+    "tf": 2.9721104602150255
+   },
+   "f2_reasons": [
+    "disp_v",
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.0021387675284775818,
+     "limit": 0.002,
+     "violated": true
+    },
+    "stress_v": {
+     "value": 112282368.19717656,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 100795982.58236796,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "f1": {
+     "value": 299.4565474340039,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "disp_v": true,
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "channel",
+   "label": "lhs15",
+   "design": {
+    "bf": 38.01204235430998,
+    "H": 37.37295460630177,
+    "tw": 5.080867829450366,
+    "tf": 2.57746372795272
+   },
+   "f2_reasons": [
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.0019371985224246597,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 96443489.5642132,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 132523445.24855122,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "f1": {
+     "value": 353.4758635283204,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "f1": true
+   },
+   "false_rejection": false
+  },
+  {
+   "family": "channel",
+   "label": "lhs16",
+   "design": {
+    "bf": 26.33860346750646,
+    "H": 43.68186183097363,
+    "tw": 3.1471773571164414,
+    "tf": 3.8465605316487768
+   },
+   "f2_reasons": [
+    "f1"
+   ],
+   "refined": {
+    "disp_v": {
+     "value": 0.0016702345244096392,
+     "limit": 0.002,
+     "violated": false
+    },
+    "stress_v": {
+     "value": 91993819.9141632,
+     "limit": 184000000.0,
+     "violated": false
+    },
+    "stress_l": {
+     "value": 187481547.36380273,
+     "limit": 184000000.0,
+     "violated": true
+    },
+    "f1": {
+     "value": 360.6138894580563,
+     "limit": 400.0,
+     "violated": true
+    }
+   },
+   "rejected_quantities_still_violated": {
+    "f1": true
+   },
+   "false_rejection": false
+  }
+ ]
+}

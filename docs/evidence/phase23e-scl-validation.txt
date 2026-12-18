@@ -1,0 +1,49 @@
+A. uniform tension (100 MPa) on a 20 x 8 x 2 mm slab, nu 0.3
+   h 2.00 mm: 1536 tets, membrane error 7.57e-10, |bending|/sigma 5.56e-10 (largest over 5 sections so far)
+   h 1.41 mm: 3072 tets, membrane error 7.57e-10, |bending|/sigma 5.56e-10 (largest over 5 sections so far)
+   h 1.00 mm: 12288 tets, membrane error 7.57e-10, |bending|/sigma 5.56e-10 (largest over 5 sections so far)
+B. cantilever 20 x 8 x 2 mm, tip shear F = 26.667 N (sigma_b at the clamp 100 MPa), nu 0.0, section x = 10 mm, centre line
+   h 2.00 mm: 1536 tets, solve 0.2 s: sigma_b 47.72895 MPa (beam 50.00063), error 4.543 %, membrane t1t1 1.202 MPa (beam 0), membrane vm 3.329 MPa
+   h 1.40 mm: 3072 tets, solve 0.8 s: sigma_b 49.06242 MPa (beam 50.00063), error 1.876 %, membrane t1t1 0.738 MPa (beam 0), membrane vm 3.344 MPa
+   h 1.00 mm: 12288 tets, solve 4.3 s: sigma_b 49.59827 MPa (beam 50.00063), error 0.805 %, membrane t1t1 0.398 MPa (beam 0), membrane vm 3.007 MPa
+   h 0.70 mm: 18432 tets, solve 8.4 s: sigma_b 49.78522 MPa (beam 50.00063), error 0.431 %, membrane t1t1 0.281 MPa (beam 0), membrane vm 3.009 MPa
+   C. + axial traction 20 MPa at h 0.70 mm: membrane t1t1 20.28148 MPa (N/(b t) = 20), bending 49.78522 MPa (unchanged within 9.30e-11), membrane error 0.000 % of sigma_b
+   error 4.543 % -> 1.876 % -> 0.805 % -> 0.431 %; observed order 2.52 then 1.75
+B. cantilever 20 x 8 x 2 mm, tip shear F = 26.667 N (sigma_b at the clamp 100 MPa), nu 0.3, section x = 10 mm, centre line
+   h 2.00 mm: 1536 tets, solve 0.2 s: sigma_b 47.88404 MPa (beam 50.00063), error 4.233 %, membrane t1t1 1.164 MPa (beam 0), membrane vm 2.882 MPa
+   h 1.40 mm: 3072 tets, solve 0.8 s: sigma_b 49.02838 MPa (beam 50.00063), error 1.944 %, membrane t1t1 0.754 MPa (beam 0), membrane vm 2.773 MPa
+   h 1.00 mm: 12288 tets, solve 4.6 s: sigma_b 49.52580 MPa (beam 50.00063), error 0.950 %, membrane t1t1 0.393 MPa (beam 0), membrane vm 2.520 MPa
+   h 0.70 mm: 18432 tets, solve 9.0 s: sigma_b 49.69165 MPa (beam 50.00063), error 0.618 %, membrane t1t1 0.284 MPa (beam 0), membrane vm 2.496 MPa
+   C. + axial traction 20 MPa at h 0.70 mm: membrane t1t1 20.31089 MPa (N/(b t) = 20), bending 49.69171 MPa (unchanged within 1.23e-06), membrane error 0.055 % of sigma_b
+   error 4.233 % -> 1.944 % -> 0.950 % -> 0.618 %; observed order 2.13 then 1.20
+D. rigid clamp, slab 6 x 3 x 2 mm, tip shear 33.333 N (6 F L / (b t^2) = 99.9990 MPa), nu 0.0
+   h 1.00 mm: 768 tets, solve 0.1 s: raw von Mises peak 86.431 MPa at (0.104, 0.104, 1.862) mm | clamp section: sigma_b width average 98.5246 MPa (statics ratio 0.98526), centre line 96.6161 MPa (ratio 0.9662), membrane+bending vm at the centre 98.803 MPa, peak (not assessed) 7.753 MPa
+   h 0.70 mm: 4608 tets, solve 1.4 s: raw von Mises peak 93.632 MPa at (0.052, 0.052, 1.908) mm | clamp section: sigma_b width average 99.5137 MPa (statics ratio 0.99515), centre line 98.1761 MPa (ratio 0.9818), membrane+bending vm at the centre 99.441 MPa, peak (not assessed) 8.250 MPa
+   h 0.50 mm: 6144 tets, solve 2.2 s: raw von Mises peak 96.755 MPa at (0.052, 0.052, 1.931) mm | clamp section: sigma_b width average 99.7111 MPa (statics ratio 0.99712), centre line 98.7773 MPa (ratio 0.9878), membrane+bending vm at the centre 99.918 MPa, peak (not assessed) 9.099 MPa
+   h 0.35 mm: 36864 tets, solve 19.1 s: raw von Mises peak 101.346 MPa at (0.026, 0.026, 1.954) mm | clamp section: sigma_b width average 99.8551 MPa (statics ratio 0.99856), centre line 99.2167 MPa (ratio 0.9922), membrane+bending vm at the centre 100.000 MPa, peak (not assessed) 10.486 MPa
+   h 0.25 mm: 49152 tets, solve 29.3 s: raw von Mises peak 103.295 MPa at (0.026, 0.026, 1.965) mm | clamp section: sigma_b width average 99.9251 MPa (statics ratio 0.99926), centre line 99.4978 MPa (ratio 0.9950), membrane+bending vm at the centre 100.227 MPa, peak (not assessed) 11.251 MPa
+   raw peak 86.431 -> 103.295 MPa over h 1.0 -> 0.25 mm: log-log slope d ln P / d ln h = -0.129 (negative: diverges with refinement)
+   classification (ratio-2 ladder h = 1, 0.5, 0.25 mm, tol 0.03): raw peak UNVERIFIED (increment ratio 0.63); linearized centre line CONVERGED (0.33); linearized width average CONVERGED (0.18)
+   nu 0: raw peak classification UNVERIFIED (weak singularity, slope -0.129): reported, not gated
+D. rigid clamp, slab 6 x 3 x 2 mm, tip shear 33.333 N (6 F L / (b t^2) = 99.9990 MPa), nu 0.3
+   h 1.00 mm: 768 tets, solve 0.1 s: raw von Mises peak 82.531 MPa at (0.207, 0.052, 1.862) mm | clamp section: sigma_b width average 104.2306 MPa (statics ratio 1.04232), centre line 97.4894 MPa (ratio 0.9749), membrane+bending vm at the centre 87.285 MPa, peak (not assessed) 43.295 MPa
+   h 0.70 mm: 4608 tets, solve 1.5 s: raw von Mises peak 102.055 MPa at (0.104, 0.026, 1.908) mm | clamp section: sigma_b width average 102.7680 MPa (statics ratio 1.02769), centre line 97.2984 MPa (ratio 0.9730), membrane+bending vm at the centre 86.180 MPa, peak (not assessed) 50.606 MPa
+   h 0.50 mm: 6144 tets, solve 2.4 s: raw von Mises peak 105.589 MPa at (0.104, 0.026, 1.931) mm | clamp section: sigma_b width average 102.9821 MPa (statics ratio 1.02983), centre line 98.4221 MPa (ratio 0.9842), membrane+bending vm at the centre 86.939 MPa, peak (not assessed) 52.180 MPa
+   h 0.35 mm: 36864 tets, solve 21.9 s: raw von Mises peak 130.828 MPa at (0.052, 0.013, 1.954) mm | clamp section: sigma_b width average 101.4982 MPa (statics ratio 1.01499), centre line 97.7565 MPa (ratio 0.9776), membrane+bending vm at the centre 86.249 MPa, peak (not assessed) 63.551 MPa
+   h 0.25 mm: 49152 tets, solve 85.0 s: raw von Mises peak 133.630 MPa at (0.052, 0.013, 1.965) mm | clamp section: sigma_b width average 101.7153 MPa (statics ratio 1.01716), centre line 98.8669 MPa (ratio 0.9887), membrane+bending vm at the centre 87.329 MPa, peak (not assessed) 65.834 MPa
+   raw peak 82.531 -> 133.630 MPa over h 1.0 -> 0.25 mm: log-log slope d ln P / d ln h = -0.348 (negative: diverges with refinement)
+   classification (ratio-2 ladder h = 1, 0.5, 0.25 mm, tol 0.03): raw peak SINGULARITY_SUSPECTED (increment ratio 1.22); linearized centre line CONVERGED (0.48); linearized width average SINGULARITY_SUSPECTED (1.01)
+   (nu 0.3: the width average includes the SCLs on the free edges, which inherit the corner singularity of the clamp: SINGULARITY_SUSPECTED, reported not gated)
+   plate effect (nu 0.3): centre-line limit 0.9887 of the beam value, width average 1.0172 (statics 1.0000)
+E. sampling independence at x = 1.5 mm, h 0.5 mm: exact piecewise bending 75.808639 MPa, membrane+bending vm 75.143724 MPa (8 pieces over 8 elements)
+   Simpson    4 intervals: bending 75.869702 MPa (difference to exact 8.05e-04), membrane+bending vm difference 6.53e-04
+   Simpson    8 intervals: bending 75.840561 MPa (difference to exact 4.21e-04), membrane+bending vm difference 6.88e-04
+   Simpson   16 intervals: bending 75.824600 MPa (difference to exact 2.11e-04), membrane+bending vm difference 3.45e-04
+   Simpson   32 intervals: bending 75.816620 MPa (difference to exact 1.05e-04), membrane+bending vm difference 1.73e-04
+   Simpson   64 intervals: bending 75.812629 MPa (difference to exact 5.26e-05), membrane+bending vm difference 8.64e-05
+   Simpson  128 intervals: bending 75.810634 MPa (difference to exact 2.63e-05), membrane+bending vm difference 4.32e-05
+   Simpson  256 intervals: bending 75.809637 MPa (difference to exact 1.32e-05), membrane+bending vm difference 2.16e-05
+   Simpson  512 intervals: bending 75.809138 MPa (difference to exact 6.58e-06), membrane+bending vm difference 1.08e-05
+   Simpson 1024 intervals: bending 75.808889 MPa (difference to exact 3.29e-06), membrane+bending vm difference 5.40e-06
+SCL validation on T10 (uniform tension, cantilever bending and shear, combined, singular clamp, sampling independence): PASS
+exit 0

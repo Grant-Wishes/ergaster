@@ -1,0 +1,22 @@
+#include "lab/experiment.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+#include <string.h>
+#include <sys/resource.h>
+static double now(void){struct timespec t;clock_gettime(CLOCK_MONOTONIC,&t);return t.tv_sec+t.tv_nsec*1e-9;}
+static LabId apply(LabEditor *e,LabCommand c){LabResult r=lab_apply(e,&c);if(r.code){fprintf(stderr,"%s\n",r.message);exit(1);}return r.id;}
+static void good(LabResult r){if(r.code){fprintf(stderr,"%s\n",r.message);exit(1);}}
+static void device(LabEditor *e,unsigned type,double value,LabId a,LabId b){LabElectricalDevice d=lab_device_default(type);d.parameter[0]=value;LabId id=apply(e,(LabCommand){.kind=LAB_SET_DEVICE,.device=d});for(unsigned k=0;k<2;k++){LabElectricalTerminal t=*lab_device_terminal(lab_project(e),id,k);t.net=k?b:a;apply(e,(LabCommand){.kind=LAB_SET_TERMINAL,.id=t.id,.terminal=t});}}
+static void circuit(unsigned nodes,bool nonlinear){LabEditor *e=lab_editor_create();if(!e)exit(1);LabId ground=apply(e,(LabCommand){.kind=LAB_SET_ENET,.enet={.name="g",.ground=1}}),previous=0;double start=now();good(lab_begin(e));for(unsigned i=0;i<nodes;i++){LabId n=apply(e,(LabCommand){.kind=LAB_SET_ENET,.enet={.name="node"}});if(!i)device(e,LAB_E_VOLTAGE,1,n,ground);else device(e,LAB_E_RESISTOR,1000,previous,n);device(e,LAB_E_RESISTOR,10000,n,ground);if(nonlinear&&i>0)device(e,LAB_E_DIODE,1e-12,n,ground);previous=n;}good(lab_commit(e));double build=now()-start;LabCircuit *c=NULL;good(lab_circuit_create(lab_project(e),&c));start=now();good(lab_circuit_dc(c));double elapsed=now()-start;const LabCircuitDiagnostics *d=lab_circuit_diagnostics(c);printf("%u-node %s: definition %.6g s; DC %.6g s; LU %.6g s; assembly %.6g s; Newton %llu; runtime %zu bytes\n",nodes,nonlinear?"diode":"linear",build,elapsed,d->linear_seconds,d->assembly_seconds,(unsigned long long)d->newton_iterations,d->memory_bytes);lab_circuit_destroy(c);lab_editor_destroy(e);}
+static void example(const char *path,unsigned steps){
+    LabEditor *e=lab_editor_create();if(!e)exit(1);FILE *f=fopen(path,"r");if(!f)exit(1);char line[2048],out[4096];while(fgets(line,sizeof line,f))if(line[0]!='#'&&line[0]!='\n'&&strncmp(line,"save ",5))good(lab_console(e,line,out,sizeof out));fclose(f);
+    LabSimulationInstance *s=NULL;good(lab_simulation_create(lab_project(e),&s));double start=now(),coupling=0;for(unsigned i=0;i<steps;i++){good(lab_simulation_step(s));coupling+=lab_simulation_coupling(s)->seconds;}double elapsed=now()-start;
+    const LabMixedSignal *m=lab_simulation_mixed(s);const LabCircuitDiagnostics *d=lab_circuit_diagnostics(lab_mixed_circuit(m));const LabMixedDiagnostics *md=lab_mixed_diagnostics(m);
+    printf("%s: %u mechanics steps in %.6g s (%.6g steps/s); electrical %llu accepted %llu rejected (%.6g steps/s); LU %.6g s; coupling %.6g s; controller %.6g s; events %.6g s; runtime including mixed %zu bytes\n",path,steps,elapsed,steps/elapsed,(unsigned long long)d->accepted,(unsigned long long)d->rejected,d->accepted/elapsed,d->linear_seconds,coupling,md->controller_seconds,md->event_seconds,lab_simulation_diagnostics(s)->memory_bytes+md->memory_bytes+3*lab_device_count(lab_project(e))*sizeof(double));
+    lab_simulation_destroy(s);lab_editor_destroy(e);
+}
+static void pwm(void){
+    LabEditor *e=lab_editor_create();if(!e)exit(1);char out[1024];const char *commands[]={"e.net g ground","e.net input","e.net output","e.device voltage PWM 5","e.connect 4 0 2","e.connect 4 1 1","e.wave 4 pulse 0 5 0 0.00025 0.001 0.000001","e.device resistor R 100","e.connect 7 0 2","e.connect 7 1 3","e.device capacitor C 0.000001","e.connect 10 0 3","e.connect 10 1 1"};for(unsigned i=0;i<sizeof commands/sizeof commands[0];i++)good(lab_console(e,commands[i],out,sizeof out));LabCircuit *c=NULL;good(lab_circuit_create(lab_project(e),&c));double start=now();good(lab_circuit_advance(c,.1));double elapsed=now()-start;const LabCircuitDiagnostics *d=lab_circuit_diagnostics(c);printf("PWM RC 1kHz: %.6g s, %llu accepted %llu rejected, %.6g steps/s, LU %.6g s, %zu bytes\n",elapsed,(unsigned long long)d->accepted,(unsigned long long)d->rejected,d->accepted/elapsed,d->linear_seconds,d->memory_bytes);lab_circuit_destroy(c);lab_editor_destroy(e);
+}
+int main(void){setvbuf(stdout,NULL,_IONBF,0);circuit(100,false);circuit(500,false);circuit(50,true);pwm();example("examples/controlled-arm.labscript",1000);example("examples/two-wheel-rover.labscript",1000);struct rusage r;getrusage(RUSAGE_SELF,&r);printf("peak process RSS %ld host units (Linux KiB; macOS bytes; includes definition building)\n",r.ru_maxrss);return 0;}

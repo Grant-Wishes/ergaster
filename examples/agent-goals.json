@@ -1,0 +1,27 @@
+{
+  "engineering_api_version": 2,
+  "goals": [
+    {
+      "name": "Rover speed/current",
+      "project_script": "examples/two-wheel-rover.labscript",
+      "goal": "Inspect wheel controllers, motors and model cards. Compare the existing speed target with a lower target in a draft. Seek lower sampled peak current while retaining wheel motion. Report final speed, peak current, chassis displacement, warnings and sampling limitations. Do not claim settled control from a short run.",
+      "max_candidates": 3,
+      "simulation_steps_per_candidate": 1000,
+      "constraint": {"channel": "device_current", "source": "Motor0", "peak_max_A": 3.5},
+      "review_required": true
+    },
+    {
+      "name": "Arm control",
+      "project_script": "examples/controlled-arm.labscript",
+      "goal": "Inspect the arm position controller and physical assumptions. In at most three candidate experiments compare a modest proportional-gain change against the baseline. Report angle error, speed and sampled peak current. Prefer lower final angle error subject to a stated current limit; do not infer settling time unless the sampled trace demonstrates it.",
+      "max_candidates": 3,
+      "review_required": true
+    },
+    {
+      "name": "CAD mass",
+      "goal": "Inspect a selected parametric bracket, material density and driving dimensions. Propose a small thickness reduction only within user-specified dimensional bounds. Compare evaluated volume and derived mass, validate feature diagnostics and preserve stable references. No strength claim is supported without a structural solver.",
+      "max_candidates": 3,
+      "review_required": true
+    }
+  ]
+}

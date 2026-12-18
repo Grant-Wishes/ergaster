@@ -1,0 +1,17 @@
+[
+  {
+    "test": "test_nonlinear_shell",
+    "returncode": 0,
+    "seconds": 0.26480020605959
+  },
+  {
+    "test": "test_nonlinear_shell_solve",
+    "returncode": 0,
+    "seconds": 7.945032811025158
+  },
+  {
+    "test": "test_nonlinear_shell_failures",
+    "returncode": 0,
+    "seconds": 1.01715280697681
+  }
+]

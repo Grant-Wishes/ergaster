@@ -1,0 +1,17 @@
+[
+  {
+    "test": "test_submodel_transfer",
+    "code": 0,
+    "seconds": 0.8751742639578879
+  },
+  {
+    "test": "test_reduced_compute",
+    "code": 0,
+    "seconds": 3.3002442789729685
+  },
+  {
+    "test": "ibeam-combined",
+    "code": 0,
+    "seconds": 5.945866966154426
+  }
+]

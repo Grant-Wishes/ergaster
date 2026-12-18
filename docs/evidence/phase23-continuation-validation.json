@@ -1,0 +1,2208 @@
+{
+  "baseline": "4b84bf01d262e3a7b57f3e1f29caf2e5d8f632ad",
+  "scientific_source_commit": "0879ad8a73b9ce3170fc948ff04c447776496af9",
+  "scientific_source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+  "final_source_digest": "e25a7305241d7b70fadb3f12f9f3a64817ec6b04f4474aff52b2df1da65d1dfe",
+  "scope": "Full numerical/native matrices at scientific source; final metadata-only producer-version correction independently rebuilt/tested on release, ASan/UBSan and CUDA. No physics/tolerance change in final delta.",
+  "release_matrix": [
+    {
+      "label": "release-core",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 398.9872670280747,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-core.log",
+      "original_log": "build/current-final-release-core.log"
+    },
+    {
+      "label": "release-agent_protocol",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.2693586270324886,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-agent_protocol.log",
+      "original_log": "build/current-final-release-agent_protocol.log"
+    },
+    {
+      "label": "release-agent_schema",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.0439916409086436,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-agent_schema.log",
+      "original_log": "build/current-final-release-agent_schema.log"
+    },
+    {
+      "label": "release-agent_providers",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.9964278500992805,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-agent_providers.log",
+      "original_log": "build/current-final-release-agent_providers.log"
+    },
+    {
+      "label": "release-portable_golden",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.09624978294596076,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-portable_golden.log",
+      "original_log": "build/current-final-release-portable_golden.log"
+    },
+    {
+      "label": "release-thermal_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 3.063730876892805,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-thermal_agent.log",
+      "original_log": "build/current-final-release-thermal_agent.log"
+    },
+    {
+      "label": "release-structural_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.30708463094197214,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-structural_agent.log",
+      "original_log": "build/current-final-release-structural_agent.log"
+    },
+    {
+      "label": "release-fluid_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 12.13010848290287,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-fluid_agent.log",
+      "original_log": "build/current-final-release-fluid_agent.log"
+    },
+    {
+      "label": "release-thermal_fem_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.05528696603141725,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-thermal_fem_agent.log",
+      "original_log": "build/current-final-release-thermal_fem_agent.log"
+    },
+    {
+      "label": "release-verification_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 2.45855002803728,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-verification_agent.log",
+      "original_log": "build/current-final-release-verification_agent.log"
+    },
+    {
+      "label": "release-compute_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 4.016963531961665,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-compute_agent.log",
+      "original_log": "build/current-final-release-compute_agent.log"
+    },
+    {
+      "label": "release-nonlinear_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 3.372519128024578,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-nonlinear_agent.log",
+      "original_log": "build/current-final-release-nonlinear_agent.log"
+    },
+    {
+      "label": "release-advanced_fluid_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.03700926806777716,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-advanced_fluid_agent.log",
+      "original_log": "build/current-final-release-advanced_fluid_agent.log"
+    },
+    {
+      "label": "release-fluid_transfer_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 31.83597159991041,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-fluid_transfer_agent.log",
+      "original_log": "build/current-final-release-fluid_transfer_agent.log"
+    },
+    {
+      "label": "release-autodesign",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8786226310767233,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-autodesign.log",
+      "original_log": "build/current-final-release-autodesign.log"
+    },
+    {
+      "label": "release-autodesign_campaign",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.41895591700449586,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-autodesign_campaign.log",
+      "original_log": "build/current-final-release-autodesign_campaign.log"
+    },
+    {
+      "label": "release-autodesign_driver",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 201.96463358495384,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-autodesign_driver.log",
+      "original_log": "build/current-final-release-autodesign_driver.log"
+    },
+    {
+      "label": "release-autodesign_pool",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 20.75967359310016,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-autodesign_pool.log",
+      "original_log": "build/current-final-release-autodesign_pool.log"
+    },
+    {
+      "label": "release-reduced_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 1.5786910820752382,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-reduced_agent.log",
+      "original_log": "build/current-final-release-reduced_agent.log"
+    },
+    {
+      "label": "release-fidelity_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 12.126841365126893,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-fidelity_agent.log",
+      "original_log": "build/current-final-release-fidelity_agent.log"
+    },
+    {
+      "label": "release-open_section_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 3.9085606450680643,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-open_section_agent.log",
+      "original_log": "build/current-final-release-open_section_agent.log"
+    },
+    {
+      "label": "release-local_verification",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.019150875974446535,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-local_verification.log",
+      "original_log": "build/current-final-release-local_verification.log"
+    },
+    {
+      "label": "release-submodel_validation",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.017787432996556163,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-submodel_validation.log",
+      "original_log": "build/current-final-release-submodel_validation.log"
+    },
+    {
+      "label": "release-boundary_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 18.02098414883949,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-boundary_agent.log",
+      "original_log": "build/current-final-release-boundary_agent.log"
+    },
+    {
+      "label": "release-native-dark-foundation",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.6543354198802263,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-foundation.log",
+      "original_log": "build/current-final-release-native-dark-foundation.log"
+    },
+    {
+      "label": "release-native-dark-cad-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.9194621478673071,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-cad-.log",
+      "original_log": "build/current-final-release-native-dark-cad-.log"
+    },
+    {
+      "label": "release-native-dark-mechanics-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.665028739022091,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-mechanics-.log",
+      "original_log": "build/current-final-release-native-dark-mechanics-.log"
+    },
+    {
+      "label": "release-native-dark-electrical-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8304667130578309,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-electrical-.log",
+      "original_log": "build/current-final-release-native-dark-electrical-.log"
+    },
+    {
+      "label": "release-native-dark-agent-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8776242269668728,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-agent-.log",
+      "original_log": "build/current-final-release-native-dark-agent-.log"
+    },
+    {
+      "label": "release-native-dark-thermal-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8223872049711645,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-thermal-.log",
+      "original_log": "build/current-final-release-native-dark-thermal-.log"
+    },
+    {
+      "label": "release-native-dark-structural-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 5.534796444000676,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-structural-.log",
+      "original_log": "build/current-final-release-native-dark-structural-.log"
+    },
+    {
+      "label": "release-native-dark-fluid-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 2.7036163539160043,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-fluid-.log",
+      "original_log": "build/current-final-release-native-dark-fluid-.log"
+    },
+    {
+      "label": "release-native-light-foundation",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.6547958590090275,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-light-foundation.log",
+      "original_log": "build/current-final-release-native-light-foundation.log"
+    },
+    {
+      "label": "release-native-light-cad-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.9204066970851272,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-light-cad-.log",
+      "original_log": "build/current-final-release-native-light-cad-.log"
+    },
+    {
+      "label": "release-native-light-mechanics-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.7169945589266717,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-light-mechanics-.log",
+      "original_log": "build/current-final-release-native-light-mechanics-.log"
+    },
+    {
+      "label": "release-native-light-electrical-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8296374999918044,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-light-electrical-.log",
+      "original_log": "build/current-final-release-native-light-electrical-.log"
+    },
+    {
+      "label": "release-native-light-agent-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8540314580313861,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-light-agent-.log",
+      "original_log": "build/current-final-release-native-light-agent-.log"
+    },
+    {
+      "label": "release-native-light-thermal-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8015394827816635,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-light-thermal-.log",
+      "original_log": "build/current-final-release-native-light-thermal-.log"
+    },
+    {
+      "label": "release-native-light-structural-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 5.580654104007408,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-light-structural-.log",
+      "original_log": "build/current-final-release-native-light-structural-.log"
+    },
+    {
+      "label": "release-native-light-fluid-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 2.642248947871849,
+      "log": "tmp/phase23-continuation/release-logs/current-final-release-native-light-fluid-.log",
+      "original_log": "build/current-final-release-native-light-fluid-.log"
+    },
+    {
+      "label": "check_portability",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.05188784399069846,
+      "log": "tmp/phase23-continuation/release-logs/current-final-check_portability.log",
+      "original_log": "build/current-final-check_portability.log"
+    },
+    {
+      "label": "verify_vendor",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.031043909955769777,
+      "log": "tmp/phase23-continuation/release-logs/current-final-verify_vendor.log",
+      "original_log": "build/current-final-verify_vendor.log"
+    },
+    {
+      "label": "generate_shaders",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.014245344093069434,
+      "log": "tmp/phase23-continuation/release-logs/current-final-generate_shaders.log",
+      "original_log": "build/current-final-generate_shaders.log"
+    },
+    {
+      "label": "generate_thermal_records",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.025388760957866907,
+      "log": "tmp/phase23-continuation/release-logs/current-final-generate_thermal_records.log",
+      "original_log": "build/current-final-generate_thermal_records.log"
+    },
+    {
+      "label": "generate_structural_records",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.026215530931949615,
+      "log": "tmp/phase23-continuation/release-logs/current-final-generate_structural_records.log",
+      "original_log": "build/current-final-generate_structural_records.log"
+    },
+    {
+      "label": "generate_fluid_records",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.0248835280071944,
+      "log": "tmp/phase23-continuation/release-logs/current-final-generate_fluid_records.log",
+      "original_log": "build/current-final-generate_fluid_records.log"
+    },
+    {
+      "label": "generate_thermal_fem_records",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.024375959066674113,
+      "log": "tmp/phase23-continuation/release-logs/current-final-generate_thermal_fem_records.log",
+      "original_log": "build/current-final-generate_thermal_fem_records.log"
+    },
+    {
+      "label": "generate_verification_records",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.025513193104416132,
+      "log": "tmp/phase23-continuation/release-logs/current-final-generate_verification_records.log",
+      "original_log": "build/current-final-generate_verification_records.log"
+    }
+  ],
+  "combined_release_sanitized_workflow_matrix": [
+    {
+      "label": "release-core",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 398.9872670280747,
+      "log": "build/current-final-release-core.log"
+    },
+    {
+      "label": "release-agent_protocol",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.2693586270324886,
+      "log": "build/current-final-release-agent_protocol.log"
+    },
+    {
+      "label": "release-agent_schema",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.0439916409086436,
+      "log": "build/current-final-release-agent_schema.log"
+    },
+    {
+      "label": "release-agent_providers",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.9964278500992805,
+      "log": "build/current-final-release-agent_providers.log"
+    },
+    {
+      "label": "release-portable_golden",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.09624978294596076,
+      "log": "build/current-final-release-portable_golden.log"
+    },
+    {
+      "label": "release-thermal_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 3.063730876892805,
+      "log": "build/current-final-release-thermal_agent.log"
+    },
+    {
+      "label": "release-structural_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.30708463094197214,
+      "log": "build/current-final-release-structural_agent.log"
+    },
+    {
+      "label": "release-fluid_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 12.13010848290287,
+      "log": "build/current-final-release-fluid_agent.log"
+    },
+    {
+      "label": "release-thermal_fem_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.05528696603141725,
+      "log": "build/current-final-release-thermal_fem_agent.log"
+    },
+    {
+      "label": "release-verification_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 2.45855002803728,
+      "log": "build/current-final-release-verification_agent.log"
+    },
+    {
+      "label": "release-compute_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 4.016963531961665,
+      "log": "build/current-final-release-compute_agent.log"
+    },
+    {
+      "label": "release-nonlinear_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 3.372519128024578,
+      "log": "build/current-final-release-nonlinear_agent.log"
+    },
+    {
+      "label": "release-advanced_fluid_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.03700926806777716,
+      "log": "build/current-final-release-advanced_fluid_agent.log"
+    },
+    {
+      "label": "release-fluid_transfer_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 31.83597159991041,
+      "log": "build/current-final-release-fluid_transfer_agent.log"
+    },
+    {
+      "label": "release-autodesign",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8786226310767233,
+      "log": "build/current-final-release-autodesign.log"
+    },
+    {
+      "label": "release-autodesign_campaign",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.41895591700449586,
+      "log": "build/current-final-release-autodesign_campaign.log"
+    },
+    {
+      "label": "release-autodesign_driver",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 201.96463358495384,
+      "log": "build/current-final-release-autodesign_driver.log"
+    },
+    {
+      "label": "release-autodesign_pool",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 20.75967359310016,
+      "log": "build/current-final-release-autodesign_pool.log"
+    },
+    {
+      "label": "release-reduced_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 1.5786910820752382,
+      "log": "build/current-final-release-reduced_agent.log"
+    },
+    {
+      "label": "release-fidelity_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 12.126841365126893,
+      "log": "build/current-final-release-fidelity_agent.log"
+    },
+    {
+      "label": "release-open_section_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 3.9085606450680643,
+      "log": "build/current-final-release-open_section_agent.log"
+    },
+    {
+      "label": "release-local_verification",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.019150875974446535,
+      "log": "build/current-final-release-local_verification.log"
+    },
+    {
+      "label": "release-submodel_validation",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.017787432996556163,
+      "log": "build/current-final-release-submodel_validation.log"
+    },
+    {
+      "label": "release-boundary_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 18.02098414883949,
+      "log": "build/current-final-release-boundary_agent.log"
+    },
+    {
+      "label": "release-native-dark-foundation",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.6543354198802263,
+      "log": "build/current-final-release-native-dark-foundation.log"
+    },
+    {
+      "label": "release-native-dark-cad-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.9194621478673071,
+      "log": "build/current-final-release-native-dark-cad-.log"
+    },
+    {
+      "label": "release-native-dark-mechanics-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.665028739022091,
+      "log": "build/current-final-release-native-dark-mechanics-.log"
+    },
+    {
+      "label": "release-native-dark-electrical-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8304667130578309,
+      "log": "build/current-final-release-native-dark-electrical-.log"
+    },
+    {
+      "label": "release-native-dark-agent-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8776242269668728,
+      "log": "build/current-final-release-native-dark-agent-.log"
+    },
+    {
+      "label": "release-native-dark-thermal-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8223872049711645,
+      "log": "build/current-final-release-native-dark-thermal-.log"
+    },
+    {
+      "label": "release-native-dark-structural-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 5.534796444000676,
+      "log": "build/current-final-release-native-dark-structural-.log"
+    },
+    {
+      "label": "release-native-dark-fluid-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 2.7036163539160043,
+      "log": "build/current-final-release-native-dark-fluid-.log"
+    },
+    {
+      "label": "release-native-light-foundation",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.6547958590090275,
+      "log": "build/current-final-release-native-light-foundation.log"
+    },
+    {
+      "label": "release-native-light-cad-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.9204066970851272,
+      "log": "build/current-final-release-native-light-cad-.log"
+    },
+    {
+      "label": "release-native-light-mechanics-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.7169945589266717,
+      "log": "build/current-final-release-native-light-mechanics-.log"
+    },
+    {
+      "label": "release-native-light-electrical-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8296374999918044,
+      "log": "build/current-final-release-native-light-electrical-.log"
+    },
+    {
+      "label": "release-native-light-agent-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8540314580313861,
+      "log": "build/current-final-release-native-light-agent-.log"
+    },
+    {
+      "label": "release-native-light-thermal-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8015394827816635,
+      "log": "build/current-final-release-native-light-thermal-.log"
+    },
+    {
+      "label": "release-native-light-structural-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 5.580654104007408,
+      "log": "build/current-final-release-native-light-structural-.log"
+    },
+    {
+      "label": "release-native-light-fluid-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 2.642248947871849,
+      "log": "build/current-final-release-native-light-fluid-.log"
+    },
+    {
+      "label": "sanitize-workflow-build",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.09612010302953422,
+      "log": "build/current-final-sanitize-workflow-build.log"
+    },
+    {
+      "label": "sanitize-agent_protocol",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.39113492309115827,
+      "log": "build/current-final-sanitize-agent_protocol.log"
+    },
+    {
+      "label": "sanitize-agent_schema",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.07408392592333257,
+      "log": "build/current-final-sanitize-agent_schema.log"
+    },
+    {
+      "label": "sanitize-agent_providers",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 1.0270229990128428,
+      "log": "build/current-final-sanitize-agent_providers.log"
+    },
+    {
+      "label": "sanitize-portable_golden",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.13814506097696722,
+      "log": "build/current-final-sanitize-portable_golden.log"
+    },
+    {
+      "label": "sanitize-thermal_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 4.116255587898195,
+      "log": "build/current-final-sanitize-thermal_agent.log"
+    },
+    {
+      "label": "sanitize-structural_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8574464078992605,
+      "log": "build/current-final-sanitize-structural_agent.log"
+    },
+    {
+      "label": "sanitize-fluid_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 18.278919350821525,
+      "log": "build/current-final-sanitize-fluid_agent.log"
+    },
+    {
+      "label": "sanitize-thermal_fem_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.11342277913354337,
+      "log": "build/current-final-sanitize-thermal_fem_agent.log"
+    },
+    {
+      "label": "sanitize-verification_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 8.615735494997352,
+      "log": "build/current-final-sanitize-verification_agent.log"
+    },
+    {
+      "label": "sanitize-compute_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 15.34826346184127,
+      "log": "build/current-final-sanitize-compute_agent.log"
+    },
+    {
+      "label": "sanitize-nonlinear_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 11.57999998703599,
+      "log": "build/current-final-sanitize-nonlinear_agent.log"
+    },
+    {
+      "label": "sanitize-advanced_fluid_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.0931224268861115,
+      "log": "build/current-final-sanitize-advanced_fluid_agent.log"
+    },
+    {
+      "label": "sanitize-fluid_transfer_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 123.6771280830726,
+      "log": "build/current-final-sanitize-fluid_transfer_agent.log"
+    },
+    {
+      "label": "sanitize-autodesign",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 3.2928270518314093,
+      "log": "build/current-final-sanitize-autodesign.log"
+    },
+    {
+      "label": "sanitize-autodesign_campaign",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.3924290069844574,
+      "log": "build/current-final-sanitize-autodesign_campaign.log"
+    },
+    {
+      "label": "sanitize-autodesign_driver",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 916.1032936100382,
+      "log": "build/current-final-sanitize-autodesign_driver.log"
+    },
+    {
+      "label": "sanitize-autodesign_pool",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 77.8312269540038,
+      "log": "build/current-final-sanitize-autodesign_pool.log"
+    },
+    {
+      "label": "sanitize-reduced_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 6.832536621019244,
+      "log": "build/current-final-sanitize-reduced_agent.log"
+    },
+    {
+      "label": "sanitize-fidelity_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 42.24900623597205,
+      "log": "build/current-final-sanitize-fidelity_agent.log"
+    },
+    {
+      "label": "sanitize-open_section_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 17.968614893965423,
+      "log": "build/current-final-sanitize-open_section_agent.log"
+    },
+    {
+      "label": "sanitize-local_verification",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.03302426007576287,
+      "log": "build/current-final-sanitize-local_verification.log"
+    },
+    {
+      "label": "sanitize-submodel_validation",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.017531050834804773,
+      "log": "build/current-final-sanitize-submodel_validation.log"
+    },
+    {
+      "label": "sanitize-boundary_agent",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 43.149685262935236,
+      "log": "build/current-final-sanitize-boundary_agent.log"
+    },
+    {
+      "label": "sanitize-native-dark-foundation",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8053669258952141,
+      "log": "build/current-final-sanitize-native-dark-foundation.log"
+    },
+    {
+      "label": "sanitize-native-dark-cad-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 1.1592098239343613,
+      "log": "build/current-final-sanitize-native-dark-cad-.log"
+    },
+    {
+      "label": "sanitize-native-dark-mechanics-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.8567800130695105,
+      "log": "build/current-final-sanitize-native-dark-mechanics-.log"
+    },
+    {
+      "label": "sanitize-native-dark-electrical-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 1.0701588501688093,
+      "log": "build/current-final-sanitize-native-dark-electrical-.log"
+    },
+    {
+      "label": "sanitize-native-dark-agent-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 1.0515745228622109,
+      "log": "build/current-final-sanitize-native-dark-agent-.log"
+    },
+    {
+      "label": "sanitize-native-dark-thermal-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 1.0072706541977823,
+      "log": "build/current-final-sanitize-native-dark-thermal-.log"
+    },
+    {
+      "label": "sanitize-native-dark-structural-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 17.45780470990576,
+      "log": "build/current-final-sanitize-native-dark-structural-.log"
+    },
+    {
+      "label": "sanitize-native-dark-fluid-",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 3.626769579946995,
+      "log": "build/current-final-sanitize-native-dark-fluid-.log"
+    },
+    {
+      "label": "check_portability",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.050997168058529496,
+      "log": "build/current-final-check_portability.log"
+    },
+    {
+      "label": "verify_vendor",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.017339757876470685,
+      "log": "build/current-final-verify_vendor.log"
+    },
+    {
+      "label": "generate_shaders",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.013305403990671039,
+      "log": "build/current-final-generate_shaders.log"
+    },
+    {
+      "label": "generate_thermal_records",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.012699272017925978,
+      "log": "build/current-final-generate_thermal_records.log"
+    },
+    {
+      "label": "generate_structural_records",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.013970641884952784,
+      "log": "build/current-final-generate_structural_records.log"
+    },
+    {
+      "label": "generate_fluid_records",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.013075083028525114,
+      "log": "build/current-final-generate_fluid_records.log"
+    },
+    {
+      "label": "generate_thermal_fem_records",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.012539878021925688,
+      "log": "build/current-final-generate_thermal_fem_records.log"
+    },
+    {
+      "label": "generate_verification_records",
+      "passed": true,
+      "source_digest": "c9e8e9e59e3915016844e302a66e69377b1875833a7f3bbcad1d0f307795baad",
+      "seconds": 0.01249771798029542,
+      "log": "build/current-final-generate_verification_records.log"
+    }
+  ],
+  "cuda_matrix": [
+    {
+      "label": "build",
+      "passed": true,
+      "seconds": 7.914639567025006,
+      "log": "build/current-cuda-build.log"
+    },
+    {
+      "label": "spd",
+      "passed": true,
+      "seconds": 0.3937632190063596,
+      "log": "build/current-cuda-spd.log"
+    },
+    {
+      "label": "structural",
+      "passed": true,
+      "seconds": 12.992739578010514,
+      "log": "build/current-cuda-structural.log"
+    },
+    {
+      "label": "t10",
+      "passed": true,
+      "seconds": 122.27748787798919,
+      "log": "build/current-cuda-t10.log"
+    },
+    {
+      "label": "boundary_submodel",
+      "passed": true,
+      "seconds": 9.808380275964737,
+      "log": "build/current-cuda-boundary_submodel.log"
+    },
+    {
+      "label": "submodel_closure",
+      "passed": true,
+      "seconds": 0.45100576989352703,
+      "log": "build/current-cuda-submodel_closure.log"
+    },
+    {
+      "label": "submodel_transfer",
+      "passed": true,
+      "seconds": 0.828150724992156,
+      "log": "build/current-cuda-submodel_transfer.log"
+    },
+    {
+      "label": "thermal_fem",
+      "passed": true,
+      "seconds": 2.330604982096702,
+      "log": "build/current-cuda-thermal_fem.log"
+    },
+    {
+      "label": "cfd",
+      "passed": true,
+      "seconds": 9.90265379101038,
+      "log": "build/current-cuda-cfd.log"
+    },
+    {
+      "label": "cfd3",
+      "passed": true,
+      "seconds": 4.108886165078729,
+      "log": "build/current-cuda-cfd3.log"
+    },
+    {
+      "label": "cfd_validation",
+      "passed": true,
+      "seconds": 240.82155577093363,
+      "log": "build/current-cuda-cfd_validation.log"
+    },
+    {
+      "label": "transport_accuracy",
+      "passed": true,
+      "seconds": 0.831778165185824,
+      "log": "build/current-cuda-transport_accuracy.log"
+    },
+    {
+      "label": "sst-equivalence",
+      "passed": true,
+      "seconds": 2.311699926154688,
+      "log": "build/current-cuda-sst-equivalence.log"
+    },
+    {
+      "label": "invalid-launch",
+      "passed": true,
+      "seconds": 0.3891043299809098,
+      "log": "build/current-cuda-invalid-launch.log"
+    },
+    {
+      "label": "refinement",
+      "passed": true,
+      "seconds": 14.548612548038363,
+      "log": "build/current-cuda-refinement.log"
+    },
+    {
+      "label": "agent",
+      "passed": true,
+      "seconds": 3.2926353379152715,
+      "log": "build/current-cuda-agent.log"
+    },
+    {
+      "label": "memcheck-spd",
+      "passed": true,
+      "seconds": 0.5466234129853547,
+      "log": "build/current-cuda-memcheck-spd.log"
+    },
+    {
+      "label": "memcheck-compute",
+      "passed": true,
+      "seconds": 0.548156039789319,
+      "log": "build/current-cuda-memcheck-compute.log"
+    },
+    {
+      "label": "memcheck-compute_domains",
+      "passed": true,
+      "seconds": 4.964595220983028,
+      "log": "build/current-cuda-memcheck-compute_domains.log"
+    },
+    {
+      "label": "memcheck-sst_cuda",
+      "passed": true,
+      "seconds": 9.280584051040933,
+      "log": "build/current-cuda-memcheck-sst_cuda.log"
+    },
+    {
+      "label": "racecheck-spd",
+      "passed": true,
+      "seconds": 1.392703867983073,
+      "log": "build/current-cuda-racecheck-spd.log"
+    },
+    {
+      "label": "racecheck-compute",
+      "passed": true,
+      "seconds": 1.5006838841363788,
+      "log": "build/current-cuda-racecheck-compute.log"
+    },
+    {
+      "label": "racecheck-compute_domains",
+      "passed": true,
+      "seconds": 308.2100555768702,
+      "log": "build/current-cuda-racecheck-compute_domains.log"
+    },
+    {
+      "label": "racecheck-sst_cuda",
+      "passed": true,
+      "seconds": 729.3389053470455,
+      "log": "build/current-cuda-racecheck-sst_cuda.log"
+    },
+    {
+      "label": "initcheck-spd",
+      "passed": true,
+      "seconds": 0.5818432301748544,
+      "log": "build/current-cuda-initcheck-spd.log"
+    },
+    {
+      "label": "initcheck-compute",
+      "passed": true,
+      "seconds": 0.5570733258500695,
+      "log": "build/current-cuda-initcheck-compute.log"
+    },
+    {
+      "label": "initcheck-compute_domains",
+      "passed": true,
+      "seconds": 3.3675778079777956,
+      "log": "build/current-cuda-initcheck-compute_domains.log"
+    },
+    {
+      "label": "initcheck-sst_cuda",
+      "passed": true,
+      "seconds": 6.196542573161423,
+      "log": "build/current-cuda-initcheck-sst_cuda.log"
+    },
+    {
+      "label": "synccheck-spd",
+      "passed": true,
+      "seconds": 0.5581272181589156,
+      "log": "build/current-cuda-synccheck-spd.log"
+    },
+    {
+      "label": "synccheck-compute",
+      "passed": true,
+      "seconds": 0.5609078670386225,
+      "log": "build/current-cuda-synccheck-compute.log"
+    },
+    {
+      "label": "synccheck-compute_domains",
+      "passed": true,
+      "seconds": 4.259613564936444,
+      "log": "build/current-cuda-synccheck-compute_domains.log"
+    },
+    {
+      "label": "synccheck-sst_cuda",
+      "passed": true,
+      "seconds": 9.773394163930789,
+      "log": "build/current-cuda-synccheck-sst_cuda.log"
+    },
+    {
+      "label": "debug-build",
+      "passed": true,
+      "seconds": 5.092579805990681,
+      "log": "build/current-cuda-debug-build.log"
+    },
+    {
+      "label": "debug-agent",
+      "passed": true,
+      "seconds": 12.989044067915529,
+      "log": "build/current-cuda-debug-agent.log"
+    },
+    {
+      "label": "native-dark-structural",
+      "passed": true,
+      "seconds": 4.568998222006485,
+      "log": "build/current-cuda-native-dark-structural.log"
+    },
+    {
+      "label": "native-dark-fluid",
+      "passed": true,
+      "seconds": 3.1719946230296046,
+      "log": "build/current-cuda-native-dark-fluid.log"
+    },
+    {
+      "label": "native-light-structural",
+      "passed": true,
+      "seconds": 4.380745302187279,
+      "log": "build/current-cuda-native-light-structural.log"
+    },
+    {
+      "label": "native-light-fluid",
+      "passed": true,
+      "seconds": 3.2203856711275876,
+      "log": "build/current-cuda-native-light-fluid.log"
+    }
+  ],
+  "asan_ubsan_core": {
+    "passed": true,
+    "executables": [
+      "build/sanitize/test_compute",
+      "build/sanitize/test_sketch",
+      "build/sanitize/test_cad_geometry",
+      "build/sanitize/test_cad_failures",
+      "build/sanitize/test_cad_parts",
+      "build/sanitize/test_constraints",
+      "build/sanitize/test_profiles",
+      "build/sanitize/test_materials",
+      "build/sanitize/test_mechanics",
+      "build/sanitize/test_experiments",
+      "build/sanitize/test_mechanics_failures",
+      "build/sanitize/test_mechanics_assemblies",
+      "build/sanitize/test_broadphase",
+      "build/sanitize/test_contact_stability",
+      "build/sanitize/test_electrical",
+      "build/sanitize/test_controller",
+      "build/sanitize/test_motor",
+      "build/sanitize/test_multiphysics",
+      "build/sanitize/test_electrical_failures",
+      "build/sanitize/test_agent",
+      "build/sanitize/test_agent_failures",
+      "build/sanitize/test_agent_runtime",
+      "build/sanitize/test_platform",
+      "build/sanitize/test_platform_mock",
+      "build/sanitize/test_design",
+      "build/sanitize/test_thermal",
+      "build/sanitize/test_thermal_coupling",
+      "build/sanitize/test_thermal_failures",
+      "build/sanitize/test_structural",
+      "build/sanitize/test_structural_failures",
+      "build/sanitize/test_fluid_network",
+      "build/sanitize/test_cfd",
+      "build/sanitize/test_cfd_validation",
+      "build/sanitize/test_fluid_failures",
+      "build/sanitize/test_fluid_coupling",
+      "build/sanitize/test_verification",
+      "build/sanitize/test_t10",
+      "build/sanitize/test_general",
+      "build/sanitize/test_sparse_circuit",
+      "build/sanitize/test_thermal_fem",
+      "build/sanitize/test_mechanics_accuracy",
+      "build/sanitize/test_cfd3",
+      "build/sanitize/test_transport_accuracy",
+      "build/sanitize/test_strong_coupling",
+      "build/sanitize/test_verification_run",
+      "build/sanitize/test_numerical_failures",
+      "build/sanitize/test_compute_failures",
+      "build/sanitize/test_spd",
+      "build/sanitize/test_formats",
+      "build/sanitize/test_plasticity",
+      "build/sanitize/test_nonlinear",
+      "build/sanitize/test_radiation",
+      "build/sanitize/test_nonlinear_failures",
+      "build/sanitize/test_sst",
+      "build/sanitize/test_compressible",
+      "build/sanitize/test_fluid_transfer",
+      "build/sanitize/test_fluid_transfer_fault",
+      "build/sanitize/test_reduced_elements",
+      "build/sanitize/test_reduced_structural",
+      "build/sanitize/test_shell_verification",
+      "build/sanitize/test_mode_tracking",
+      "build/sanitize/test_open_section",
+      "build/sanitize/test_reduced_failures",
+      "build/sanitize/test_reduced_compute",
+      "build/sanitize/test_boundary_submodel",
+      "build/sanitize/test_submodel_closure",
+      "build/sanitize/test_submodel_transfer",
+      "build/sanitize/test_cad_model",
+      "build/sanitize/test_parameters",
+      "build/sanitize/test_core",
+      "build/sanitize/test_geometry_ui",
+      "build/sanitize/test_failures"
+    ],
+    "options": {
+      "ASAN_OPTIONS": "detect_stack_use_after_return=1:halt_on_error=1",
+      "UBSAN_OPTIONS": "halt_on_error=1"
+    },
+    "suppressions": []
+  },
+  "metadata_delta": {
+    "passed": true,
+    "checks": [
+      "release/CUDA/ASan+UBSan build",
+      "structural persistence + recorded producer version + future version rejection",
+      "public structural API summary/store",
+      "directional/mixed transfer",
+      "sanitized canonical 0.75% assertion unchanged",
+      "sanitized junction kinematics",
+      "forced CUDA cut transfer/junction test"
+    ]
+  },
+  "archive": {
+    "path": "phase23-continuation-validation-logs.tar.gz",
+    "sha256": "55e16a3f84705bb4b6c841e03b83cb45e3ff1233d6829b938edd54ea593e5f9a"
+  },
+  "logs": [
+    {
+      "path": "build/current-cuda-agent.log",
+      "bytes": 109,
+      "sha256": "9fe934288b6240eaaafa51159e5d90dc69a3308fbe4e9e205e0d184d26ab8d23"
+    },
+    {
+      "path": "build/current-cuda-boundary_submodel.log",
+      "bytes": 1464,
+      "sha256": "11672c59d0c584b157a347f3097529636b6c834d14cb115d729d5cfaa876204e"
+    },
+    {
+      "path": "build/current-cuda-build.log",
+      "bytes": 111528,
+      "sha256": "2812f9d53921c1589bd89d1413d7694d6f02bc70b1b400f522eaa9e625505674"
+    },
+    {
+      "path": "build/current-cuda-cfd.log",
+      "bytes": 639,
+      "sha256": "2a4c3b7d5c5caf3aebdebdf13d7ccf0c739bbab3a43b28619ed145a9ff0445df"
+    },
+    {
+      "path": "build/current-cuda-cfd3.log",
+      "bytes": 936,
+      "sha256": "a32abeceebb5c21776b9ca42ac251fd18ed47c5c669eb320f2a8aa8537b751c2"
+    },
+    {
+      "path": "build/current-cuda-cfd_validation.log",
+      "bytes": 986,
+      "sha256": "730caf132af66aee93e3d478bdfac64c811a6cd4fe8e3a2151bbe064e9302e44"
+    },
+    {
+      "path": "build/current-cuda-debug-agent.log",
+      "bytes": 109,
+      "sha256": "9fe934288b6240eaaafa51159e5d90dc69a3308fbe4e9e205e0d184d26ab8d23"
+    },
+    {
+      "path": "build/current-cuda-debug-build.log",
+      "bytes": 68084,
+      "sha256": "0bacccbc1f1c51727914926e5b4c6aa4df624eb7ccff8ae0b674c93ce356474b"
+    },
+    {
+      "path": "build/current-cuda-initcheck-compute.log",
+      "bytes": 343,
+      "sha256": "3bd7833ef2f886de57ef080e901ab604b460273e5c1f5bead61519cca2a261dd"
+    },
+    {
+      "path": "build/current-cuda-initcheck-compute_domains.log",
+      "bytes": 3593,
+      "sha256": "3d9bc5fb991b014e0340a6749fffa6cfc5dea6bda4e19ab700429159333f89a2"
+    },
+    {
+      "path": "build/current-cuda-initcheck-spd.log",
+      "bytes": 243,
+      "sha256": "db85ae0cc59cbca0f06ee3fb4100143e8f2324bc6432678b63fb87165e765863"
+    },
+    {
+      "path": "build/current-cuda-initcheck-sst_cuda.log",
+      "bytes": 734,
+      "sha256": "1ea164888504c4c923298242d9e853e97c4909875f16906d01da06a47eaff0c6"
+    },
+    {
+      "path": "build/current-cuda-invalid-launch.log",
+      "bytes": 86,
+      "sha256": "418aff75197a3b4d618fc74ff671b77fb76197c9aa7d12325e5a7c70fb055bb8"
+    },
+    {
+      "path": "build/current-cuda-memcheck-compute.log",
+      "bytes": 343,
+      "sha256": "3bd7833ef2f886de57ef080e901ab604b460273e5c1f5bead61519cca2a261dd"
+    },
+    {
+      "path": "build/current-cuda-memcheck-compute_domains.log",
+      "bytes": 3592,
+      "sha256": "6b5f2d495c228f732c6a87fe2add5f5c464ec0da9421d38b7ec56e1d60d575b4"
+    },
+    {
+      "path": "build/current-cuda-memcheck-spd.log",
+      "bytes": 243,
+      "sha256": "db85ae0cc59cbca0f06ee3fb4100143e8f2324bc6432678b63fb87165e765863"
+    },
+    {
+      "path": "build/current-cuda-memcheck-sst_cuda.log",
+      "bytes": 734,
+      "sha256": "1ea164888504c4c923298242d9e853e97c4909875f16906d01da06a47eaff0c6"
+    },
+    {
+      "path": "build/current-cuda-native-dark-fluid.log",
+      "bytes": 2139,
+      "sha256": "538d9e0e99b682f4a0999621fc959908286d7fafdfac27ef35dfeec250187f2b"
+    },
+    {
+      "path": "build/current-cuda-native-dark-structural.log",
+      "bytes": 3871,
+      "sha256": "5904053fc687e008026f26753a955bac8ca587eb368224086feed3b20e7ce6cb"
+    },
+    {
+      "path": "build/current-cuda-native-light-fluid.log",
+      "bytes": 2139,
+      "sha256": "d3e178845b60f8a3ceee4a1ff0ec671e9f915107751a9f52f414785e7f059b55"
+    },
+    {
+      "path": "build/current-cuda-native-light-structural.log",
+      "bytes": 3871,
+      "sha256": "f5a695fe7c9ed94bd3f400197b3e212aedbeab90c869ff128ba4e1a8aa3fbf41"
+    },
+    {
+      "path": "build/current-cuda-racecheck-compute.log",
+      "bytes": 381,
+      "sha256": "f41a239b5294dd14b2d888a47ede4d3a725b60fff3f67392b3dc00092926a44c"
+    },
+    {
+      "path": "build/current-cuda-racecheck-compute_domains.log",
+      "bytes": 3591,
+      "sha256": "4f3f7b5719c5c0b23a73aa419565b745c496078b0ce01e6f746fe800f1d2e5a2"
+    },
+    {
+      "path": "build/current-cuda-racecheck-spd.log",
+      "bytes": 281,
+      "sha256": "4754a711f3d4ae01fbbe36cd9f5cb7cd125e1b1e688b728dc96551f33510954a"
+    },
+    {
+      "path": "build/current-cuda-racecheck-sst_cuda.log",
+      "bytes": 772,
+      "sha256": "82bad7804ff4d65faff9abbaa0af1a588b69bfad1660133b260fae28b49b0420"
+    },
+    {
+      "path": "build/current-cuda-refinement.log",
+      "bytes": 256,
+      "sha256": "522f6bd5a0c3190549aa77834fe5065d62f839bfa100765bcb52e880b923c707"
+    },
+    {
+      "path": "build/current-cuda-spd.log",
+      "bytes": 181,
+      "sha256": "34b38663f5d2da0d1e6799baf3f8fe8557eaa56b74a436c3dc62f8da045a3a28"
+    },
+    {
+      "path": "build/current-cuda-sst-equivalence.log",
+      "bytes": 672,
+      "sha256": "f8dec0e43358aad4860c198c36df644c0ff881f73d417de3534305c03d8860a0"
+    },
+    {
+      "path": "build/current-cuda-structural.log",
+      "bytes": 1947,
+      "sha256": "cded2368670d174077813cba83233d89050a1fbbdea22982db1a915d8dcdec20"
+    },
+    {
+      "path": "build/current-cuda-submodel_closure.log",
+      "bytes": 1100,
+      "sha256": "2f2b08282556f66029b4e78dd365c386f6ca27ad332502f3d5b40ba6f7381add"
+    },
+    {
+      "path": "build/current-cuda-submodel_transfer.log",
+      "bytes": 663,
+      "sha256": "c1c4c5298d55f001f833f742ad4e370053690750d9d802d302b0c70086ed408c"
+    },
+    {
+      "path": "build/current-cuda-synccheck-compute.log",
+      "bytes": 343,
+      "sha256": "3bd7833ef2f886de57ef080e901ab604b460273e5c1f5bead61519cca2a261dd"
+    },
+    {
+      "path": "build/current-cuda-synccheck-compute_domains.log",
+      "bytes": 3597,
+      "sha256": "ea2e82f5d9f4bdb7feab422434302333813b6225908f810b267f6df1d029c38a"
+    },
+    {
+      "path": "build/current-cuda-synccheck-spd.log",
+      "bytes": 243,
+      "sha256": "db85ae0cc59cbca0f06ee3fb4100143e8f2324bc6432678b63fb87165e765863"
+    },
+    {
+      "path": "build/current-cuda-synccheck-sst_cuda.log",
+      "bytes": 734,
+      "sha256": "1ea164888504c4c923298242d9e853e97c4909875f16906d01da06a47eaff0c6"
+    },
+    {
+      "path": "build/current-cuda-t10.log",
+      "bytes": 612,
+      "sha256": "34b767ae81920576c23a7ca1c82bf7af41a71b6a57aaaec5dcbf4d0d59157503"
+    },
+    {
+      "path": "build/current-cuda-thermal_fem.log",
+      "bytes": 937,
+      "sha256": "9501bf2ddfa00f5306d05e74ce1bc2656757d8423a99363d98b6d76ab7d99dd0"
+    },
+    {
+      "path": "build/current-cuda-transport_accuracy.log",
+      "bytes": 659,
+      "sha256": "867d2c9e043bf2ae6373bdb57ce8406225afba062cbb41c91359ff1573df6347"
+    },
+    {
+      "path": "build/current-final-check_portability.log",
+      "bytes": 73,
+      "sha256": "f8cd1621e9f83719ba9209246c3947b0030e0fb713730fcf469f84afa40e647f"
+    },
+    {
+      "path": "build/current-final-generate_fluid_records.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "build/current-final-generate_shaders.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "build/current-final-generate_structural_records.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "build/current-final-generate_thermal_fem_records.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "build/current-final-generate_thermal_records.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "build/current-final-generate_verification_records.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "build/current-final-release-advanced_fluid_agent.log",
+      "bytes": 102,
+      "sha256": "4db04cd1dc1d67f29cfa4d40ae7c7bc0a51377a21d5424b93be018ae9ae9ac64"
+    },
+    {
+      "path": "build/current-final-release-agent_protocol.log",
+      "bytes": 339,
+      "sha256": "a1adf2450db7b867454a3f2c157b81ac0258a633d77779a675393984a07fec62"
+    },
+    {
+      "path": "build/current-final-release-agent_providers.log",
+      "bytes": 343,
+      "sha256": "2d08f8b21e2ef9abb58154414a2f207a1f965413001fcb237ffa67653845a8d4"
+    },
+    {
+      "path": "build/current-final-release-agent_schema.log",
+      "bytes": 60,
+      "sha256": "99ada28e7bdf1f557f0e810e9b928169f0347ebb11ff99ac6feaa6410459aa51"
+    },
+    {
+      "path": "build/current-final-release-autodesign.log",
+      "bytes": 1464,
+      "sha256": "beb48b3bd24b1936aa88e9275f4a0452f701823914fa0667e74ad04909549223"
+    },
+    {
+      "path": "build/current-final-release-autodesign_campaign.log",
+      "bytes": 1982,
+      "sha256": "94f0c73db8867bf39cebd239f1eb48a2b805f562ff07a1252291af6fed79bb34"
+    },
+    {
+      "path": "build/current-final-release-autodesign_driver.log",
+      "bytes": 131,
+      "sha256": "5268a4c8702f81f46146bc95d1527cd4e90456ef0ba6a5d47fd9474f86949c3e"
+    },
+    {
+      "path": "build/current-final-release-autodesign_pool.log",
+      "bytes": 188,
+      "sha256": "39a227dfab85713760e38799465b58338f6f9f17ddc0ac9479b38f935f48512b"
+    },
+    {
+      "path": "build/current-final-release-boundary_agent.log",
+      "bytes": 37,
+      "sha256": "5a05832c0752b1757a63e0d7d1208353d9f8bc71cf7d497eac485c4734fa6d6d"
+    },
+    {
+      "path": "build/current-final-release-compute_agent.log",
+      "bytes": 109,
+      "sha256": "9fe934288b6240eaaafa51159e5d90dc69a3308fbe4e9e205e0d184d26ab8d23"
+    },
+    {
+      "path": "build/current-final-release-core.log",
+      "bytes": 469521,
+      "sha256": "7cb484e172b3a3cec2b9c003c89c43e2de9ef84c3a3b64042bbe9261804767b2"
+    },
+    {
+      "path": "build/current-final-release-fidelity_agent.log",
+      "bytes": 104,
+      "sha256": "96146934f86a02da2afc0ad0327c1a1ab763b448a0bc53916758414f907c8bc8"
+    },
+    {
+      "path": "build/current-final-release-fluid_agent.log",
+      "bytes": 4719,
+      "sha256": "ecfb4dca3d96b18c17eac93e2a3f3cb9cb8d0396d207368fbffb940330a7dd88"
+    },
+    {
+      "path": "build/current-final-release-fluid_transfer_agent.log",
+      "bytes": 3734,
+      "sha256": "75cf6dae7c5ef3dbb6b2e10f3a8663ec1e7cd88d26ef570c852218c3f7704ded"
+    },
+    {
+      "path": "build/current-final-release-local_verification.log",
+      "bytes": 54,
+      "sha256": "1c2daa48b4d10aa6622b4919697c380e2a0667e0e623cb6c9944a7eb80c56f40"
+    },
+    {
+      "path": "build/current-final-release-native-dark-agent-.log",
+      "bytes": 1008,
+      "sha256": "d7b860a54d26c2100b08e8ecb50529a8ac86729cabf97e6a28d2dba273043ddc"
+    },
+    {
+      "path": "build/current-final-release-native-dark-cad-.log",
+      "bytes": 304,
+      "sha256": "b8d46e812d1e2befafa80a3e388ecc0eeb1af2f0a2b6192294e5d9757723b935"
+    },
+    {
+      "path": "build/current-final-release-native-dark-electrical-.log",
+      "bytes": 304,
+      "sha256": "1adb3522030e9a4e3545c9ee74d83067fa74dd7bfd601f18b3a0848a12db0650"
+    },
+    {
+      "path": "build/current-final-release-native-dark-fluid-.log",
+      "bytes": 2552,
+      "sha256": "ca901b88a38597047c3ca26674f559bf7ffa3e1aa441ba30242cc365a0429d79"
+    },
+    {
+      "path": "build/current-final-release-native-dark-foundation.log",
+      "bytes": 304,
+      "sha256": "de07452e92786f989577ed6b3730a371a0159c4b2bd22ec9dd3a063f964fdfea"
+    },
+    {
+      "path": "build/current-final-release-native-dark-mechanics-.log",
+      "bytes": 334,
+      "sha256": "19af0af068c53182f5f818e6f6d556438cfc2a8dec3b4b4773daa83d290f605a"
+    },
+    {
+      "path": "build/current-final-release-native-dark-structural-.log",
+      "bytes": 3871,
+      "sha256": "4b3b2ce1f54ecc371c28036632b0585e044c1ba6b819085456e86aebb6d53008"
+    },
+    {
+      "path": "build/current-final-release-native-dark-thermal-.log",
+      "bytes": 1395,
+      "sha256": "a03b99a4512a2ae8f3df0f3359df92535d383c406e177f9df74380ae0cd3f00c"
+    },
+    {
+      "path": "build/current-final-release-native-light-agent-.log",
+      "bytes": 1011,
+      "sha256": "ed0a56b3ac181677e3e122609985889b184f8aa25536d3c56c632219351a86c3"
+    },
+    {
+      "path": "build/current-final-release-native-light-cad-.log",
+      "bytes": 304,
+      "sha256": "62280f6890476ef7923082dd16f99201af4a702dfdf3540b7d3ee2e926f7fa9e"
+    },
+    {
+      "path": "build/current-final-release-native-light-electrical-.log",
+      "bytes": 304,
+      "sha256": "819b754601e174898b8b82ef407cd31f5dcc191d2f33f480ee687a72a505f852"
+    },
+    {
+      "path": "build/current-final-release-native-light-fluid-.log",
+      "bytes": 2552,
+      "sha256": "04109209e311b08764d42d5973e6e1b8288ed44582a18347a4900edebdd7bf24"
+    },
+    {
+      "path": "build/current-final-release-native-light-foundation.log",
+      "bytes": 304,
+      "sha256": "b16a39c19111a8296c79a4e01dc57e88a216d9f16e42fb3e95877e2f37f8aef6"
+    },
+    {
+      "path": "build/current-final-release-native-light-mechanics-.log",
+      "bytes": 334,
+      "sha256": "251b19b2a11f7b84c60547b4a0a1d03a02f95f7f2e83ee1c0c8809163b58388d"
+    },
+    {
+      "path": "build/current-final-release-native-light-structural-.log",
+      "bytes": 3871,
+      "sha256": "b34fddca9091a34e5b3e82ad26a693bdbd966b6d292e55bf0e03a24782bc8dad"
+    },
+    {
+      "path": "build/current-final-release-native-light-thermal-.log",
+      "bytes": 1395,
+      "sha256": "f657bdd374da4f4bc9311654bcee0de46b6d28113b431f879415487f03196145"
+    },
+    {
+      "path": "build/current-final-release-nonlinear_agent.log",
+      "bytes": 428,
+      "sha256": "3449fccc7d6cfe17632acc81ddaf7673552ffacf5ef6fade39ba4b9609cfd108"
+    },
+    {
+      "path": "build/current-final-release-open_section_agent.log",
+      "bytes": 154,
+      "sha256": "23a0368d18ed864ffad1e545ae397856dedc8160e2ab4472b99277ca00b0ed9e"
+    },
+    {
+      "path": "build/current-final-release-portable_golden.log",
+      "bytes": 192,
+      "sha256": "30bc8c3efa5331e3e0d9282e87277a76b89ba105d380ffed4a8234a79cdf7054"
+    },
+    {
+      "path": "build/current-final-release-reduced_agent.log",
+      "bytes": 322,
+      "sha256": "dc6bc0445bb2ad601a0d5c08aa5c64513aba0cf3fabf70f2a2e6825425288088"
+    },
+    {
+      "path": "build/current-final-release-structural_agent.log",
+      "bytes": 8098,
+      "sha256": "2ef4d152ce57539a8baba990ac6af07dc91bad143e716c241f30df36c439dce7"
+    },
+    {
+      "path": "build/current-final-release-submodel_validation.log",
+      "bytes": 76,
+      "sha256": "bca903701fc3d359d04cb8559d21e9739f049b6c3c87efbb7ae5e34618c6b44e"
+    },
+    {
+      "path": "build/current-final-release-thermal_agent.log",
+      "bytes": 1747,
+      "sha256": "582bc83b84e6bc4005cd9dccf3b1571217d97d0b675025c4790e70771ff2a355"
+    },
+    {
+      "path": "build/current-final-release-thermal_fem_agent.log",
+      "bytes": 117,
+      "sha256": "1cfa447bb6a2e231d4ec51ded637d4397e3ce1cb222990ad537dda4f2a961051"
+    },
+    {
+      "path": "build/current-final-release-verification_agent.log",
+      "bytes": 157,
+      "sha256": "46b331478ba18fae01c9789869d9ebc4757fb0d2edba7238bcf4b8bad59dad3a"
+    },
+    {
+      "path": "build/current-final-sanitize-advanced_fluid_agent.log",
+      "bytes": 102,
+      "sha256": "4db04cd1dc1d67f29cfa4d40ae7c7bc0a51377a21d5424b93be018ae9ae9ac64"
+    },
+    {
+      "path": "build/current-final-sanitize-agent_protocol.log",
+      "bytes": 339,
+      "sha256": "a1adf2450db7b867454a3f2c157b81ac0258a633d77779a675393984a07fec62"
+    },
+    {
+      "path": "build/current-final-sanitize-agent_providers.log",
+      "bytes": 343,
+      "sha256": "2d08f8b21e2ef9abb58154414a2f207a1f965413001fcb237ffa67653845a8d4"
+    },
+    {
+      "path": "build/current-final-sanitize-agent_schema.log",
+      "bytes": 60,
+      "sha256": "99ada28e7bdf1f557f0e810e9b928169f0347ebb11ff99ac6feaa6410459aa51"
+    },
+    {
+      "path": "build/current-final-sanitize-autodesign.log",
+      "bytes": 1464,
+      "sha256": "beb48b3bd24b1936aa88e9275f4a0452f701823914fa0667e74ad04909549223"
+    },
+    {
+      "path": "build/current-final-sanitize-autodesign_campaign.log",
+      "bytes": 1982,
+      "sha256": "94f0c73db8867bf39cebd239f1eb48a2b805f562ff07a1252291af6fed79bb34"
+    },
+    {
+      "path": "build/current-final-sanitize-autodesign_driver.log",
+      "bytes": 131,
+      "sha256": "5268a4c8702f81f46146bc95d1527cd4e90456ef0ba6a5d47fd9474f86949c3e"
+    },
+    {
+      "path": "build/current-final-sanitize-autodesign_pool.log",
+      "bytes": 188,
+      "sha256": "a4eb3c35d732becd3b484185056c8953b7cbe21d847cabdb8ec9d75cdf75e500"
+    },
+    {
+      "path": "build/current-final-sanitize-boundary_agent.log",
+      "bytes": 37,
+      "sha256": "5a05832c0752b1757a63e0d7d1208353d9f8bc71cf7d497eac485c4734fa6d6d"
+    },
+    {
+      "path": "build/current-final-sanitize-compute_agent.log",
+      "bytes": 109,
+      "sha256": "9fe934288b6240eaaafa51159e5d90dc69a3308fbe4e9e205e0d184d26ab8d23"
+    },
+    {
+      "path": "build/current-final-sanitize-fidelity_agent.log",
+      "bytes": 104,
+      "sha256": "96146934f86a02da2afc0ad0327c1a1ab763b448a0bc53916758414f907c8bc8"
+    },
+    {
+      "path": "build/current-final-sanitize-fluid_agent.log",
+      "bytes": 4702,
+      "sha256": "bb570e51a060aed0fed96c93daa287f797738d24cf6cc53dd7a9590aabc659fd"
+    },
+    {
+      "path": "build/current-final-sanitize-fluid_transfer_agent.log",
+      "bytes": 3735,
+      "sha256": "720147c18f92c56107a774f092bb1f7ce8bb5f7163e06a7f114b1824e8bb9e8f"
+    },
+    {
+      "path": "build/current-final-sanitize-local_verification.log",
+      "bytes": 54,
+      "sha256": "1c2daa48b4d10aa6622b4919697c380e2a0667e0e623cb6c9944a7eb80c56f40"
+    },
+    {
+      "path": "build/current-final-sanitize-native-dark-agent-.log",
+      "bytes": 1008,
+      "sha256": "d7b860a54d26c2100b08e8ecb50529a8ac86729cabf97e6a28d2dba273043ddc"
+    },
+    {
+      "path": "build/current-final-sanitize-native-dark-cad-.log",
+      "bytes": 304,
+      "sha256": "b8d46e812d1e2befafa80a3e388ecc0eeb1af2f0a2b6192294e5d9757723b935"
+    },
+    {
+      "path": "build/current-final-sanitize-native-dark-electrical-.log",
+      "bytes": 304,
+      "sha256": "1adb3522030e9a4e3545c9ee74d83067fa74dd7bfd601f18b3a0848a12db0650"
+    },
+    {
+      "path": "build/current-final-sanitize-native-dark-fluid-.log",
+      "bytes": 2552,
+      "sha256": "dbfbcecb7a2fb7ae79d5957c71f0809b32ecf51c1140d40bfeb3f28191b0be19"
+    },
+    {
+      "path": "build/current-final-sanitize-native-dark-foundation.log",
+      "bytes": 304,
+      "sha256": "de07452e92786f989577ed6b3730a371a0159c4b2bd22ec9dd3a063f964fdfea"
+    },
+    {
+      "path": "build/current-final-sanitize-native-dark-mechanics-.log",
+      "bytes": 334,
+      "sha256": "19af0af068c53182f5f818e6f6d556438cfc2a8dec3b4b4773daa83d290f605a"
+    },
+    {
+      "path": "build/current-final-sanitize-native-dark-structural-.log",
+      "bytes": 3871,
+      "sha256": "f5a695fe7c9ed94bd3f400197b3e212aedbeab90c869ff128ba4e1a8aa3fbf41"
+    },
+    {
+      "path": "build/current-final-sanitize-native-dark-thermal-.log",
+      "bytes": 1395,
+      "sha256": "a03b99a4512a2ae8f3df0f3359df92535d383c406e177f9df74380ae0cd3f00c"
+    },
+    {
+      "path": "build/current-final-sanitize-nonlinear_agent.log",
+      "bytes": 427,
+      "sha256": "3729460b50a2920ce1ae48dbd50ff70a0c3dbd3cda1561beac67153cad60bc36"
+    },
+    {
+      "path": "build/current-final-sanitize-open_section_agent.log",
+      "bytes": 154,
+      "sha256": "23a0368d18ed864ffad1e545ae397856dedc8160e2ab4472b99277ca00b0ed9e"
+    },
+    {
+      "path": "build/current-final-sanitize-portable_golden.log",
+      "bytes": 192,
+      "sha256": "30bc8c3efa5331e3e0d9282e87277a76b89ba105d380ffed4a8234a79cdf7054"
+    },
+    {
+      "path": "build/current-final-sanitize-reduced_agent.log",
+      "bytes": 322,
+      "sha256": "dc6bc0445bb2ad601a0d5c08aa5c64513aba0cf3fabf70f2a2e6825425288088"
+    },
+    {
+      "path": "build/current-final-sanitize-structural_agent.log",
+      "bytes": 8094,
+      "sha256": "61ae59ec9de267c01a0695391ddf1ab940fc56c038b6284b0023ad9ab644ea43"
+    },
+    {
+      "path": "build/current-final-sanitize-submodel_validation.log",
+      "bytes": 76,
+      "sha256": "bca903701fc3d359d04cb8559d21e9739f049b6c3c87efbb7ae5e34618c6b44e"
+    },
+    {
+      "path": "build/current-final-sanitize-thermal_agent.log",
+      "bytes": 1743,
+      "sha256": "350f890cba3dde234dcd736e861bf0e4dddb32b82e8bb99f8175ec97b34a34cb"
+    },
+    {
+      "path": "build/current-final-sanitize-thermal_fem_agent.log",
+      "bytes": 117,
+      "sha256": "1cfa447bb6a2e231d4ec51ded637d4397e3ce1cb222990ad537dda4f2a961051"
+    },
+    {
+      "path": "build/current-final-sanitize-verification_agent.log",
+      "bytes": 157,
+      "sha256": "46b331478ba18fae01c9789869d9ebc4757fb0d2edba7238bcf4b8bad59dad3a"
+    },
+    {
+      "path": "build/current-final-sanitize-workflow-build.log",
+      "bytes": 36,
+      "sha256": "68c5f548009ee20966e380682cc0b78f39bea9c8895af0403577a7204fef2e99"
+    },
+    {
+      "path": "build/current-final-verify_vendor.log",
+      "bytes": 104,
+      "sha256": "3f16efe81074cf756df180a2d784a8cacdc52efdb296ba1673c773af1535efa6"
+    },
+    {
+      "path": "tmp/phase23-continuation/canonical-aligned-sanitize.txt",
+      "bytes": 1640,
+      "sha256": "326d021845bdae0b62905e0f617d8ab7ab52298856c09af73fa7ff3e1d3fa605"
+    },
+    {
+      "path": "tmp/phase23-continuation/canonical-aligned.txt",
+      "bytes": 6843,
+      "sha256": "274ff6312ec5ba57976cd722fb880c6979fd0f5fc460879665ad591fe1a29497"
+    },
+    {
+      "path": "tmp/phase23-continuation/fix-version-metadata.py",
+      "bytes": 2762,
+      "sha256": "47c1a6379b1d4ed6404afcb897974175c4d4ec2e1d8a21edd923ba6400577b1c"
+    },
+    {
+      "path": "tmp/phase23-continuation/kinematics-aligned-sanitize.txt",
+      "bytes": 1100,
+      "sha256": "2f2b08282556f66029b4e78dd365c386f6ca27ad332502f3d5b40ba6f7381add"
+    },
+    {
+      "path": "tmp/phase23-continuation/metadata-cuda-build.txt",
+      "bytes": 40721,
+      "sha256": "a22a1870cad4b1060692fa16d8842ed92c39c2e0b32cfcf9d1692e4086292672"
+    },
+    {
+      "path": "tmp/phase23-continuation/metadata-cuda.txt",
+      "bytes": 9867,
+      "sha256": "415044e3b668c0f59d3c72b9b88c99365e29471592aa989dfb2790ebc1333557"
+    },
+    {
+      "path": "tmp/phase23-continuation/metadata-followup.sh",
+      "bytes": 2516,
+      "sha256": "658f26fdbf0e764fe742eae1416356ab00aceae0ed48c3d2c86be1bbc247b2e5"
+    },
+    {
+      "path": "tmp/phase23-continuation/metadata-followup.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tmp/phase23-continuation/metadata-release-build.txt",
+      "bytes": 41873,
+      "sha256": "039d5eb7c20e779031d5377e85e71a1c2dad110b971c7e5dbfca5e4783bb5978"
+    },
+    {
+      "path": "tmp/phase23-continuation/metadata-release.txt",
+      "bytes": 10706,
+      "sha256": "7775a3eb0aa3a31100dbda46a924d530c443531a7341a73ef27301cbf72563eb"
+    },
+    {
+      "path": "tmp/phase23-continuation/metadata-sanitize-build.txt",
+      "bytes": 65583,
+      "sha256": "b4d7a21938c39e408c28359a53bf0edacbbd37b0d5e99b51fa34e86e6c518b5c"
+    },
+    {
+      "path": "tmp/phase23-continuation/metadata-sanitize.txt",
+      "bytes": 10700,
+      "sha256": "d88d4020411f60fdf1321e4bda1c57b3b8ae6f556cd6b3b5cdbcc8e8d2a585a1"
+    },
+    {
+      "path": "tmp/phase23-continuation/regression-cuda.txt",
+      "bytes": 1665,
+      "sha256": "e41ecff0300ccd25e60310a6c31a888640c68b9c7992b53aae067d3a970fbb0b"
+    },
+    {
+      "path": "tmp/phase23-continuation/regression-release-aligned.txt",
+      "bytes": 3408,
+      "sha256": "e92916250f15ea33841cbcef00cdd64cd701b0299d036297604fd9fc48b35859"
+    },
+    {
+      "path": "tmp/phase23-continuation/regression-sanitize-aligned.txt",
+      "bytes": 586769,
+      "sha256": "6409e4c5677af6281a6486fc18ed44f75a361998345e6469035357be8ec56669"
+    },
+    {
+      "path": "tmp/phase23-continuation/regression-sanitize-workflows.txt",
+      "bytes": 2867,
+      "sha256": "7ead9e21dd1dc0f97f8d4b96bcc8d08697482a81f6b6e949350fdccd7bc2edf5"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-check_portability.log",
+      "bytes": 73,
+      "sha256": "f8cd1621e9f83719ba9209246c3947b0030e0fb713730fcf469f84afa40e647f"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-generate_fluid_records.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-generate_shaders.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-generate_structural_records.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-generate_thermal_fem_records.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-generate_thermal_records.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-generate_verification_records.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-advanced_fluid_agent.log",
+      "bytes": 102,
+      "sha256": "4db04cd1dc1d67f29cfa4d40ae7c7bc0a51377a21d5424b93be018ae9ae9ac64"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-agent_protocol.log",
+      "bytes": 339,
+      "sha256": "a1adf2450db7b867454a3f2c157b81ac0258a633d77779a675393984a07fec62"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-agent_providers.log",
+      "bytes": 343,
+      "sha256": "2d08f8b21e2ef9abb58154414a2f207a1f965413001fcb237ffa67653845a8d4"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-agent_schema.log",
+      "bytes": 60,
+      "sha256": "99ada28e7bdf1f557f0e810e9b928169f0347ebb11ff99ac6feaa6410459aa51"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-autodesign.log",
+      "bytes": 1464,
+      "sha256": "beb48b3bd24b1936aa88e9275f4a0452f701823914fa0667e74ad04909549223"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-autodesign_campaign.log",
+      "bytes": 1982,
+      "sha256": "94f0c73db8867bf39cebd239f1eb48a2b805f562ff07a1252291af6fed79bb34"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-autodesign_driver.log",
+      "bytes": 131,
+      "sha256": "5268a4c8702f81f46146bc95d1527cd4e90456ef0ba6a5d47fd9474f86949c3e"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-autodesign_pool.log",
+      "bytes": 188,
+      "sha256": "39a227dfab85713760e38799465b58338f6f9f17ddc0ac9479b38f935f48512b"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-boundary_agent.log",
+      "bytes": 37,
+      "sha256": "5a05832c0752b1757a63e0d7d1208353d9f8bc71cf7d497eac485c4734fa6d6d"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-compute_agent.log",
+      "bytes": 109,
+      "sha256": "9fe934288b6240eaaafa51159e5d90dc69a3308fbe4e9e205e0d184d26ab8d23"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-core.log",
+      "bytes": 469521,
+      "sha256": "7cb484e172b3a3cec2b9c003c89c43e2de9ef84c3a3b64042bbe9261804767b2"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-fidelity_agent.log",
+      "bytes": 104,
+      "sha256": "96146934f86a02da2afc0ad0327c1a1ab763b448a0bc53916758414f907c8bc8"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-fluid_agent.log",
+      "bytes": 4719,
+      "sha256": "ecfb4dca3d96b18c17eac93e2a3f3cb9cb8d0396d207368fbffb940330a7dd88"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-fluid_transfer_agent.log",
+      "bytes": 3734,
+      "sha256": "75cf6dae7c5ef3dbb6b2e10f3a8663ec1e7cd88d26ef570c852218c3f7704ded"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-local_verification.log",
+      "bytes": 54,
+      "sha256": "1c2daa48b4d10aa6622b4919697c380e2a0667e0e623cb6c9944a7eb80c56f40"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-agent-.log",
+      "bytes": 1008,
+      "sha256": "d7b860a54d26c2100b08e8ecb50529a8ac86729cabf97e6a28d2dba273043ddc"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-cad-.log",
+      "bytes": 304,
+      "sha256": "b8d46e812d1e2befafa80a3e388ecc0eeb1af2f0a2b6192294e5d9757723b935"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-electrical-.log",
+      "bytes": 304,
+      "sha256": "1adb3522030e9a4e3545c9ee74d83067fa74dd7bfd601f18b3a0848a12db0650"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-fluid-.log",
+      "bytes": 2552,
+      "sha256": "ca901b88a38597047c3ca26674f559bf7ffa3e1aa441ba30242cc365a0429d79"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-foundation.log",
+      "bytes": 304,
+      "sha256": "de07452e92786f989577ed6b3730a371a0159c4b2bd22ec9dd3a063f964fdfea"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-mechanics-.log",
+      "bytes": 334,
+      "sha256": "19af0af068c53182f5f818e6f6d556438cfc2a8dec3b4b4773daa83d290f605a"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-structural-.log",
+      "bytes": 3871,
+      "sha256": "4b3b2ce1f54ecc371c28036632b0585e044c1ba6b819085456e86aebb6d53008"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-dark-thermal-.log",
+      "bytes": 1395,
+      "sha256": "a03b99a4512a2ae8f3df0f3359df92535d383c406e177f9df74380ae0cd3f00c"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-light-agent-.log",
+      "bytes": 1011,
+      "sha256": "ed0a56b3ac181677e3e122609985889b184f8aa25536d3c56c632219351a86c3"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-light-cad-.log",
+      "bytes": 304,
+      "sha256": "62280f6890476ef7923082dd16f99201af4a702dfdf3540b7d3ee2e926f7fa9e"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-light-electrical-.log",
+      "bytes": 304,
+      "sha256": "819b754601e174898b8b82ef407cd31f5dcc191d2f33f480ee687a72a505f852"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-light-fluid-.log",
+      "bytes": 2552,
+      "sha256": "04109209e311b08764d42d5973e6e1b8288ed44582a18347a4900edebdd7bf24"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-light-foundation.log",
+      "bytes": 304,
+      "sha256": "b16a39c19111a8296c79a4e01dc57e88a216d9f16e42fb3e95877e2f37f8aef6"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-light-mechanics-.log",
+      "bytes": 334,
+      "sha256": "251b19b2a11f7b84c60547b4a0a1d03a02f95f7f2e83ee1c0c8809163b58388d"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-light-structural-.log",
+      "bytes": 3871,
+      "sha256": "b34fddca9091a34e5b3e82ad26a693bdbd966b6d292e55bf0e03a24782bc8dad"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-native-light-thermal-.log",
+      "bytes": 1395,
+      "sha256": "f657bdd374da4f4bc9311654bcee0de46b6d28113b431f879415487f03196145"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-nonlinear_agent.log",
+      "bytes": 428,
+      "sha256": "3449fccc7d6cfe17632acc81ddaf7673552ffacf5ef6fade39ba4b9609cfd108"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-open_section_agent.log",
+      "bytes": 154,
+      "sha256": "23a0368d18ed864ffad1e545ae397856dedc8160e2ab4472b99277ca00b0ed9e"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-portable_golden.log",
+      "bytes": 192,
+      "sha256": "30bc8c3efa5331e3e0d9282e87277a76b89ba105d380ffed4a8234a79cdf7054"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-reduced_agent.log",
+      "bytes": 322,
+      "sha256": "dc6bc0445bb2ad601a0d5c08aa5c64513aba0cf3fabf70f2a2e6825425288088"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-structural_agent.log",
+      "bytes": 8098,
+      "sha256": "2ef4d152ce57539a8baba990ac6af07dc91bad143e716c241f30df36c439dce7"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-submodel_validation.log",
+      "bytes": 76,
+      "sha256": "bca903701fc3d359d04cb8559d21e9739f049b6c3c87efbb7ae5e34618c6b44e"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-thermal_agent.log",
+      "bytes": 1747,
+      "sha256": "582bc83b84e6bc4005cd9dccf3b1571217d97d0b675025c4790e70771ff2a355"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-thermal_fem_agent.log",
+      "bytes": 117,
+      "sha256": "1cfa447bb6a2e231d4ec51ded637d4397e3ce1cb222990ad537dda4f2a961051"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-release-verification_agent.log",
+      "bytes": 157,
+      "sha256": "46b331478ba18fae01c9789869d9ebc4757fb0d2edba7238bcf4b8bad59dad3a"
+    },
+    {
+      "path": "tmp/phase23-continuation/release-logs/current-final-verify_vendor.log",
+      "bytes": 104,
+      "sha256": "3f16efe81074cf756df180a2d784a8cacdc52efdb296ba1673c773af1535efa6"
+    },
+    {
+      "path": "tmp/phase23-continuation/validate-cuda-queued.py",
+      "bytes": 3281,
+      "sha256": "df43aa26118a9337549911a084cf309e8481838abb929bdd40ebf4c3916eadbf"
+    },
+    {
+      "path": "tmp/phase23-continuation/validate-sanitize-queued.py",
+      "bytes": 5768,
+      "sha256": "d877c691de49ac728c3285446fec3311dd752e2636dfe56b1b2d8d1ba45b7345"
+    }
+  ],
+  "submodel_validation_ready": false,
+  "nonlinear_shell_implemented": false,
+  "new_production_dependencies": []
+}

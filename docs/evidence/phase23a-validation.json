@@ -1,0 +1,298 @@
+{
+  "baseline": "5d59c5d1947499bbbdffe81adceab2b7e74bb624",
+  "branch": "main",
+  "diagnostic_commit": "1af74953a32c355965284f6893862ce9ec969cd8",
+  "captured_utc": "2026-10-18T16:07:45.206646+00:00",
+  "production_source_digest": "c3b944236200172e7c42ece2b644c610ee9041440fae349be486e570613fab94",
+  "source_files": {
+    "Makefile": "3505f17104ca32a76f768ee0e6f8cc22911c2df6c0cebb4924703afe73cf2f3d",
+    "tests/bench_phase23a_junction.c": "f5e6900dc6fae6fcccc09ff486ba03484065dde3244b5f7f3e492d97c2d59a47",
+    "tests/bench_phase23_submodel.c": "8caceb59d1b4321264ec19f8e17ae1096eb3339298c3f816b6f226c849c9c636",
+    "src/structural/submodel.c": "d6e9a0adf35f4e86310395759c506cf8199a938624e9bc7fa4d7a0fd0bd37972",
+    "src/structural/junction.c": "c92e5cc53aafd3c7624f0305ed0e22ad10ac3622e62a4770fb05c36f9c4afe85",
+    "src/structural/reduced_mesh.c": "12de4855a8df9f71bdec6fbe1878126d896baaa9b5e18db2bb9ffb85492a5772",
+    "src/structural/shell.c": "f91b61a43e2752a14fbbda64fa00602c908c32f08c721e758c691bdfd325b785"
+  },
+  "scope": "Focused structural, transfer, canonical, component and manufactured diagnostics. No full unrelated regression or fresh CUDA compute-sanitizer matrix. Production physics unchanged.",
+  "notes": [
+    "Initial component matrix ran while only the bounded full-reference CLI branch was being added; that branch does not alter component math. Final branch built and exercised under release and ASan/UBSan. Final diagnostic executable rebuilt and run with forced CUDA.",
+    "All thresholds unchanged. A passing executable means audit assertions passed, not that engineering moment acceptance passed.",
+    "Concurrent jobs affect measured wall times. No isolated GPU speedup claimed."
+  ],
+  "sanitizer": {
+    "compiler": "Clang 18; established local runtime",
+    "flags": "-O1 -fno-omit-frame-pointer -fsanitize=address,undefined",
+    "ASAN_OPTIONS": "detect_stack_use_after_return=1:halt_on_error=1",
+    "UBSAN_OPTIONS": "halt_on_error=1",
+    "suppressions": []
+  },
+  "checks": [
+    {
+      "configuration": "release",
+      "test": "test_submodel_closure",
+      "code": 0,
+      "seconds": 0.08322364510968328
+    },
+    {
+      "configuration": "release",
+      "test": "test_submodel_transfer",
+      "code": 0,
+      "seconds": 0.5218443509656936
+    },
+    {
+      "configuration": "release",
+      "test": "test_boundary_submodel",
+      "code": 0,
+      "seconds": 9.732850241940469
+    },
+    {
+      "configuration": "release",
+      "test": "test_reduced_elements",
+      "code": 0,
+      "seconds": 0.0011587198823690414
+    },
+    {
+      "configuration": "release",
+      "test": "test_reduced_structural",
+      "code": 0,
+      "seconds": 3.664075727807358
+    },
+    {
+      "configuration": "release",
+      "test": "test_mode_tracking",
+      "code": 0,
+      "seconds": 25.825955257052556
+    },
+    {
+      "configuration": "release",
+      "test": "test_shell_verification",
+      "code": 0,
+      "seconds": 26.950664336094633
+    },
+    {
+      "configuration": "release",
+      "test": "bench_phase22",
+      "code": 0,
+      "seconds": 24.782259315950796
+    },
+    {
+      "configuration": "asan_ubsan",
+      "test": "asan-closure",
+      "code": 0,
+      "seconds": 0.2411202199291438
+    },
+    {
+      "configuration": "asan_ubsan",
+      "test": "asan-transfer",
+      "code": 0,
+      "seconds": 1.0023633381351829
+    },
+    {
+      "configuration": "asan_ubsan",
+      "test": "asan-boundary",
+      "code": 0,
+      "seconds": 21.82880366803147
+    },
+    {
+      "configuration": "asan_ubsan",
+      "test": "asan-diagnostic",
+      "code": 0,
+      "seconds": 15.715260721044615
+    },
+    {
+      "configuration": "asan_ubsan",
+      "test": "asan-analytic",
+      "code": 0,
+      "seconds": 13.268207547953352
+    },
+    {
+      "configuration": "forced_cuda",
+      "test": "cuda-closure",
+      "code": 0,
+      "seconds": 0.5089425481855869
+    },
+    {
+      "configuration": "forced_cuda",
+      "test": "cuda-transfer",
+      "code": 0,
+      "seconds": 0.8714832840487361
+    },
+    {
+      "configuration": "forced_cuda",
+      "test": "cuda-diagnostic",
+      "code": 0,
+      "seconds": 5.8994123509619385
+    },
+    {
+      "configuration": "asan_ubsan",
+      "test": "full-channel-h6mm-added-command",
+      "code": 0,
+      "log": "asan-full-channel.log"
+    },
+    {
+      "configuration": "forced_cuda",
+      "test": "final-build-component-audit",
+      "code": 0,
+      "log": "cuda-final-diagnostic.log"
+    },
+    {
+      "configuration": "release",
+      "test": "full-channel-h2mm",
+      "code": 0,
+      "seconds": 38.9265313
+    }
+  ],
+  "component_cases": 30,
+  "component_returncodes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "limits": {
+    "moment_error": 0.05,
+    "canonical_stress_discrepancy": 0.0075
+  },
+  "measured": {
+    "canonical_stress_discrepancy": 0.00749127,
+    "junction_patch_error_m": 4.47028007668e-19,
+    "rigid_strain": 6.66133814775e-16,
+    "maximum_shell_shift_error_Nm": 4.459264294657749e-16,
+    "maximum_solid_shift_error_Nm": 1.222489438165909e-15,
+    "maximum_solid_element_force_difference_N": 1.1198351804900273e-10,
+    "maximum_solid_element_moment_difference_Nm": 3.193055279248983e-13,
+    "maximum_analytic_shell_residual_Nm": 3.1086244689504383e-15,
+    "maximum_analytic_solid_residual_Nm": 1.296529550387504e-11
+  },
+  "artifacts": {
+    "phase23a-logs.tar.gz": "bb3b9b0f461c78acee56f2c7a9bb275ad9338dcde567ffe3c5546e711790503c",
+    "phase23a-junction-results.json": "56cfd229059b319788c655bf22787b59a8b145efced0de567408f409d848980b",
+    "phase23a-ibeam-before.jsonl": "55a762b7cd48af77e48cdd00e0430ad38d8e6c01f5ba2b2ccfa09b183a9d8544"
+  },
+  "logs": {
+    "analytic-0.0015-0.018.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "analytic-0.0015-0.018.json": "59ed83210e6596c54537cb568be4820c3d7d56290159d4648ff7c9361a7cca8c",
+    "analytic-0.0015-0.042.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "analytic-0.0015-0.042.json": "00d230f6a059d60f42be4d2155d85dbce07719908cda1775514abe9a315abcb7",
+    "analytic-0.003-0.018.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "analytic-0.003-0.018.json": "c20fcd64b939fe1e87db7f60d38855e8a0c2eefc7581164dbdcc48026afbf330",
+    "analytic-0.003-0.042.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "analytic-0.003-0.042.json": "35a0709d3978e2c87221ffe3dee207a6d4d8fd6539fe62dd875a17232cc69fdb",
+    "asan-analytic.log": "7924049a8cc36cec5bffce66e2d67a1b837c74a0c34cf9fc902d5fca937f2a06",
+    "asan-boundary.log": "db8a3fe7d16efff7eb88c016d06ea1c65dddaf5308d9100ddde76709c3abbb67",
+    "asan-closure.log": "2f2b08282556f66029b4e78dd365c386f6ca27ad332502f3d5b40ba6f7381add",
+    "asan-diagnostic.log": "3578d19cb4ef296c7391df4740306e04abc449db588f7529428c0f0ccdd38027",
+    "asan-full-channel.log": "6ced36b1a0f10d9c433b710e111896ca7c40d40576422b191a7ea8bd4bd46806",
+    "asan-transfer.log": "08de69a12d2125e3afd9c43409e6b02ea814dcdf3734c312d606982ad10b7e6b",
+    "base-0-0.018.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "base-0-0.018.json": "69704fdd8aefdbd6dc55b064c7ef11a22949cfb89c888b64cfbd7af4c9b5a906",
+    "base-0-0.042.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "base-0-0.042.json": "a5248acbdc56457262b8b1d99a6e057a3a935d6d062e3d93341a499991609878",
+    "base-1-0.018.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "base-1-0.018.json": "29fd6ac39d3bab5716efe3ec6c8fcff730d67922f473a4a9a778b6e98d65e63c",
+    "base-1-0.042.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "base-1-0.042.json": "c434ebe5e69bb2055479ed04820ba0ef460e8e5c01bb1b4791135d2db6a52478",
+    "baseline-build.log": "12d0a9cff8f16a6803c24f28dac05fcdf64287faff9977cc28650bd417306080",
+    "bench_phase22.log": "9879fc9857a92025614e765138596024e611fd54a44c0712d098d1449f2a0c4f",
+    "channel-analytic-0.0015.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "channel-analytic-0.0015.json": "ba581966d4dd1c6ae42409409bd6b3f01701b7f59d840d74bae2854b87e26afd",
+    "channel-analytic-0.003.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "channel-analytic-0.003.json": "fa92c66b9c253762c07d60914ddc1f4606b475e84246d3d6f3200cf389f3abc4",
+    "channel-far-refined.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "channel-far-refined.json": "68169c5c0c325b8a826269ec8ddf09a16ab7eaef48a04b60172738997dcb1f4e",
+    "channel-fine-fine.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "channel-fine-fine.json": "22793e02d9d15a6ffbcebc5a63b9bbcc0d08104f61a6584fff99a87c69a52fa1",
+    "channel-full-0.002.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "channel-full-0.002.json": "4778dab748368c0953fe4c59ab63010baa2ca3a51b0e900b93622d61d619d361",
+    "channel-middle.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "channel-middle.json": "8ae7e160f5adbfdb2410124adb738945fbe0260714a7d30027089d34f87e58a0",
+    "channel-run-index.json": "ead5d2324bedea212ded8c64a2de845f2ba3cdabd82a5f128c50217eeb39947e",
+    "channel-solved-0.0015-0.003-0.018.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "channel-solved-0.0015-0.003-0.018.json": "28e78c9745c38fd58ef6618aee5b33e69ece4c1646cbbb133b007fcea965f5f0",
+    "channel-solved-0.003-0.002-0.018.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "channel-solved-0.003-0.002-0.018.json": "b58521e2c8ed9e9b1ff928cb6b37b65c593dc4fc33b6a8a4417216251beebb18",
+    "channel-solved-0.003-0.003-0.018.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "channel-solved-0.003-0.003-0.018.json": "74c069fb0212a9175d4807beee42c5cd5e0e54f418c54dcfe7a9cb4cb7c69557",
+    "channel-solved-0.003-0.003-0.042.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "channel-solved-0.003-0.003-0.042.json": "3ecf798931db1f2c30d1296af44c749bcfe166a6120f65fca36394fda9aaf101",
+    "cuda-build.log": "438a3322eb972f92df6916c8a7fb4baa8b5cc630da7430a111e1d60b339c853f",
+    "cuda-closure.log": "2f2b08282556f66029b4e78dd365c386f6ca27ad332502f3d5b40ba6f7381add",
+    "cuda-diagnostic.log": "0ce6f3312ae79be16eba19d4d691f0099d9c7d66e59896598a5179a7d8e2d9e0",
+    "cuda-final-build.log": "0b3f3e2599e656b9d72b466b6a4d9a5c300055ce1274acb1774d59c4b1856d80",
+    "cuda-final-diagnostic.log": "0ce6f3312ae79be16eba19d4d691f0099d9c7d66e59896598a5179a7d8e2d9e0",
+    "cuda-results.json": "73d3c9a5ec476ba2305371ff6c57c89a5ce3e0a660f741397a8d97e0ea0f76ba",
+    "cuda-transfer.log": "c1c4c5298d55f001f833f742ad4e370053690750d9d802d302b0c70086ed408c",
+    "diagnostic-build.log": "a972051498c74f044a4ccd528027db01e7a53d6598e7972485a099735b5e6108",
+    "diagnostic.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "final-build.log": "a972051498c74f044a4ccd528027db01e7a53d6598e7972485a099735b5e6108",
+    "final-run-index.json": "9aee58ce16e5350b2ffdc202a1a0ebc763029cfd5b678ac65ff64401a879f849",
+    "focused-build.log": "7cb25ecff93d02c36defdbb79d5b4cb193bd4eceffcc794c30f576b417feb233",
+    "focused-results.json": "18974fcfbe93f6068af1dee0b3a7d95be23702f91e8a37095ccd5361ffaeefff",
+    "ibeam-before.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ibeam-before.jsonl": "55a762b7cd48af77e48cdd00e0430ad38d8e6c01f5ba2b2ccfa09b183a9d8544",
+    "ibeam-combined-0.0015-0.003-0-0.018.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ibeam-combined-0.0015-0.003-0-0.018.json": "dcf3aaf3641c46c67117c22eeb2470d7df5fed9ff9c7bbe5d90e20e9b3239b52",
+    "ibeam-combined-0.0015-0.003-0-0.042.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ibeam-combined-0.0015-0.003-0-0.042.json": "7fa8bf07f820a7e19990fe6745fd85eeb04302e45e2798d2b6d94a33536750b1",
+    "ibeam-combined-0.0015-0.003-0.3-0.018.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ibeam-combined-0.0015-0.003-0.3-0.018.json": "e2411e0153f86971de8e82d3e166121c775626786d9cc849798ba96ca563911c",
+    "ibeam-combined-0.0015-0.003-0.3-0.042.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ibeam-combined-0.0015-0.003-0.3-0.042.json": "08b1d48c5327f97eb3c251735afdc294d272f4a8d7addc49dfe50bbd8b299cfc",
+    "ibeam-combined-0.003-0.002-0.3-0.018.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ibeam-combined-0.003-0.002-0.3-0.018.json": "cd7613ecb175447fcd2da8c735bc87ff18875e97986977cf79b8965c39b07561",
+    "ibeam-combined-0.003-0.003-0-0.018.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ibeam-combined-0.003-0.003-0-0.018.json": "8cb380046a3b1b090a6f3fd46a5ebd1fbada825968b80ea80d7f0a88abeb9f07",
+    "ibeam-combined-0.003-0.003-0-0.042.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ibeam-combined-0.003-0.003-0-0.042.json": "2ab5f834b08e69b04a290d0d1ad1e310ce6ca4881fd1c7da11d9ebad114f9a89",
+    "ibeam-components.jsonl": "41c1ba22cf33511685786c9f5bcbd02c7d0c39b6299f20060d00eb75a8e29cd2",
+    "ibeam-run-index.json": "ba8f27cf9a929eea5232b462c3dc8be93458ca5c0b77935e3884605ef08ca8d0",
+    "nu0-solved-0.018.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "nu0-solved-0.018.json": "2f6a487d220d48b6fa3226fdc95515ed5a13b4a6ce1b0d357661e4f6370efd1d",
+    "nu0-solved-0.042.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "nu0-solved-0.042.json": "3ba8ee8fc107fa11cf3d738a4cc81942af0d8735508ec0259e1f25f4e7d3463f",
+    "sanitizer-build.log": "ff8d245d6c0ee0b3961a37f79b29459288540f0b24a9475437a1402dc7229f39",
+    "sanitizer-final-build.log": "4b781ad8e61f367e2ac94d3f9342f0ffbd6ccf755c706a5daa0c12a6bc60fc8c",
+    "sanitizer-results.json": "0f35f1cc238b322c50f69e62c361aa700e63f7704e69a41c186539b61218279f",
+    "test_boundary_submodel.log": "c1797f1c6a5c1695bbe64bf12ee6b7d22d2f85826f8d9853aa7ca7b0c5e0926a",
+    "test_mode_tracking.log": "a871014f9a207609c4fbdd99868a56e59bc7a1a0697de73693d5046a425f938d",
+    "test_reduced_elements.log": "ef22dda686ac51ca5e2cf0c6e180cc9e80f8b560d96570eba69601ec23b9fbe4",
+    "test_reduced_structural.log": "31e182f7917c5f08cf461137376981dba1b6ebe210b3fefc8053f6e68748980d",
+    "test_shell_verification.log": "feb3da34ff8672e3566160400d6abc191968ad6ead569a0afeb909f2d60cdbde",
+    "test_submodel_closure.log": "2f2b08282556f66029b4e78dd365c386f6ca27ad332502f3d5b40ba6f7381add",
+    "test_submodel_transfer.log": "c2bd9c64c0270736e370f78e433fba8bed59d413c72776facd65087c1771c17c",
+    "variant-0-0.018.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "variant-0-0.018.json": "57b07123ac4e135ac8b3ee51f588ead63ceb8d4cb15f6c6932ebde2cd2ed3255",
+    "variant-0-0.042.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "variant-0-0.042.json": "56b58348b76060cfed6ea527143f14ca21463e373e95271029f8766b4ffcdb2a",
+    "variant-1-0.018.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "variant-1-0.018.json": "595c15b83d2d670624a0e2edb6446e1da801f943be2cb2b47875051ae64417c7",
+    "variant-1-0.042.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "variant-1-0.042.json": "41d2df62d318ea55ef24612323815a3d0b2525cb28f132db1d9bec75d81ae75d"
+  }
+}

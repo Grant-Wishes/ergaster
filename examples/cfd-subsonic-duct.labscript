@@ -1,0 +1,13 @@
+# Calorically perfect ideal gas; Mach0.2 uniform slip duct.
+# Inlet p,T are TOTAL, velocity vector defines inward DIRECTION.
+begin
+fluid.medium 0 1 1 0.001 3.5 0 1 "Dimensionless ideal gas" "Synthetic SI scaling; Euler, no viscous terms"
+fluid.study 0 1 0 1 32 4 4000 0 0 0 1 4 4 0.1 1e-9 1 0.23664319132398465 0 0 0 "Subsonic slip duct" 4 1 0 0 2 0.001 1 0.9 1e-12 1e-10 1 1e-6 2 1.4 1 1 0.4
+fluid.bc 0 2 0 0 1 0 1 0 1.0282811211191059 1.008 0 0 0
+fluid.bc 0 2 0 1 2 0 0 0 1 1 0 0 0
+fluid.bc 0 2 0 2 3 0 0 0 0 1 0 0 0
+fluid.bc 0 2 0 3 3 0 0 0 0 1 0 0 0
+fluid.bc 0 2 0 4 3 0 0 0 0 1 0 0 0
+fluid.bc 0 2 0 5 3 0 0 0 0 1 0 0 0
+commit
+save build/cfd-subsonic-duct.lab

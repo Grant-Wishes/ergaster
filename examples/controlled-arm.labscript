@@ -1,0 +1,65 @@
+# Phase 4: real battery, H-bridges, motor current/torque/back-EMF and functional feedback.
+begin
+part.create Base
+sketch.create 1 XY BaseProfile
+sketch.rect 2 "-50 mm" "-50 mm" "100 mm" "100 mm"
+feature.extrude 2 "250 mm" BaseSolid
+material.create "Generic polymer example" 1000
+material.assign 1 5
+body.add 1 static
+collider.set 7 box auto
+part.create Arm
+param.set 9 arm_length length "300 mm"
+sketch.create 9 XY ArmProfile
+sketch.rect 11 0 "-15 mm" arm_length "30 mm"
+feature.extrude 11 "20 mm" ArmSolid
+entity.move 9 0 0 0.25
+material.assign 9 5
+body.add 9 dynamic
+collider.set 15 box auto
+joint.add revolute 15 7 0 1 0
+joint.anchor 17 0 0 0 0 0 0.25
+joint.limits 17 -0.7 0.7
+actuator.add 17 torque -0.4 1 0
+entity.create generic Ground
+body.add 19 static
+collider.set 20 plane manual
+sim.preset accurate
+commit
+begin
+mech.delete 18
+e.net ElectricalGround ground
+e.net BatteryBus
+e.device battery Battery12V
+e.connect 25 0 24
+e.connect 25 1 23
+e.param 25 model 2
+e.param 25 resistance 0.15
+ctrl.create "Arm position PI" 0.001
+e.net MotorOutput0
+e.motor Motor0 9 17
+e.connect 30 0 29
+e.connect 30 1 23
+e.param 30 inductance 0.01
+e.param 30 kt 0.2
+e.param 30 ke 0.2
+sensor.create Encoder0 17 angle 1 0
+ctrl.pin 28 0 adc 33 -100 100 1000 20
+sensor.create Speed 17 speed 1 0
+ctrl.pin 28 1 adc 35 -100 100 1000 20
+ctrl.pin 28 2 pwm 0 0 1 1000 16
+e.device bridge Driver0
+e.connect 38 0 24
+e.connect 38 1 23
+e.connect 38 2 29
+e.connect 38 3 23
+e.bind 38 9 0 37
+e.param 38 mode 1
+e.symbol 30 420 130
+e.symbol 38 250 130
+e.symbol 25 85 210
+ctrl.program 28 "s0 = clamp(s0 + dt*(0.3-adc_read(0)), -1, 1); pwm_set(2, clamp(1.2*(0.3-adc_read(0))+0.8*s0-0.15*adc_read(1), -1, 1));"
+e.configure trap 1e-9 0.0001 0.001
+e.coupling 0.0005
+commit
+save build/controlled-arm.lab

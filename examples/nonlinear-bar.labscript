@@ -1,0 +1,21 @@
+# Synthetic small-strain J2 load/unload test; SI, not certified material data.
+begin
+part.create "Plastic bar"
+param.set 1 thickness length "10 mm"
+sketch.create 1 XY "Section"
+sketch.rect 3 0 0 "40 mm" thickness
+feature.extrude 3 "10 mm" "Bar"
+material.create "Synthetic metal" 7800
+structural.material 0 6 1 200000000000 0.3 0.00001 293.15 "Synthetic analytic J2 validation"
+structural.study 0 1 2 20000 3 0 0.03 0.0000001 0.000000001 "Plastic bar load and unload" 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+structural.region 0 8 1 7 0 293.15
+structural.bc 0 8 9 0 0 1 0 0 0 1 0 0.000000001 0 0 0 0 0 0 0 0 0 0 0 0
+structural.bc 0 8 9 0 0 1 0 0 1 2 0 0.000000001 0 0 0 0 0 0 0 0 0 0 0 0
+structural.bc 0 8 9 0 0 1 0 0 2 4 0 0.000000001 0 0 0 0 0 0 0 0 0 0 0 0
+structural.load 0 8 9 0 0 1 0 0 0 1 0.04 0.000000001 300000000 0 0 0 0 0 0 0 0 0
+structural.plastic 0 7 250000000 20000000000 0.1 0
+structural.nonlinear 0 8 0 30 1000 1 0.1 0.00001 0.25 0.0000001 0.00000001 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+structural.path 0 8 0 1 1 1
+structural.path 0 8 1 0 1 1
+commit
+save "build/nonlinear-bar.lab"

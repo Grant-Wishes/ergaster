@@ -1,0 +1,645 @@
+{
+ "note": "scratch probe of the production mesher (spans and flat_axial as the certification sets them) against the grid and hotspot lines of the 23F audit; near = within 2 t_max of a line",
+ "meshes": {
+  "box-291f30f1/support/2": {
+   "span_mm": 30.0,
+   "flat_axial": 5.788847527303381,
+   "tets": 51840,
+   "nodes": 13392,
+   "below_0_2_near": 0,
+   "below_0_2_far": 1792,
+   "below_0_02": 0,
+   "near_elements": 25246,
+   "min_near": 0.2293,
+   "min_far": 0.1234,
+   "x0_on_plane": [
+    18,
+    36
+   ],
+   "x1_on_plane": [
+    36,
+    36
+   ]
+  },
+  "box-291f30f1/support/3": {
+   "span_mm": 30.0,
+   "flat_axial": 5.788847527303381,
+   "tets": 171072,
+   "nodes": 38880,
+   "below_0_2_near": 0,
+   "below_0_2_far": 9648,
+   "below_0_02": 0,
+   "near_elements": 82516,
+   "min_near": 0.2293,
+   "min_far": 0.104,
+   "x0_on_plane": [
+    18,
+    36
+   ],
+   "x1_on_plane": [
+    36,
+    36
+   ]
+  },
+  "box-291f30f1/support/4": {
+   "span_mm": 30.0,
+   "flat_axial": 5.788847527303381,
+   "tets": 393984,
+   "nodes": 83520,
+   "below_0_2_near": 0,
+   "below_0_2_far": 26368,
+   "below_0_02": 0,
+   "near_elements": 193302,
+   "min_near": 0.2293,
+   "min_far": 0.0912,
+   "x0_on_plane": [
+    18,
+    36
+   ],
+   "x1_on_plane": [
+    36,
+    36
+   ]
+  },
+  "box-291f30f1/support/6": {
+   "span_mm": 30.0,
+   "flat_axial": 5.788847527303381,
+   "tets": 1275264,
+   "nodes": 250992,
+   "below_0_2_near": 0,
+   "below_0_2_far": 111168,
+   "below_0_02": 0,
+   "near_elements": 643484,
+   "min_near": 0.2293,
+   "min_far": 0.0829,
+   "x0_on_plane": [
+    18,
+    36
+   ],
+   "x1_on_plane": [
+    36,
+    36
+   ]
+  },
+  "box-291f30f1/load/2": {
+   "span_mm": 30.0,
+   "flat_axial": 5.788847527303372,
+   "tets": 55296,
+   "nodes": 14256,
+   "below_0_2_near": 0,
+   "below_0_2_far": 1792,
+   "below_0_02": 0,
+   "near_elements": 34294,
+   "min_near": 0.2293,
+   "min_far": 0.1234,
+   "x0_on_plane": [
+    18,
+    36
+   ],
+   "x1_on_plane": [
+    0,
+    36
+   ]
+  },
+  "box-291f30f1/load/3": {
+   "span_mm": 30.0,
+   "flat_axial": 5.788847527303372,
+   "tets": 186624,
+   "nodes": 42336,
+   "below_0_2_near": 0,
+   "below_0_2_far": 6624,
+   "below_0_02": 0,
+   "near_elements": 113953,
+   "min_near": 0.2293,
+   "min_far": 0.1039,
+   "x0_on_plane": [
+    18,
+    36
+   ],
+   "x1_on_plane": [
+    0,
+    36
+   ]
+  },
+  "box-291f30f1/load/4": {
+   "span_mm": 30.0,
+   "flat_axial": 5.788847527303372,
+   "tets": 435456,
+   "nodes": 92160,
+   "below_0_2_near": 0,
+   "below_0_2_far": 16896,
+   "below_0_02": 0,
+   "near_elements": 267268,
+   "min_near": 0.2293,
+   "min_far": 0.0912,
+   "x0_on_plane": [
+    18,
+    36
+   ],
+   "x1_on_plane": [
+    0,
+    36
+   ]
+  },
+  "box-291f30f1/load/6": {
+   "span_mm": 30.0,
+   "flat_axial": 5.788847527303372,
+   "tets": 1446336,
+   "nodes": 284256,
+   "below_0_2_near": 0,
+   "below_0_2_far": 67968,
+   "below_0_02": 0,
+   "near_elements": 891560,
+   "min_near": 0.2293,
+   "min_far": 0.0829,
+   "x0_on_plane": [
+    18,
+    36
+   ],
+   "x1_on_plane": [
+    0,
+    36
+   ]
+  },
+  "ibeam-22be8333/support/2": {
+   "span_mm": 30.0,
+   "flat_axial": 5.386071395315369,
+   "tets": 27984,
+   "nodes": 7383,
+   "below_0_2_near": 0,
+   "below_0_2_far": 288,
+   "below_0_02": 0,
+   "near_elements": 15452,
+   "min_near": 0.2644,
+   "min_far": 0.1662,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    36,
+    45
+   ]
+  },
+  "ibeam-22be8333/support/3": {
+   "span_mm": 30.0,
+   "flat_axial": 5.386071395315369,
+   "tets": 88722,
+   "nodes": 20480,
+   "below_0_2_near": 0,
+   "below_0_2_far": 3204,
+   "below_0_02": 0,
+   "near_elements": 51425,
+   "min_near": 0.2644,
+   "min_far": 0.1209,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    36,
+    45
+   ]
+  },
+  "ibeam-22be8333/support/4": {
+   "span_mm": 30.0,
+   "flat_axial": 5.386071395315369,
+   "tets": 208608,
+   "nodes": 44730,
+   "below_0_2_near": 0,
+   "below_0_2_far": 10848,
+   "below_0_02": 0,
+   "near_elements": 120648,
+   "min_near": 0.2644,
+   "min_far": 0.0962,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    36,
+    45
+   ]
+  },
+  "ibeam-22be8333/support/6": {
+   "span_mm": 30.0,
+   "flat_axial": 5.386071395315369,
+   "tets": 675432,
+   "nodes": 133980,
+   "below_0_2_near": 0,
+   "below_0_2_far": 47304,
+   "below_0_02": 0,
+   "near_elements": 401288,
+   "min_near": 0.2644,
+   "min_far": 0.0621,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    36,
+    45
+   ]
+  },
+  "ibeam-22be8333/load/2": {
+   "span_mm": 30.0,
+   "flat_axial": 5.386071395315361,
+   "tets": 31800,
+   "nodes": 8346,
+   "below_0_2_near": 0,
+   "below_0_2_far": 288,
+   "below_0_02": 0,
+   "near_elements": 21709,
+   "min_near": 0.2148,
+   "min_far": 0.1661,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    0,
+    45
+   ]
+  },
+  "ibeam-22be8333/load/3": {
+   "span_mm": 30.0,
+   "flat_axial": 5.386071395315361,
+   "tets": 105894,
+   "nodes": 24320,
+   "below_0_2_near": 0,
+   "below_0_2_far": 2556,
+   "below_0_02": 0,
+   "near_elements": 71560,
+   "min_near": 0.2148,
+   "min_far": 0.1209,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    0,
+    45
+   ]
+  },
+  "ibeam-22be8333/load/4": {
+   "span_mm": 30.0,
+   "flat_axial": 5.386071395315361,
+   "tets": 249312,
+   "nodes": 53250,
+   "below_0_2_near": 0,
+   "below_0_2_far": 7936,
+   "below_0_02": 0,
+   "near_elements": 167326,
+   "min_near": 0.2148,
+   "min_far": 0.0962,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    0,
+    45
+   ]
+  },
+  "ibeam-22be8333/load/6": {
+   "span_mm": 30.0,
+   "flat_axial": 5.386071395315361,
+   "tets": 824256,
+   "nodes": 163009,
+   "below_0_2_near": 0,
+   "below_0_2_far": 29448,
+   "below_0_02": 0,
+   "near_elements": 553395,
+   "min_near": 0.2148,
+   "min_far": 0.0621,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    0,
+    45
+   ]
+  },
+  "ibeam-f77f7cc9/support/2": {
+   "span_mm": 30.0,
+   "flat_axial": 5.508402624285162,
+   "tets": 30624,
+   "nodes": 8073,
+   "below_0_2_near": 0,
+   "below_0_2_far": 768,
+   "below_0_02": 0,
+   "near_elements": 16634,
+   "min_near": 0.2812,
+   "min_far": 0.1559,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    36,
+    45
+   ]
+  },
+  "ibeam-f77f7cc9/support/3": {
+   "span_mm": 30.0,
+   "flat_axial": 5.508402624285162,
+   "tets": 97092,
+   "nodes": 22400,
+   "below_0_2_near": 0,
+   "below_0_2_far": 5616,
+   "below_0_02": 0,
+   "near_elements": 55597,
+   "min_near": 0.2812,
+   "min_far": 0.1124,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    36,
+    45
+   ]
+  },
+  "ibeam-f77f7cc9/support/4": {
+   "span_mm": 30.0,
+   "flat_axial": 5.508402624285162,
+   "tets": 228288,
+   "nodes": 48930,
+   "below_0_2_near": 0,
+   "below_0_2_far": 12544,
+   "below_0_02": 0,
+   "near_elements": 130680,
+   "min_near": 0.2812,
+   "min_far": 0.089,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    36,
+    45
+   ]
+  },
+  "ibeam-f77f7cc9/support/6": {
+   "span_mm": 30.0,
+   "flat_axial": 5.508402624285162,
+   "tets": 751680,
+   "nodes": 149023,
+   "below_0_2_near": 0,
+   "below_0_2_far": 57312,
+   "below_0_02": 0,
+   "near_elements": 429962,
+   "min_near": 0.2812,
+   "min_far": 0.0766,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    36,
+    45
+   ]
+  },
+  "ibeam-f77f7cc9/load/2": {
+   "span_mm": 30.0,
+   "flat_axial": 5.508402624285154,
+   "tets": 32016,
+   "nodes": 8424,
+   "below_0_2_near": 0,
+   "below_0_2_far": 768,
+   "below_0_02": 0,
+   "near_elements": 20770,
+   "min_near": 0.2756,
+   "min_far": 0.1558,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    0,
+    45
+   ]
+  },
+  "ibeam-f77f7cc9/load/3": {
+   "span_mm": 30.0,
+   "flat_axial": 5.508402624285154,
+   "tets": 106488,
+   "nodes": 24500,
+   "below_0_2_near": 0,
+   "below_0_2_far": 3816,
+   "below_0_02": 0,
+   "near_elements": 68751,
+   "min_near": 0.2756,
+   "min_far": 0.1124,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    0,
+    45
+   ]
+  },
+  "ibeam-f77f7cc9/load/4": {
+   "span_mm": 30.0,
+   "flat_axial": 5.508402624285154,
+   "tets": 250560,
+   "nodes": 53590,
+   "below_0_2_near": 0,
+   "below_0_2_far": 8704,
+   "below_0_02": 0,
+   "near_elements": 160486,
+   "min_near": 0.2756,
+   "min_far": 0.089,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    0,
+    45
+   ]
+  },
+  "ibeam-f77f7cc9/load/6": {
+   "span_mm": 30.0,
+   "flat_axial": 5.508402624285154,
+   "tets": 839376,
+   "nodes": 166124,
+   "below_0_2_near": 0,
+   "below_0_2_far": 33696,
+   "below_0_02": 0,
+   "near_elements": 531908,
+   "min_near": 0.2756,
+   "min_far": 0.0766,
+   "x0_on_plane": [
+    36,
+    45
+   ],
+   "x1_on_plane": [
+    0,
+    45
+   ]
+  },
+  "box-85b1431c/support/2": {
+   "span_mm": 30.0,
+   "flat_axial": 7.7142857142857135,
+   "tets": 49728,
+   "nodes": 12876,
+   "below_0_2_near": 0,
+   "below_0_2_far": 4864,
+   "below_0_02": 0,
+   "near_elements": 19494,
+   "min_near": 0.2811,
+   "min_far": 0.075,
+   "x0_on_plane": [
+    36,
+    36
+   ],
+   "x1_on_plane": [
+    36,
+    36
+   ]
+  },
+  "box-85b1431c/support/3": {
+   "span_mm": 30.0,
+   "flat_axial": 7.7142857142857135,
+   "tets": 159840,
+   "nodes": 36408,
+   "below_0_2_near": 0,
+   "below_0_2_far": 18936,
+   "below_0_02": 0,
+   "near_elements": 63694,
+   "min_near": 0.2811,
+   "min_far": 0.0686,
+   "x0_on_plane": [
+    36,
+    36
+   ],
+   "x1_on_plane": [
+    36,
+    36
+   ]
+  },
+  "box-85b1431c/support/4": {
+   "span_mm": 30.0,
+   "flat_axial": 7.7142857142857135,
+   "tets": 362304,
+   "nodes": 76960,
+   "below_0_2_near": 0,
+   "below_0_2_far": 50112,
+   "below_0_02": 0,
+   "near_elements": 147152,
+   "min_near": 0.2811,
+   "min_far": 0.0592,
+   "x0_on_plane": [
+    36,
+    36
+   ],
+   "x1_on_plane": [
+    36,
+    36
+   ]
+  },
+  "box-85b1431c/support/6": {
+   "span_mm": 30.0,
+   "flat_axial": 7.7142857142857135,
+   "tets": 1182816,
+   "nodes": 233100,
+   "below_0_2_near": 0,
+   "below_0_2_far": 171648,
+   "below_0_02": 0,
+   "near_elements": 480750,
+   "min_near": 0.2811,
+   "min_far": 0.0583,
+   "x0_on_plane": [
+    36,
+    36
+   ],
+   "x1_on_plane": [
+    36,
+    36
+   ]
+  },
+  "box-85b1431c/load/2": {
+   "span_mm": 30.0,
+   "flat_axial": 7.7142857142857,
+   "tets": 58608,
+   "nodes": 15096,
+   "below_0_2_near": 0,
+   "below_0_2_far": 3616,
+   "below_0_02": 0,
+   "near_elements": 28803,
+   "min_near": 0.2811,
+   "min_far": 0.075,
+   "x0_on_plane": [
+    36,
+    36
+   ],
+   "x1_on_plane": [
+    36,
+    36
+   ]
+  },
+  "box-85b1431c/load/3": {
+   "span_mm": 30.0,
+   "flat_axial": 7.7142857142857,
+   "tets": 195804,
+   "nodes": 44400,
+   "below_0_2_near": 0,
+   "below_0_2_far": 10800,
+   "below_0_02": 0,
+   "near_elements": 95443,
+   "min_near": 0.2811,
+   "min_far": 0.0686,
+   "x0_on_plane": [
+    36,
+    36
+   ],
+   "x1_on_plane": [
+    0,
+    36
+   ]
+  },
+  "box-85b1431c/load/4": {
+   "span_mm": 30.0,
+   "flat_axial": 7.7142857142857,
+   "tets": 454656,
+   "nodes": 96200,
+   "below_0_2_near": 0,
+   "below_0_2_far": 28672,
+   "below_0_02": 0,
+   "near_elements": 217263,
+   "min_near": 0.2811,
+   "min_far": 0.0592,
+   "x0_on_plane": [
+    36,
+    36
+   ],
+   "x1_on_plane": [
+    36,
+    36
+   ]
+  },
+  "box-85b1431c/load/6": {
+   "span_mm": 30.0,
+   "flat_axial": 7.7142857142857,
+   "tets": 1518480,
+   "nodes": 298368,
+   "below_0_2_near": 0,
+   "below_0_2_far": 96480,
+   "below_0_02": 0,
+   "near_elements": 713445,
+   "min_near": 0.2811,
+   "min_far": 0.0583,
+   "x0_on_plane": [
+    36,
+    36
+   ],
+   "x1_on_plane": [
+    36,
+    36
+   ]
+  }
+ }
+}

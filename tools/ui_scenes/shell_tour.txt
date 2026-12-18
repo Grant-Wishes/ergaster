@@ -1,0 +1,34 @@
+# the shell on the demo project: chapters, settings, project menu, Find or ask
+wait 10
+theme light
+shot s01-model-home
+click "View settings"
+wait 4
+shot s02-settings
+key ESC
+wait 3
+click "Project"
+wait 3
+shot s03-project-menu
+key ESC
+wait 3
+key K ctrl
+wait 3
+text strip
+wait 3
+shot s04-find
+key ESC
+wait 3
+click "Study"
+wait 4
+shot s05-study
+click "Result"
+wait 4
+shot s06-result
+click "Assistant"
+wait 4
+shot s07-assistant
+click "Model"
+wait 4
+shot s08-model
+quit

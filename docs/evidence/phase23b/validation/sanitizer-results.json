@@ -1,0 +1,32 @@
+[
+  {
+    "test": "test_shell_offsets",
+    "code": 0,
+    "seconds": 0.22293339995667338
+  },
+  {
+    "test": "test_submodel_closure",
+    "code": 0,
+    "seconds": 0.22412992897443473
+  },
+  {
+    "test": "test_submodel_transfer",
+    "code": 0,
+    "seconds": 1.027434844058007
+  },
+  {
+    "test": "test_boundary_submodel",
+    "code": 0,
+    "seconds": 21.28250262304209
+  },
+  {
+    "test": "test_mode_tracking",
+    "code": 0,
+    "seconds": 110.45877456385642
+  },
+  {
+    "test": "ibeam-combined",
+    "code": 0,
+    "seconds": 15.432543721981347
+  }
+]

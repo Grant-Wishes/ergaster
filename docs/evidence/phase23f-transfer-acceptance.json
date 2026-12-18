@@ -1,0 +1,90 @@
+{
+  "scope": "fixed native fixtures, physical probes and cuts; not arbitrary hotspot certification",
+  "transfer_version": 4,
+  "force_moment_bound": 0.05,
+  "selected_reference_cut_bound": 0.05,
+  "cases": [
+    {
+      "family": 1,
+      "name": "box-small",
+      "roles": [
+        {
+          "role": 0,
+          "passed": true,
+          "force_error": 5.95247446374e-08,
+          "moment_error": 1.94206030238e-08,
+          "stress_reference_error": 0.000362052545037,
+          "u_reference_error": 0.0186248962891,
+          "cut_stress_change": 0.0003995278155692623,
+          "cut_displacement_change": 0.003853528901699639
+        },
+        {
+          "role": 1,
+          "passed": true,
+          "force_error": 3.77407030458e-05,
+          "moment_error": 0.018508157413,
+          "stress_reference_error": 0.0110394002352,
+          "u_reference_error": 0.0190881770902,
+          "cut_stress_change": 0.0017202214443789005,
+          "cut_displacement_change": 0.0009866854108189814
+        }
+      ],
+      "stale_invalidation": true
+    },
+    {
+      "family": 2,
+      "name": "ibeam",
+      "roles": [
+        {
+          "role": 0,
+          "passed": true,
+          "force_error": 3.05312217168e-08,
+          "moment_error": 2.23174691717e-08,
+          "stress_reference_error": 0.00504506723063,
+          "u_reference_error": 0.00603359924696,
+          "cut_stress_change": 0.0003718263821655649,
+          "cut_displacement_change": 0.00022344648871915727
+        },
+        {
+          "role": 1,
+          "passed": true,
+          "force_error": 6.49452675253e-07,
+          "moment_error": 0.00276511712914,
+          "stress_reference_error": 0.00246156189399,
+          "u_reference_error": 0.0106271519037,
+          "cut_stress_change": 0.002102428328115435,
+          "cut_displacement_change": 0.0008193461626884947
+        }
+      ],
+      "stale_invalidation": true
+    },
+    {
+      "family": 3,
+      "name": "channel",
+      "roles": [
+        {
+          "role": 0,
+          "passed": true,
+          "force_error": 2.57964150873e-07,
+          "moment_error": 7.39401893706e-08,
+          "stress_reference_error": 0.0209610646779,
+          "u_reference_error": 0.0459379637688,
+          "cut_stress_change": 0.004757188239232259,
+          "cut_displacement_change": 0.01148105572573876
+        },
+        {
+          "role": 1,
+          "passed": true,
+          "force_error": 7.61047886284e-05,
+          "moment_error": 0.0306369563614,
+          "stress_reference_error": 0.0183738306882,
+          "u_reference_error": 0.0414280378655,
+          "cut_stress_change": 0.007775596496302254,
+          "cut_displacement_change": 0.006889442136366222
+        }
+      ],
+      "stale_invalidation": true
+    }
+  ],
+  "ready": true
+}

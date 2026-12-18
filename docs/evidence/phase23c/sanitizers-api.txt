@@ -1,0 +1,3 @@
+PASS reference pressure / distributed traction / gravity equivalence [1.1146225601946163e-07, 1.1146225601946163e-07, 1.1146225601946163e-07]
+{"formulation": "corotational MITC4 v1", "steps": 4, "residual": 1.3576796210748154e-13, "energy": 0.0024555944217042095}
+PASS nonlinear shell Engineering API v2, immutable evidence, storage, unsupported material rejection

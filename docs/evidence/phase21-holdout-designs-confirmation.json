@@ -1,0 +1,1166 @@
+{
+ "scope": "independent designs for the out-of-sample validation of the Shell F2 bands (not used to fit them)",
+ "calibration": "/data/lab/docs/evidence/phase20-f2-calibration.json",
+ "seeds": {
+  "generic": null,
+  "optimiser": [
+   2121,
+   2122
+  ]
+ },
+ "excluded_files": "docs/evidence/phase21-holdout-designs.json",
+ "families": {
+  "ibeam": {
+   "designs": [
+    {
+     "design": {
+      "bf": 39.3105,
+      "H": 35.997,
+      "tw": 1.81275,
+      "tf": 2.29373
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.160159,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 39.3105,
+      "H": 37.8865,
+      "tw": 1.89795,
+      "tf": 2.29373
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.164386,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 39.3105,
+      "H": 39.6979,
+      "tw": 1.89346,
+      "tf": 2.29373
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.166601,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 39.3105,
+      "H": 45.9793,
+      "tw": 1.80637,
+      "tf": 2.29373
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.172195,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 39.3105,
+      "H": 45.9793,
+      "tw": 2.14737,
+      "tf": 2.57087
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.195627,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 39.3619,
+      "H": 46.6528,
+      "tw": 2.1964,
+      "tf": 2.80248
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.209776,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 50.4373,
+      "H": 48.1045,
+      "tw": 1.89458,
+      "tf": 2.89415
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.25118,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 59.748,
+      "H": 46.6478,
+      "tw": 2.1964,
+      "tf": 2.80248
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.286896,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 59.748,
+      "H": 46.7736,
+      "tw": 2.1964,
+      "tf": 2.86269
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.291761,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 40.3616,
+      "H": 62.8018,
+      "tw": 1.27828,
+      "tf": 4.54654
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.294075,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 39.9708,
+      "H": 65.9057,
+      "tw": 2.69583,
+      "tf": 3.86571
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.314455,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 39.4649,
+      "H": 65.6501,
+      "tw": 2.94439,
+      "tf": 4.12275
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.33374,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 55.716,
+      "H": 65.1837,
+      "tw": 3.57494,
+      "tf": 3.35366
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.393359,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 38.4694,
+      "H": 69.3594,
+      "tw": 3.01661,
+      "tf": 5.94045
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.425548,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 37.0797,
+      "H": 59.1308,
+      "tw": 2.67845,
+      "tf": 4.36839
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.309782,
+     "f2_cv": 0.00400198
+    },
+    {
+     "design": {
+      "bf": 36.1792,
+      "H": 62.555,
+      "tw": 2.30042,
+      "tf": 4.54654
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.305077,
+     "f2_cv": 0.0133033
+    },
+    {
+     "design": {
+      "bf": 36.8348,
+      "H": 64.8517,
+      "tw": 2.67845,
+      "tf": 4.36839
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.31868,
+     "f2_cv": 0.0295715
+    },
+    {
+     "design": {
+      "bf": 38.5427,
+      "H": 48.2608,
+      "tw": 1.89796,
+      "tf": 2.29373
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.1753,
+     "f2_cv": 0.0357344
+    },
+    {
+     "design": {
+      "bf": 35.7047,
+      "H": 69.3594,
+      "tw": 2.95971,
+      "tf": 5.89334
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.399086,
+     "f2_cv": 0.0382494
+    },
+    {
+     "design": {
+      "bf": 39.3105,
+      "H": 36.7868,
+      "tw": 1.47275,
+      "tf": 2.19699
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2121,
+     "f2_mass_kg": 0.148794,
+     "f2_cv": 0.0411845
+    },
+    {
+     "design": {
+      "bf": 37.355,
+      "H": 40.4877,
+      "tw": 2.84981,
+      "tf": 2.48278
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.193536,
+     "f2_cv": 0.0539585
+    },
+    {
+     "design": {
+      "bf": 37.8668,
+      "H": 59.005,
+      "tw": 4.39327,
+      "tf": 4.30818
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2121,
+     "f2_mass_kg": 0.36966,
+     "f2_cv": 0.0643641
+    },
+    {
+     "design": {
+      "bf": 48.5533,
+      "H": 67.5348,
+      "tw": 2.53861,
+      "tf": 1.9807
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.238766,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 51.4395,
+      "H": 67.5348,
+      "tw": 2.53861,
+      "tf": 1.9807
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.246483,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 48.5533,
+      "H": 67.5348,
+      "tw": 2.71768,
+      "tf": 2.18862
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.259316,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 53.6354,
+      "H": 56.571,
+      "tw": 2.8609,
+      "tf": 3.70729
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.363363,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 53.6354,
+      "H": 58.4032,
+      "tw": 2.8609,
+      "tf": 3.70729
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.366901,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 42.8869,
+      "H": 63.7143,
+      "tw": 2.73751,
+      "tf": 4.7604
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.375754,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 42.8869,
+      "H": 66.1641,
+      "tw": 2.73751,
+      "tf": 4.76339
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.380443,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 42.6598,
+      "H": 66.1641,
+      "tw": 2.73751,
+      "tf": 4.84444
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.383351,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 43.091,
+      "H": 66.1641,
+      "tw": 4.78772,
+      "tf": 4.67466
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.455547,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 44.18,
+      "H": 66.1713,
+      "tw": 4.75435,
+      "tf": 4.8587
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.470958,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 49.8931,
+      "H": 64.5167,
+      "tw": 4.78745,
+      "tf": 4.90104
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.506925,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 59.2388,
+      "H": 65.338,
+      "tw": 3.30484,
+      "tf": 4.85871
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.512639,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 58.0571,
+      "H": 63.0604,
+      "tw": 4.73208,
+      "tf": 4.75853
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.543986,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 58.1811,
+      "H": 63.9598,
+      "tw": 4.73208,
+      "tf": 4.74731
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.546845,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 58.0792,
+      "H": 66.2739,
+      "tw": 4.75444,
+      "tf": 4.86597
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.562982,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 59.2211,
+      "H": 66.334,
+      "tw": 4.75491,
+      "tf": 4.8587
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.57016,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 51.6092,
+      "H": 66.1641,
+      "tw": 4.83338,
+      "tf": 1.61005
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.317533,
+     "f2_cv": 0.0197084
+    },
+    {
+     "design": {
+      "bf": 39.0083,
+      "H": 55.1419,
+      "tw": 5.78866,
+      "tf": 5.32861
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.454428,
+     "f2_cv": 0.021175
+    },
+    {
+     "design": {
+      "bf": 38.9412,
+      "H": 55.1419,
+      "tw": 5.78866,
+      "tf": 5.11638
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.444447,
+     "f2_cv": 0.0317887
+    },
+    {
+     "design": {
+      "bf": 38.9412,
+      "H": 56.1236,
+      "tw": 5.78866,
+      "tf": 5.11638
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.448283,
+     "f2_cv": 0.0356519
+    },
+    {
+     "design": {
+      "bf": 48.5533,
+      "H": 65.5188,
+      "tw": 5.20243,
+      "tf": 1.9807
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.345996,
+     "f2_cv": 0.0463586
+    },
+    {
+     "design": {
+      "bf": 42.9405,
+      "H": 66.5253,
+      "tw": 2.73751,
+      "tf": 1.86397
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.224092,
+     "f2_cv": 0.0527357
+    },
+    {
+     "design": {
+      "bf": 48.5533,
+      "H": 69.5269,
+      "tw": 5.20243,
+      "tf": 1.9807
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.360071,
+     "f2_cv": 0.0650546
+    },
+    {
+     "design": {
+      "bf": 47.6242,
+      "H": 66.7792,
+      "tw": 4.51522,
+      "tf": 1.66624
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.300498,
+     "f2_cv": 0.0880955
+    }
+   ],
+   "counts": {
+    "generic": 0,
+    "near_active": 0,
+    "thin_light": 0,
+    "optimiser": 46
+   }
+  },
+  "channel": {
+   "designs": [
+    {
+     "design": {
+      "bf": 38.9154,
+      "H": 61.9178,
+      "tw": 3.47785,
+      "tf": 2.86171
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.282261,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 38.9154,
+      "H": 61.9178,
+      "tw": 3.47785,
+      "tf": 2.86629
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.28248,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 37.5781,
+      "H": 61.9178,
+      "tw": 3.47785,
+      "tf": 2.9824
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.282651,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 36.309,
+      "H": 63.362,
+      "tw": 3.46213,
+      "tf": 3.10838
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.285909,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 37.3448,
+      "H": 64.3836,
+      "tw": 3.71216,
+      "tf": 3.13636
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.30373,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 37.4472,
+      "H": 66.1134,
+      "tw": 3.84827,
+      "tf": 3.0329
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.309303,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 36.4839,
+      "H": 61.9787,
+      "tw": 4.88439,
+      "tf": 3.01112
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.332794,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 36.4839,
+      "H": 61.9787,
+      "tw": 5.10371,
+      "tf": 2.89341
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.336091,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 36.4839,
+      "H": 61.9787,
+      "tw": 5.25934,
+      "tf": 3.13248
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.352072,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 38.923,
+      "H": 61.9107,
+      "tw": 5.81216,
+      "tf": 2.58713
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.358532,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 39.6447,
+      "H": 66.1167,
+      "tw": 5.81216,
+      "tf": 2.52726
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.37482,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 38.8191,
+      "H": 66.1134,
+      "tw": 4.9976,
+      "tf": 5.25747
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2121,
+     "f2_mass_kg": 0.463077,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 36.2943,
+      "H": 63.4096,
+      "tw": 5.74685,
+      "tf": 5.38469
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2121,
+     "f2_mass_kg": 0.468033,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 37.3773,
+      "H": 64.2749,
+      "tw": 5.74685,
+      "tf": 5.45485
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2121,
+     "f2_mass_kg": 0.482258,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 38.6684,
+      "H": 61.9178,
+      "tw": 3.24968,
+      "tf": 3.09445
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.283781,
+     "f2_cv": 0.00694182
+    },
+    {
+     "design": {
+      "bf": 29.1304,
+      "H": 47.3737,
+      "tw": 3.05429,
+      "tf": 5.88079
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.304688,
+     "f2_cv": 0.0113867
+    },
+    {
+     "design": {
+      "bf": 55.3035,
+      "H": 63.368,
+      "tw": 3.74248,
+      "tf": 2.77296
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.353097,
+     "f2_cv": 0.0114888
+    },
+    {
+     "design": {
+      "bf": 40.4759,
+      "H": 61.9178,
+      "tw": 3.09985,
+      "tf": 2.86171
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.273952,
+     "f2_cv": 0.0158194
+    },
+    {
+     "design": {
+      "bf": 39.8169,
+      "H": 64.6885,
+      "tw": 2.86587,
+      "tf": 3.64228
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.306828,
+     "f2_cv": 0.0160662
+    },
+    {
+     "design": {
+      "bf": 52.8679,
+      "H": 62.8181,
+      "tw": 3.47829,
+      "tf": 3.10308
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.354388,
+     "f2_cv": 0.0220968
+    },
+    {
+     "design": {
+      "bf": 37.0956,
+      "H": 57.2494,
+      "tw": 3.47785,
+      "tf": 2.97682
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.269496,
+     "f2_cv": 0.0255416
+    },
+    {
+     "design": {
+      "bf": 38.9231,
+      "H": 57.2423,
+      "tw": 3.35963,
+      "tf": 2.68722
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2121,
+     "f2_mass_kg": 0.258826,
+     "f2_cv": 0.03324
+    },
+    {
+     "design": {
+      "bf": 49.0855,
+      "H": 58.791,
+      "tw": 5.57329,
+      "tf": 1.49351
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.308901,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 49.7699,
+      "H": 60.7064,
+      "tw": 5.57097,
+      "tf": 1.51602
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.318739,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 43.1376,
+      "H": 64.3782,
+      "tw": 5.57097,
+      "tf": 1.51602
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.318973,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 47.4603,
+      "H": 68.1455,
+      "tw": 5.69295,
+      "tf": 1.43101
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.342554,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 47.4566,
+      "H": 68.454,
+      "tw": 5.57097,
+      "tf": 1.79771
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.359067,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 50.7542,
+      "H": 68.6305,
+      "tw": 5.61597,
+      "tf": 1.64391
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.360337,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 50.8149,
+      "H": 68.598,
+      "tw": 5.57097,
+      "tf": 1.93751
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.376298,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 50.8149,
+      "H": 69.6886,
+      "tw": 5.54836,
+      "tf": 1.93751
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.379395,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 50.8228,
+      "H": 68.6458,
+      "tw": 5.95408,
+      "tf": 1.80681
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.385331,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 50.8228,
+      "H": 68.6458,
+      "tw": 5.9539,
+      "tf": 1.99505
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.396725,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 50.7542,
+      "H": 68.6458,
+      "tw": 5.95307,
+      "tf": 2.06338
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.400637,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 55.4967,
+      "H": 68.6458,
+      "tw": 5.95158,
+      "tf": 2.47118
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.441059,
+     "f2_cv": 0.0
+    },
+    {
+     "design": {
+      "bf": 47.608,
+      "H": 59.2892,
+      "tw": 4.06574,
+      "tf": 5.44336
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.482684,
+     "f2_cv": 0.00357382
+    },
+    {
+     "design": {
+      "bf": 47.8045,
+      "H": 59.123,
+      "tw": 4.16365,
+      "tf": 5.15227
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.46971,
+     "f2_cv": 0.0046317
+    },
+    {
+     "design": {
+      "bf": 49.9752,
+      "H": 58.1442,
+      "tw": 4.11522,
+      "tf": 5.72491
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.515947,
+     "f2_cv": 0.0194542
+    },
+    {
+     "design": {
+      "bf": 50.8226,
+      "H": 57.5445,
+      "tw": 4.03867,
+      "tf": 1.96377
+     },
+     "group": "optimiser",
+     "stratum": "thin",
+     "seed": 2122,
+     "f2_mass_kg": 0.2809,
+     "f2_cv": 0.0230881
+    },
+    {
+     "design": {
+      "bf": 52.562,
+      "H": 57.5568,
+      "tw": 4.11522,
+      "tf": 5.53904
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.522151,
+     "f2_cv": 0.0395823
+    },
+    {
+     "design": {
+      "bf": 58.3299,
+      "H": 64.5483,
+      "tw": 3.3181,
+      "tf": 3.00926
+     },
+     "group": "optimiser",
+     "stratum": "moderate",
+     "seed": 2122,
+     "f2_mass_kg": 0.368056,
+     "f2_cv": 0.0474125
+    },
+    {
+     "design": {
+      "bf": 29.7476,
+      "H": 68.6331,
+      "tw": 5.64753,
+      "tf": 5.51278
+     },
+     "group": "optimiser",
+     "stratum": "thick",
+     "seed": 2122,
+     "f2_mass_kg": 0.440994,
+     "f2_cv": 0.0488439
+    }
+   ],
+   "counts": {
+    "generic": 0,
+    "near_active": 0,
+    "thin_light": 0,
+    "optimiser": 41
+   }
+  }
+ },
+ "fingerprint": "c23c5e971ba8a2a8"
+}

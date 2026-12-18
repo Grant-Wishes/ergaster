@@ -1,0 +1,1 @@
+ {"verification.study","Inspect or edit verification study in SI",LAB_SET_VERIFICATION,LAB_SET_VERIFICATION,offsetof(LabCommand,verification),sizeof(LabVerificationDefinition),fields_verification_study,sizeof fields_verification_study/sizeof *fields_verification_study,lab_verification_study_count,at_verification_study},

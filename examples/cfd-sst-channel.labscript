@@ -1,0 +1,12 @@
+# SST-2003m periodic plane channel, Re_tau=178.12; cross-stream heat transfer.
+# 96 wall-normal cells: y+ about 1.86. Requires >200000 pseudo-time steps.
+# Synthetic SI properties; model validation reference: MKM 1999 channel DNS.
+begin
+fluid.medium 0 1 1 0.005614192679092747 1 0.01 310 "SST channel" "MKM Re_tau178.12; synthetic SI scaling"
+fluid.study 0 1 0 1 4 96 4000 0 0 0 1 2 1 0.02 1e-9 310 0 0 1 0 "SST cross-stream cooling" 0 0 0 0 1 0.1 10 0.9 1e-12 1e-10 1 1e-6 2 1.4 287.05 101325 0.4
+fluid.bc 0 2 0 0 4 0 0 0 0 310 0 0 0
+fluid.bc 0 2 0 1 4 0 0 0 0 310 0 0 0
+fluid.bc 0 2 0 2 0 1 0 0 0 300 0 0 0
+fluid.bc 0 2 0 3 0 1 0 0 0 320 0 0 0
+commit
+save build/cfd-sst-channel.lab

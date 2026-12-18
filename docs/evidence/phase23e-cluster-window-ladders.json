@@ -1,0 +1,131 @@
+{
+ "channel_f3023a21_cap25": {
+  "exe": "/data/lab/tmp/phase23e/build-cap25/labctl",
+  "design": {
+   "H": 69.34383960464083,
+   "bf": 39.92538074938605,
+   "tf": 1.6641719719414563,
+   "tw": 4.720501352513175
+  },
+  "lateral": false,
+  "ok": true,
+  "error": null,
+  "status": "CLUSTER_MERGED",
+  "cluster": {
+   "members": 4,
+   "window": 0.25,
+   "complete": true,
+   "splits": 0,
+   "merges": 1,
+   "subspace_minimum": 0.9897962796353651,
+   "critical_factor_rule": "minimum factor of the cluster, never an average",
+   "gate": "subspace capture of the finest tracked mode, 0.90"
+  },
+  "minimum_mac": 0.9792823304297013,
+  "values": [
+   40.09588808977741,
+   36.55464235442761,
+   36.44040326179072,
+   35.842828046096706
+  ],
+  "lowest": [
+   40.09588808977741,
+   36.55464235442761,
+   36.44040326179072,
+   35.842828046096706
+  ],
+  "cluster_size": [
+   2,
+   4,
+   4,
+   4
+  ],
+  "evidence_verified": false
+ },
+ "channel_f3023a21_cap5": {
+  "exe": "/data/lab/tmp/phase23e/build-cap5/labctl",
+  "design": {
+   "H": 69.34383960464083,
+   "bf": 39.92538074938605,
+   "tf": 1.6641719719414563,
+   "tw": 4.720501352513175
+  },
+  "lateral": false,
+  "ok": true,
+  "error": null,
+  "status": "TRACKED_CLUSTER",
+  "cluster": {
+   "members": 2,
+   "window": 0.05,
+   "complete": true,
+   "splits": 0,
+   "merges": 0,
+   "subspace_minimum": 0.977560887291022,
+   "critical_factor_rule": "minimum factor of the cluster, never an average",
+   "gate": "subspace capture of the finest tracked mode, 0.90"
+  },
+  "minimum_mac": 0.9792823304297013,
+  "values": [
+   40.09588808977741,
+   36.55464235442761,
+   36.44040326179072,
+   35.84282804609696
+  ],
+  "lowest": [
+   40.09588808977741,
+   36.55464235442761,
+   36.44040326179072,
+   35.84282804609696
+  ],
+  "cluster_size": [
+   2,
+   2,
+   2,
+   2
+  ],
+  "evidence_verified": false
+ },
+ "ibeam_ref_lateral_cap25": {
+  "exe": "/data/lab/tmp/phase23e/build-cap25/labctl",
+  "design": {
+   "bf": 40,
+   "H": 40,
+   "tw": 3,
+   "tf": 3
+  },
+  "lateral": true,
+  "ok": true,
+  "error": null,
+  "status": "CLUSTER_MERGED",
+  "cluster": {
+   "members": 2,
+   "window": 0.015299703061833722,
+   "complete": true,
+   "splits": 0,
+   "merges": 1,
+   "subspace_minimum": 0.941634003409642,
+   "critical_factor_rule": "minimum factor of the cluster, never an average",
+   "gate": "subspace capture of the finest tracked mode, 0.90"
+  },
+  "minimum_mac": 0.9416340034096421,
+  "values": [
+   15.70467776419286,
+   15.107835058536555,
+   14.840525230120273,
+   14.72785929315937
+  ],
+  "lowest": [
+   15.70467776419286,
+   15.107835058536555,
+   14.840525230120273,
+   14.72785929315937
+  ],
+  "cluster_size": [
+   1,
+   1,
+   2,
+   2
+  ],
+  "evidence_verified": true
+ }
+}

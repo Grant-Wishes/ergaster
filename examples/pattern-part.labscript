@@ -1,0 +1,12 @@
+begin
+part.create "Radial blocks"
+sketch.create 1 XY "Seed profile"
+sketch.rect 2 "20 mm" 0 "5 mm" "10 mm"
+feature.extrude 2 "3 mm" "Seed"
+feature.radial 4 Z 4 "90 deg" "Radial four"
+feature.mirror 5 YZ 0 "Reflected four"
+feature.linear 6 X 2 "100 mm" "Two sets"
+commit
+cad.inspect 1
+save "build/pattern-part.lab"
+stl.export 1 "build/pattern-part.stl"

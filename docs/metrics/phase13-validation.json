@@ -1,0 +1,1006 @@
+{
+  "baseline": "82af5b147dcd5fb409a596a3a72bed811767e135",
+  "host": {
+    "architecture": {
+      "code": 0,
+      "output": "aarch64"
+    },
+    "gpu": {
+      "code": 0,
+      "output": "NVIDIA GB10, 580.178.04, 12.1"
+    },
+    "nvcc": {
+      "code": 0,
+      "output": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Wed_Aug_20_01:57:39_PM_PDT_2025\nCuda compilation tools, release 13.0, V13.0.88\nBuild cuda_13.0.r13.0/compiler.36424714_0"
+    }
+  },
+  "cpu_validation": [
+    {
+      "label": "release-core",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 345.7274347480852,
+      "log": "build/current-final-release-core.log"
+    },
+    {
+      "label": "release-agent_protocol",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.20930481608957052,
+      "log": "build/current-final-release-agent_protocol.log"
+    },
+    {
+      "label": "release-agent_schema",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.029101820895448327,
+      "log": "build/current-final-release-agent_schema.log"
+    },
+    {
+      "label": "release-agent_providers",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.9763032170012593,
+      "log": "build/current-final-release-agent_providers.log"
+    },
+    {
+      "label": "release-portable_golden",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.10001706995535642,
+      "log": "build/current-final-release-portable_golden.log"
+    },
+    {
+      "label": "release-thermal_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 3.0599690220551565,
+      "log": "build/current-final-release-thermal_agent.log"
+    },
+    {
+      "label": "release-structural_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.2771038069622591,
+      "log": "build/current-final-release-structural_agent.log"
+    },
+    {
+      "label": "release-fluid_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 12.099011547979899,
+      "log": "build/current-final-release-fluid_agent.log"
+    },
+    {
+      "label": "release-thermal_fem_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.04849267890676856,
+      "log": "build/current-final-release-thermal_fem_agent.log"
+    },
+    {
+      "label": "release-verification_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 2.1559889160562307,
+      "log": "build/current-final-release-verification_agent.log"
+    },
+    {
+      "label": "release-compute_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 3.7483608699403703,
+      "log": "build/current-final-release-compute_agent.log"
+    },
+    {
+      "label": "release-native-dark-foundation",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.6673121970379725,
+      "log": "build/current-final-release-native-dark-foundation.log"
+    },
+    {
+      "label": "release-native-dark-cad-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.9059344520792365,
+      "log": "build/current-final-release-native-dark-cad-.log"
+    },
+    {
+      "label": "release-native-dark-mechanics-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.7174711639527231,
+      "log": "build/current-final-release-native-dark-mechanics-.log"
+    },
+    {
+      "label": "release-native-dark-electrical-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.8540452120359987,
+      "log": "build/current-final-release-native-dark-electrical-.log"
+    },
+    {
+      "label": "release-native-dark-agent-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.8039768210146576,
+      "log": "build/current-final-release-native-dark-agent-.log"
+    },
+    {
+      "label": "release-native-dark-thermal-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.7177516440860927,
+      "log": "build/current-final-release-native-dark-thermal-.log"
+    },
+    {
+      "label": "release-native-dark-structural-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 5.598639957956038,
+      "log": "build/current-final-release-native-dark-structural-.log"
+    },
+    {
+      "label": "release-native-dark-fluid-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 1.8172846039524302,
+      "log": "build/current-final-release-native-dark-fluid-.log"
+    },
+    {
+      "label": "release-native-light-foundation",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.6615278760436922,
+      "log": "build/current-final-release-native-light-foundation.log"
+    },
+    {
+      "label": "release-native-light-cad-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.9284415509318933,
+      "log": "build/current-final-release-native-light-cad-.log"
+    },
+    {
+      "label": "release-native-light-mechanics-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.6910349779063836,
+      "log": "build/current-final-release-native-light-mechanics-.log"
+    },
+    {
+      "label": "release-native-light-electrical-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.8286040329840034,
+      "log": "build/current-final-release-native-light-electrical-.log"
+    },
+    {
+      "label": "release-native-light-agent-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.8077490479918197,
+      "log": "build/current-final-release-native-light-agent-.log"
+    },
+    {
+      "label": "release-native-light-thermal-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.6768924109637737,
+      "log": "build/current-final-release-native-light-thermal-.log"
+    },
+    {
+      "label": "release-native-light-structural-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 5.729420940042473,
+      "log": "build/current-final-release-native-light-structural-.log"
+    },
+    {
+      "label": "release-native-light-fluid-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 1.7734134029597044,
+      "log": "build/current-final-release-native-light-fluid-.log"
+    },
+    {
+      "label": "debug-core",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 1443.065316807013,
+      "log": "build/current-final-debug-core.log"
+    },
+    {
+      "label": "debug-agent_protocol",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.20923445199150592,
+      "log": "build/current-final-debug-agent_protocol.log"
+    },
+    {
+      "label": "debug-agent_schema",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.04556244798004627,
+      "log": "build/current-final-debug-agent_schema.log"
+    },
+    {
+      "label": "debug-agent_providers",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 1.0365662690019235,
+      "log": "build/current-final-debug-agent_providers.log"
+    },
+    {
+      "label": "debug-portable_golden",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.10550828301347792,
+      "log": "build/current-final-debug-portable_golden.log"
+    },
+    {
+      "label": "debug-thermal_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 5.085437851026654,
+      "log": "build/current-final-debug-thermal_agent.log"
+    },
+    {
+      "label": "debug-structural_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 1.0645520651014522,
+      "log": "build/current-final-debug-structural_agent.log"
+    },
+    {
+      "label": "debug-fluid_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 18.187572303926572,
+      "log": "build/current-final-debug-fluid_agent.log"
+    },
+    {
+      "label": "debug-thermal_fem_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.08788969402667135,
+      "log": "build/current-final-debug-thermal_fem_agent.log"
+    },
+    {
+      "label": "debug-verification_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 9.895495797041804,
+      "log": "build/current-final-debug-verification_agent.log"
+    },
+    {
+      "label": "debug-compute_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 17.188950983108953,
+      "log": "build/current-final-debug-compute_agent.log"
+    },
+    {
+      "label": "debug-native-dark-foundation",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.6927104860078543,
+      "log": "build/current-final-debug-native-dark-foundation.log"
+    },
+    {
+      "label": "debug-native-dark-cad-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 1.1785858180373907,
+      "log": "build/current-final-debug-native-dark-cad-.log"
+    },
+    {
+      "label": "debug-native-dark-mechanics-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.8024037630530074,
+      "log": "build/current-final-debug-native-dark-mechanics-.log"
+    },
+    {
+      "label": "debug-native-dark-electrical-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 1.1055622950661927,
+      "log": "build/current-final-debug-native-dark-electrical-.log"
+    },
+    {
+      "label": "debug-native-dark-agent-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.8296922619920224,
+      "log": "build/current-final-debug-native-dark-agent-.log"
+    },
+    {
+      "label": "debug-native-dark-thermal-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.9178268830291927,
+      "log": "build/current-final-debug-native-dark-thermal-.log"
+    },
+    {
+      "label": "debug-native-dark-structural-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 24.613374106003903,
+      "log": "build/current-final-debug-native-dark-structural-.log"
+    },
+    {
+      "label": "debug-native-dark-fluid-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 2.187362391036004,
+      "log": "build/current-final-debug-native-dark-fluid-.log"
+    },
+    {
+      "label": "sanitize-core",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 3865.1360483110184,
+      "log": "build/current-final-sanitize-core.log"
+    },
+    {
+      "label": "sanitize-agent_protocol",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.5734655540436506,
+      "log": "build/current-final-sanitize-agent_protocol.log"
+    },
+    {
+      "label": "sanitize-agent_schema",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.34407276497222483,
+      "log": "build/current-final-sanitize-agent_schema.log"
+    },
+    {
+      "label": "sanitize-agent_providers",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.999490833026357,
+      "log": "build/current-final-sanitize-agent_providers.log"
+    },
+    {
+      "label": "sanitize-portable_golden",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 1.4864437229698524,
+      "log": "build/current-final-sanitize-portable_golden.log"
+    },
+    {
+      "label": "sanitize-thermal_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 122.01960021397099,
+      "log": "build/current-final-sanitize-thermal_agent.log"
+    },
+    {
+      "label": "sanitize-structural_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 1.9581950360443443,
+      "log": "build/current-final-sanitize-structural_agent.log"
+    },
+    {
+      "label": "sanitize-fluid_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 458.64534599496983,
+      "log": "build/current-final-sanitize-fluid_agent.log"
+    },
+    {
+      "label": "sanitize-thermal_fem_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.11819213803391904,
+      "log": "build/current-final-sanitize-thermal_fem_agent.log"
+    },
+    {
+      "label": "sanitize-verification_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 7.466131825000048,
+      "log": "build/current-final-sanitize-verification_agent.log"
+    },
+    {
+      "label": "sanitize-compute_agent",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 13.12029703706503,
+      "log": "build/current-final-sanitize-compute_agent.log"
+    },
+    {
+      "label": "sanitize-native-dark-foundation",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 3.7186718210577965,
+      "log": "build/current-final-sanitize-native-dark-foundation.log"
+    },
+    {
+      "label": "sanitize-native-dark-cad-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 27.128492736956105,
+      "log": "build/current-final-sanitize-native-dark-cad-.log"
+    },
+    {
+      "label": "sanitize-native-dark-mechanics-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 9.448045991943218,
+      "log": "build/current-final-sanitize-native-dark-mechanics-.log"
+    },
+    {
+      "label": "sanitize-native-dark-electrical-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 19.48968303494621,
+      "log": "build/current-final-sanitize-native-dark-electrical-.log"
+    },
+    {
+      "label": "sanitize-native-dark-agent-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 6.746018600999378,
+      "log": "build/current-final-sanitize-native-dark-agent-.log"
+    },
+    {
+      "label": "sanitize-native-dark-thermal-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 18.143867969047278,
+      "log": "build/current-final-sanitize-native-dark-thermal-.log"
+    },
+    {
+      "label": "sanitize-native-dark-structural-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 53.75457964197267,
+      "log": "build/current-final-sanitize-native-dark-structural-.log"
+    },
+    {
+      "label": "sanitize-native-dark-fluid-",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 50.688745422055945,
+      "log": "build/current-final-sanitize-native-dark-fluid-.log"
+    },
+    {
+      "label": "check_portability",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.04627837403677404,
+      "log": "build/current-final-check_portability.log"
+    },
+    {
+      "label": "verify_vendor",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.016010434948839247,
+      "log": "build/current-final-verify_vendor.log"
+    },
+    {
+      "label": "generate_shaders",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.012229309999383986,
+      "log": "build/current-final-generate_shaders.log"
+    },
+    {
+      "label": "generate_thermal_records",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.012923998991027474,
+      "log": "build/current-final-generate_thermal_records.log"
+    },
+    {
+      "label": "generate_structural_records",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.012736622011289,
+      "log": "build/current-final-generate_structural_records.log"
+    },
+    {
+      "label": "generate_fluid_records",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.012855391018092632,
+      "log": "build/current-final-generate_fluid_records.log"
+    },
+    {
+      "label": "generate_thermal_fem_records",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.012406877940520644,
+      "log": "build/current-final-generate_thermal_fem_records.log"
+    },
+    {
+      "label": "generate_verification_records",
+      "passed": true,
+      "source_digest": "d53d9bfd62d5b46f230fb317357e718647f83b562f4edcc4063d545c304c2fb9",
+      "seconds": 0.01242518296930939,
+      "log": "build/current-final-generate_verification_records.log"
+    }
+  ],
+  "cuda_validation": [
+    {
+      "label": "build",
+      "passed": true,
+      "seconds": 11.567413356970064,
+      "log": "build/current-cuda-build.log"
+    },
+    {
+      "label": "structural",
+      "passed": true,
+      "seconds": 6.264751923037693,
+      "log": "build/current-cuda-structural.log"
+    },
+    {
+      "label": "t10",
+      "passed": true,
+      "seconds": 57.89155767695047,
+      "log": "build/current-cuda-t10.log"
+    },
+    {
+      "label": "thermal_fem",
+      "passed": true,
+      "seconds": 2.8853758389595896,
+      "log": "build/current-cuda-thermal_fem.log"
+    },
+    {
+      "label": "cfd",
+      "passed": true,
+      "seconds": 9.183430001954548,
+      "log": "build/current-cuda-cfd.log"
+    },
+    {
+      "label": "cfd3",
+      "passed": true,
+      "seconds": 3.9594243600731716,
+      "log": "build/current-cuda-cfd3.log"
+    },
+    {
+      "label": "cfd_validation",
+      "passed": true,
+      "seconds": 251.17071109905373,
+      "log": "build/current-cuda-cfd_validation.log"
+    },
+    {
+      "label": "transport_accuracy",
+      "passed": true,
+      "seconds": 0.8063123339088634,
+      "log": "build/current-cuda-transport_accuracy.log"
+    },
+    {
+      "label": "invalid-launch",
+      "passed": true,
+      "seconds": 0.39589199097827077,
+      "log": "build/current-cuda-invalid-launch.log"
+    },
+    {
+      "label": "refinement",
+      "passed": true,
+      "seconds": 13.907919799908996,
+      "log": "build/current-cuda-refinement.log"
+    },
+    {
+      "label": "agent",
+      "passed": true,
+      "seconds": 3.0385560729773715,
+      "log": "build/current-cuda-agent.log"
+    },
+    {
+      "label": "memcheck-compute",
+      "passed": true,
+      "seconds": 0.5420382570009679,
+      "log": "build/current-cuda-memcheck-compute.log"
+    },
+    {
+      "label": "memcheck-compute_domains",
+      "passed": true,
+      "seconds": 7.25594766496215,
+      "log": "build/current-cuda-memcheck-compute_domains.log"
+    },
+    {
+      "label": "racecheck-compute",
+      "passed": true,
+      "seconds": 1.1832502760225907,
+      "log": "build/current-cuda-racecheck-compute.log"
+    },
+    {
+      "label": "racecheck-compute_domains",
+      "passed": true,
+      "seconds": 370.8321405419847,
+      "log": "build/current-cuda-racecheck-compute_domains.log"
+    },
+    {
+      "label": "initcheck-compute",
+      "passed": true,
+      "seconds": 0.544356572907418,
+      "log": "build/current-cuda-initcheck-compute.log"
+    },
+    {
+      "label": "initcheck-compute_domains",
+      "passed": true,
+      "seconds": 4.5853954390622675,
+      "log": "build/current-cuda-initcheck-compute_domains.log"
+    },
+    {
+      "label": "synccheck-compute",
+      "passed": true,
+      "seconds": 0.5561498369788751,
+      "log": "build/current-cuda-synccheck-compute.log"
+    },
+    {
+      "label": "synccheck-compute_domains",
+      "passed": true,
+      "seconds": 4.860496632987633,
+      "log": "build/current-cuda-synccheck-compute_domains.log"
+    },
+    {
+      "label": "debug-build",
+      "passed": true,
+      "seconds": 4.904895031009801,
+      "log": "build/current-cuda-debug-build.log"
+    },
+    {
+      "label": "debug-agent",
+      "passed": true,
+      "seconds": 10.836654684972018,
+      "log": "build/current-cuda-debug-agent.log"
+    },
+    {
+      "label": "native-dark-structural",
+      "passed": true,
+      "seconds": 4.56818773294799,
+      "log": "build/current-cuda-native-dark-structural.log"
+    },
+    {
+      "label": "native-dark-fluid",
+      "passed": true,
+      "seconds": 1.8076401939615607,
+      "log": "build/current-cuda-native-dark-fluid.log"
+    },
+    {
+      "label": "native-light-structural",
+      "passed": true,
+      "seconds": 4.618427210953087,
+      "log": "build/current-cuda-native-light-structural.log"
+    },
+    {
+      "label": "native-light-fluid",
+      "passed": true,
+      "seconds": 1.7871418460272253,
+      "log": "build/current-cuda-native-light-fluid.log"
+    }
+  ],
+  "supplemental_checks": [
+    "Restored current controller-model-version rejection: release/debug focused reruns passed; full sanitizer executes the restored assertion.",
+    "prepare_visual_agent.py changed only API-version wording in its docstring after matrix startup."
+  ],
+  "benchmark_wall_seconds": [
+    {
+      "name": "cpu-build",
+      "seconds": 6.957603199989535,
+      "passed": true,
+      "log": "build/phase13/after-cpu-build.log",
+      "baseline_seconds": null
+    },
+    {
+      "name": "cuda-build",
+      "seconds": 7.436152748996392,
+      "passed": true,
+      "log": "build/phase13/after-cuda-build.log",
+      "baseline_seconds": null
+    },
+    {
+      "name": "prepare-cpu",
+      "seconds": 0.24432137701660395,
+      "passed": true,
+      "log": "build/phase13/after-prepare-cpu.log",
+      "baseline_seconds": 0.21260063699446619
+    },
+    {
+      "name": "prepare-cuda",
+      "seconds": 0.36910972092300653,
+      "passed": true,
+      "log": "build/phase13/after-prepare-cuda.log",
+      "baseline_seconds": 0.37116606009658426
+    },
+    {
+      "name": "numerics",
+      "seconds": 46.77402522508055,
+      "passed": true,
+      "log": "build/phase13/after-numerics.log",
+      "baseline_seconds": 45.43767454405315
+    },
+    {
+      "name": "electrical",
+      "seconds": 0.1572432720568031,
+      "passed": true,
+      "log": "build/phase13/after-electrical.log",
+      "baseline_seconds": 0.15629473398439586
+    },
+    {
+      "name": "mechanics",
+      "seconds": 1.9777978379279375,
+      "passed": true,
+      "log": "build/phase13/after-mechanics.log",
+      "baseline_seconds": 1.98020946001634
+    },
+    {
+      "name": "fluids",
+      "seconds": 7.793382249074057,
+      "passed": true,
+      "log": "build/phase13/after-fluids.log",
+      "baseline_seconds": 7.761404142016545
+    },
+    {
+      "name": "thermal",
+      "seconds": 0.23687627108301967,
+      "passed": true,
+      "log": "build/phase13/after-thermal.log",
+      "baseline_seconds": 0.25302837300114334
+    },
+    {
+      "name": "agent",
+      "seconds": 0.00897174107376486,
+      "passed": true,
+      "log": "build/phase13/after-agent.log",
+      "baseline_seconds": 0.00869190797675401
+    },
+    {
+      "name": "gpu",
+      "seconds": 41.07860569504555,
+      "passed": true,
+      "log": "build/phase13/after-gpu.log",
+      "baseline_seconds": 40.47926049400121
+    },
+    {
+      "name": "cpu-needed",
+      "seconds": 0.013711725012399256,
+      "passed": true,
+      "log": "build/phase13/after-cpu-needed.log",
+      "baseline_seconds": null
+    }
+  ],
+  "baseline_fresh_build": [
+    {
+      "mode": "cpu",
+      "seconds": 6.807213583029807,
+      "passed": true,
+      "binary_bytes": 6668880
+    },
+    {
+      "mode": "cuda",
+      "seconds": 7.276620474993251,
+      "passed": true,
+      "binary_bytes": 7260160
+    }
+  ],
+  "final_fresh_binary_bytes": {
+    "cpu": 6812920,
+    "cuda": 7404056
+  },
+  "byte_counts": {
+    "production": {
+      "before_bytes": 1454385,
+      "after_bytes": 1450774
+    },
+    "test_source": {
+      "before_bytes": 429897,
+      "after_bytes": 423007
+    },
+    "tools": {
+      "before_bytes": 87996,
+      "after_bytes": 69147
+    },
+    "Makefile": {
+      "before_bytes": 24315,
+      "after_bytes": 15945
+    }
+  },
+  "provider_context": {
+    "tools": 214,
+    "provider_tools": 205,
+    "full_metadata_bytes": 318501,
+    "provider_projection_bytes": 93682,
+    "baseline_tools": 223,
+    "baseline_provider_tools": 214,
+    "baseline_provider_bytes": 203868
+  },
+  "limitations": [
+    "Single matched before/after run for most workload timings; not a statistically significant optimization claim. Thermal CUDA profile has three repeats.",
+    "Native Linux acceptance runs the actual Sokol/X11 application under Xvfb/llvmpipe, not a physical-display visual review.",
+    "CPU ASan/UBSan and CUDA Compute Sanitizer validate separate execution paths.",
+    "No native Mac validation."
+  ],
+  "agent_repeated_microseconds": {
+    "unit": "microseconds",
+    "runs": {
+      "before": [
+        {
+          "inspect": 17.694,
+          "summary": 37.904,
+          "mutation": 31.722,
+          "clone": 77.008,
+          "setup": 376.128,
+          "json": 4.579
+        },
+        {
+          "inspect": 8.457,
+          "summary": 18.066,
+          "mutation": 15.319,
+          "clone": 51.088,
+          "setup": 241.696,
+          "json": 2.605
+        },
+        {
+          "inspect": 8.508,
+          "summary": 18.175,
+          "mutation": 15.587,
+          "clone": 52.816,
+          "setup": 241.712,
+          "json": 2.61
+        },
+        {
+          "inspect": 7.828,
+          "summary": 17.344,
+          "mutation": 13.657,
+          "clone": 36.608,
+          "setup": 221.248,
+          "json": 2.655
+        },
+        {
+          "inspect": 8.296,
+          "summary": 17.872,
+          "mutation": 15.261,
+          "clone": 52.8,
+          "setup": 241.296,
+          "json": 2.604
+        },
+        {
+          "inspect": 7.825,
+          "summary": 17.567,
+          "mutation": 14.009,
+          "clone": 45.472,
+          "setup": 219.952,
+          "json": 2.593
+        },
+        {
+          "inspect": 7.727,
+          "summary": 17.348,
+          "mutation": 13.492,
+          "clone": 37.024,
+          "setup": 210.448,
+          "json": 2.595
+        },
+        {
+          "inspect": 16.977,
+          "summary": 37.684,
+          "mutation": 31.392,
+          "clone": 76.608,
+          "setup": 370.928,
+          "json": 4.725
+        },
+        {
+          "inspect": 15.909,
+          "summary": 39.881,
+          "mutation": 30.294,
+          "clone": 71.84,
+          "setup": 355.44,
+          "json": 4.64
+        }
+      ],
+      "after": [
+        {
+          "inspect": 8.357,
+          "summary": 17.837,
+          "mutation": 15.589,
+          "clone": 56.16,
+          "setup": 247.888,
+          "json": 2.612
+        },
+        {
+          "inspect": 9.097,
+          "summary": 18.808,
+          "mutation": 16.77,
+          "clone": 66.304,
+          "setup": 235.744,
+          "json": 2.617
+        },
+        {
+          "inspect": 8.12,
+          "summary": 17.951,
+          "mutation": 15.954,
+          "clone": 52.464,
+          "setup": 233.712,
+          "json": 2.612
+        },
+        {
+          "inspect": 16.963,
+          "summary": 36.701,
+          "mutation": 32.396,
+          "clone": 77.936,
+          "setup": 388.496,
+          "json": 4.618
+        },
+        {
+          "inspect": 8.38,
+          "summary": 17.941,
+          "mutation": 14.686,
+          "clone": 50.144,
+          "setup": 227.424,
+          "json": 2.611
+        },
+        {
+          "inspect": 8.477,
+          "summary": 17.88,
+          "mutation": 15.816,
+          "clone": 55.856,
+          "setup": 278.992,
+          "json": 2.597
+        },
+        {
+          "inspect": 7.597,
+          "summary": 17.348,
+          "mutation": 13.559,
+          "clone": 36.656,
+          "setup": 215.056,
+          "json": 2.615
+        },
+        {
+          "inspect": 7.614,
+          "summary": 17.365,
+          "mutation": 13.2,
+          "clone": 35.904,
+          "setup": 206.512,
+          "json": 2.639
+        },
+        {
+          "inspect": 8.669,
+          "summary": 18.448,
+          "mutation": 16.391,
+          "clone": 60.704,
+          "setup": 231.344,
+          "json": 2.624
+        }
+      ]
+    },
+    "medians": {
+      "before": {
+        "inspect": 8.457,
+        "summary": 18.066,
+        "mutation": 15.319,
+        "clone": 52.8,
+        "setup": 241.696,
+        "json": 2.61
+      },
+      "after": {
+        "inspect": 8.38,
+        "summary": 17.941,
+        "mutation": 15.816,
+        "clone": 55.856,
+        "setup": 233.712,
+        "json": 2.615
+      }
+    }
+  },
+  "binary_sections": {
+    "before_cpu": {
+      "text": 1490650,
+      "data": 42232,
+      "bss": 43512
+    },
+    "after_cpu": {
+      "text": 1514970,
+      "data": 41992,
+      "bss": 43512
+    }
+  }
+}

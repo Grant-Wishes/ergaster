@@ -1,0 +1,9 @@
+begin
+part.create "Revolved wheel"
+sketch.create 1 XZ "Annular profile"
+sketch.rect 2 "5 mm" 0 "20 mm" "12 mm"
+feature.revolve 2 Z "360 deg" "Turn wheel"
+commit
+cad.inspect 1
+save "build/revolved-wheel.lab"
+stl.export 1 "build/revolved-wheel.stl"

@@ -1,0 +1,17 @@
+begin
+part.create "Motor Mount"
+param.set 1 width length "80 mm"
+param.set 1 height length "50 mm"
+sketch.create 1 XY "Plate profile"
+sketch.rect 4 "0" "0" "width" "height"
+sketch.circle 4 "width / 4" "height / 2" "2.5 mm"
+sketch.circle 4 "width * 3 / 4" "height / 2" "2.5 mm"
+constraint.add 4 diameter 6 0 0 0 "5 mm"
+constraint.add 4 diameter 7 0 0 0 "5 mm"
+feature.extrude 4 "8 mm" "Plate thickness"
+commit
+cad.inspect 1
+param.set 1 width length "100 mm"
+cad.measure 1
+save "build/motor-mount.lab"
+stl.export 1 "build/motor-mount.stl" 1 1000

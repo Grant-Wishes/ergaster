@@ -1,0 +1,949 @@
+{
+ "phase": "23G",
+ "part": "0",
+ "baseline_commit": "a9d7345",
+ "0.2_bound_paths_of_the_23F_PASS_lines": {
+  "lines_incl_by_margin": 797,
+  "line_level_binding_path": {
+   "2|last_change|": 743,
+   "geometric_tail": 37,
+   "margin_rule": 17
+  },
+  "series_level_paths": {
+   "2|last_change|": 1493,
+   "geometric_tail": 64,
+   "margin_rule": 37
+  },
+  "pairs_mb_m": {
+   "2|last_change| | 2|last_change|": 722,
+   "2|last_change| | geometric_tail": 38,
+   "geometric_tail | geometric_tail": 12,
+   "2|last_change| | margin_rule": 11,
+   "geometric_tail | margin_rule": 2,
+   "margin_rule | margin_rule": 12
+  },
+  "by_design": {
+   "box-291f30f1": {
+    "2|last_change|": 183,
+    "geometric_tail": 8
+   },
+   "ibeam-22be8333": {
+    "2|last_change|": 185,
+    "geometric_tail": 8,
+    "margin_rule": 5
+   },
+   "ibeam-f77f7cc9": {
+    "2|last_change|": 201,
+    "geometric_tail": 11,
+    "margin_rule": 11
+   },
+   "box-85b1431c": {
+    "2|last_change|": 174,
+    "geometric_tail": 10,
+    "margin_rule": 1
+   }
+  },
+  "note": "GCI never binds; 1493 of 1594 bands are 2|last change|; 988 of the 1544 series of the 772 normal PASS lines have a sign change in the last triplet (no observed order); for 36 (nominal h) / 89 (local h) series the Richardson error estimate exceeds the old band (tmp diag old_band_check)"
+ },
+ "0.3_scaled_jacobian_of_the_23F_meshes": {
+  "meshes": 32,
+  "per_mesh": {
+   "box-291f30f1/support/2": {
+    "tets": 15120,
+    "below02": 7848,
+    "below02_near": 3570,
+    "below02_far": 4278,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 8396,
+    "min_near": 0.0238,
+    "min_far": 0.028,
+    "min_all": 0.0238,
+    "aspect_classes": [
+     0,
+     2752,
+     2072,
+     3024
+    ],
+    "by_distance_near": [
+     2304,
+     1266,
+     0
+    ],
+    "by_distance_far": [
+     512,
+     1678,
+     2088
+    ]
+   },
+   "box-291f30f1/support/3": {
+    "tets": 41472,
+    "below02": 23556,
+    "below02_near": 11690,
+    "below02_far": 11866,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 25354,
+    "min_near": 0.0245,
+    "min_far": 0.0255,
+    "min_all": 0.0245,
+    "aspect_classes": [
+     0,
+     4296,
+     9756,
+     9504
+    ],
+    "by_distance_near": [
+     7014,
+     4260,
+     416
+    ],
+    "by_distance_far": [
+     1014,
+     4932,
+     5920
+    ]
+   },
+   "box-291f30f1/support/4": {
+    "tets": 82128,
+    "below02": 50320,
+    "below02_near": 26074,
+    "below02_far": 24246,
+    "below002": 448,
+    "below002_near": 0,
+    "near_elements": 51806,
+    "min_near": 0.0236,
+    "min_far": 0.0186,
+    "min_all": 0.0186,
+    "aspect_classes": [
+     896,
+     8192,
+     14496,
+     26736
+    ],
+    "by_distance_near": [
+     16248,
+     9138,
+     688
+    ],
+    "by_distance_far": [
+     3416,
+     10478,
+     10352
+    ]
+   },
+   "box-291f30f1/support/6": {
+    "tets": 224640,
+    "below02": 144912,
+    "below02_near": 81946,
+    "below02_far": 62966,
+    "below002": 3360,
+    "below002_near": 0,
+    "near_elements": 149854,
+    "min_near": 0.0232,
+    "min_far": 0.0118,
+    "min_all": 0.0118,
+    "aspect_classes": [
+     0,
+     15120,
+     35904,
+     93888
+    ],
+    "by_distance_near": [
+     52824,
+     29122,
+     0
+    ],
+    "by_distance_far": [
+     10008,
+     29918,
+     23040
+    ]
+   },
+   "box-291f30f1/load/2": {
+    "tets": 17640,
+    "below02": 8968,
+    "below02_near": 6106,
+    "below02_far": 2862,
+    "below002": 128,
+    "below002_near": 128,
+    "near_elements": 13750,
+    "min_near": 0.0138,
+    "min_far": 0.0341,
+    "min_all": 0.0138,
+    "aspect_classes": [
+     0,
+     2976,
+     2440,
+     3552
+    ],
+    "by_distance_near": [
+     2816,
+     3156,
+     134
+    ],
+    "by_distance_far": [
+     0,
+     908,
+     1954
+    ]
+   },
+   "box-291f30f1/load/3": {
+    "tets": 50112,
+    "below02": 25680,
+    "below02_near": 16684,
+    "below02_far": 8996,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 38455,
+    "min_near": 0.0204,
+    "min_far": 0.0245,
+    "min_all": 0.0204,
+    "aspect_classes": [
+     0,
+     4776,
+     9780,
+     11124
+    ],
+    "by_distance_near": [
+     8784,
+     7398,
+     502
+    ],
+    "by_distance_far": [
+     0,
+     3162,
+     5834
+    ]
+   },
+   "box-291f30f1/load/4": {
+    "tets": 101952,
+    "below02": 55136,
+    "below02_near": 37906,
+    "below02_far": 17230,
+    "below002": 448,
+    "below002_near": 0,
+    "near_elements": 80864,
+    "min_near": 0.0236,
+    "min_far": 0.0186,
+    "min_all": 0.0186,
+    "aspect_classes": [
+     1664,
+     9088,
+     13856,
+     30528
+    ],
+    "by_distance_near": [
+     20736,
+     16342,
+     828
+    ],
+    "by_distance_far": [
+     0,
+     7018,
+     10212
+    ]
+   },
+   "box-291f30f1/load/6": {
+    "tets": 293760,
+    "below02": 165072,
+    "below02_near": 119446,
+    "below02_far": 45626,
+    "below002": 3360,
+    "below002_near": 0,
+    "near_elements": 238399,
+    "min_near": 0.0232,
+    "min_far": 0.0118,
+    "min_all": 0.0118,
+    "aspect_classes": [
+     0,
+     19248,
+     34080,
+     111744
+    ],
+    "by_distance_near": [
+     66816,
+     51433,
+     1197
+    ],
+    "by_distance_far": [
+     0,
+     23783,
+     21843
+    ]
+   },
+   "ibeam-22be8333/support/2": {
+    "tets": 10920,
+    "below02": 4240,
+    "below02_near": 2156,
+    "below02_far": 2084,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 6908,
+    "min_near": 0.0306,
+    "min_far": 0.0309,
+    "min_all": 0.0306,
+    "aspect_classes": [
+     0,
+     1968,
+     1768,
+     504
+    ],
+    "by_distance_near": [
+     1126,
+     636,
+     394
+    ],
+    "by_distance_far": [
+     258,
+     656,
+     1170
+    ]
+   },
+   "ibeam-22be8333/support/3": {
+    "tets": 28836,
+    "below02": 14016,
+    "below02_near": 7601,
+    "below02_far": 6415,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 18796,
+    "min_near": 0.0228,
+    "min_far": 0.0221,
+    "min_all": 0.0221,
+    "aspect_classes": [
+     0,
+     4524,
+     6036,
+     3456
+    ],
+    "by_distance_near": [
+     3486,
+     2844,
+     1271
+    ],
+    "by_distance_far": [
+     630,
+     2754,
+     3031
+    ]
+   },
+   "ibeam-22be8333/support/4": {
+    "tets": 61824,
+    "below02": 32000,
+    "below02_near": 16036,
+    "below02_far": 15964,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 38818,
+    "min_near": 0.0224,
+    "min_far": 0.0212,
+    "min_all": 0.0212,
+    "aspect_classes": [
+     0,
+     7296,
+     14720,
+     9984
+    ],
+    "by_distance_near": [
+     8456,
+     7360,
+     220
+    ],
+    "by_distance_far": [
+     1624,
+     6896,
+     7444
+    ]
+   },
+   "ibeam-22be8333/support/6": {
+    "tets": 155520,
+    "below02": 93264,
+    "below02_near": 53422,
+    "below02_far": 39842,
+    "below002": 288,
+    "below002_near": 0,
+    "near_elements": 107000,
+    "min_near": 0.0213,
+    "min_far": 0.0164,
+    "min_all": 0.0164,
+    "aspect_classes": [
+     0,
+     14376,
+     28920,
+     49968
+    ],
+    "by_distance_near": [
+     28848,
+     24574,
+     0
+    ],
+    "by_distance_far": [
+     6048,
+     18242,
+     15552
+    ]
+   },
+   "ibeam-22be8333/load/2": {
+    "tets": 11700,
+    "below02": 4324,
+    "below02_near": 2543,
+    "below02_far": 1781,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 8618,
+    "min_near": 0.0306,
+    "min_far": 0.0325,
+    "min_all": 0.0306,
+    "aspect_classes": [
+     0,
+     1952,
+     1832,
+     540
+    ],
+    "by_distance_near": [
+     1416,
+     1088,
+     39
+    ],
+    "by_distance_far": [
+     0,
+     256,
+     1525
+    ]
+   },
+   "ibeam-22be8333/load/3": {
+    "tets": 33642,
+    "below02": 14694,
+    "below02_near": 8807,
+    "below02_far": 5887,
+    "below002": 72,
+    "below002_near": 72,
+    "near_elements": 26189,
+    "min_near": 0.0128,
+    "min_far": 0.0228,
+    "min_all": 0.0128,
+    "aspect_classes": [
+     0,
+     4116,
+     6672,
+     3906
+    ],
+    "by_distance_near": [
+     4794,
+     3917,
+     96
+    ],
+    "by_distance_far": [
+     0,
+     1681,
+     4206
+    ]
+   },
+   "ibeam-22be8333/load/4": {
+    "tets": 69888,
+    "below02": 31440,
+    "below02_near": 19333,
+    "below02_far": 12107,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 55888,
+    "min_near": 0.0224,
+    "min_far": 0.0226,
+    "min_all": 0.0224,
+    "aspect_classes": [
+     0,
+     6736,
+     14000,
+     10704
+    ],
+    "by_distance_near": [
+     10944,
+     8245,
+     144
+    ],
+    "by_distance_far": [
+     0,
+     4587,
+     7520
+    ]
+   },
+   "ibeam-22be8333/load/6": {
+    "tets": 191808,
+    "below02": 97920,
+    "below02_near": 66790,
+    "below02_far": 31130,
+    "below002": 288,
+    "below002_near": 0,
+    "near_elements": 157364,
+    "min_near": 0.0213,
+    "min_far": 0.0164,
+    "min_all": 0.0164,
+    "aspect_classes": [
+     0,
+     16848,
+     26352,
+     54720
+    ],
+    "by_distance_near": [
+     38232,
+     28396,
+     162
+    ],
+    "by_distance_far": [
+     0,
+     15740,
+     15390
+    ]
+   },
+   "ibeam-f77f7cc9/support/2": {
+    "tets": 11088,
+    "below02": 4536,
+    "below02_near": 2424,
+    "below02_far": 2112,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 7058,
+    "min_near": 0.0357,
+    "min_far": 0.042,
+    "min_all": 0.0357,
+    "aspect_classes": [
+     64,
+     2248,
+     1888,
+     336
+    ],
+    "by_distance_near": [
+     1314,
+     768,
+     342
+    ],
+    "by_distance_far": [
+     246,
+     656,
+     1210
+    ]
+   },
+   "ibeam-f77f7cc9/support/3": {
+    "tets": 28836,
+    "below02": 14856,
+    "below02_near": 7728,
+    "below02_far": 7128,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 17856,
+    "min_near": 0.023,
+    "min_far": 0.022,
+    "min_all": 0.022,
+    "aspect_classes": [
+     36,
+     3756,
+     8796,
+     2268
+    ],
+    "by_distance_near": [
+     3420,
+     3180,
+     1128
+    ],
+    "by_distance_far": [
+     1020,
+     2922,
+     3186
+    ]
+   },
+   "ibeam-f77f7cc9/support/4": {
+    "tets": 59136,
+    "below02": 33504,
+    "below02_near": 18176,
+    "below02_far": 15328,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 36424,
+    "min_near": 0.0225,
+    "min_far": 0.0211,
+    "min_all": 0.0211,
+    "aspect_classes": [
+     256,
+     8304,
+     12848,
+     12096
+    ],
+    "by_distance_near": [
+     8352,
+     8256,
+     1568
+    ],
+    "by_distance_far": [
+     2064,
+     7088,
+     6176
+    ]
+   },
+   "ibeam-f77f7cc9/support/6": {
+    "tets": 155556,
+    "below02": 95076,
+    "below02_near": 53344,
+    "below02_far": 41732,
+    "below002": 576,
+    "below002_near": 0,
+    "near_elements": 103806,
+    "min_near": 0.0228,
+    "min_far": 0.0165,
+    "min_all": 0.0165,
+    "aspect_classes": [
+     288,
+     12240,
+     39312,
+     43236
+    ],
+    "by_distance_near": [
+     27300,
+     26044,
+     0
+    ],
+    "by_distance_far": [
+     6720,
+     18920,
+     16092
+    ]
+   },
+   "ibeam-f77f7cc9/load/2": {
+    "tets": 11880,
+    "below02": 4744,
+    "below02_near": 2910,
+    "below02_far": 1834,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 8718,
+    "min_near": 0.0357,
+    "min_far": 0.048,
+    "min_all": 0.0357,
+    "aspect_classes": [
+     32,
+     2416,
+     1936,
+     360
+    ],
+    "by_distance_near": [
+     1608,
+     1274,
+     28
+    ],
+    "by_distance_far": [
+     0,
+     310,
+     1524
+    ]
+   },
+   "ibeam-f77f7cc9/load/3": {
+    "tets": 32040,
+    "below02": 14748,
+    "below02_near": 8606,
+    "below02_far": 6142,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 24414,
+    "min_near": 0.0223,
+    "min_far": 0.023,
+    "min_all": 0.0223,
+    "aspect_classes": [
+     36,
+     3132,
+     9060,
+     2520
+    ],
+    "by_distance_near": [
+     4464,
+     4046,
+     96
+    ],
+    "by_distance_far": [
+     0,
+     1924,
+     4218
+    ]
+   },
+   "ibeam-f77f7cc9/load/4": {
+    "tets": 67200,
+    "below02": 33792,
+    "below02_near": 22106,
+    "below02_far": 11686,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 53974,
+    "min_near": 0.022,
+    "min_far": 0.0225,
+    "min_all": 0.022,
+    "aspect_classes": [
+     128,
+     8240,
+     12320,
+     13104
+    ],
+    "by_distance_near": [
+     10560,
+     11390,
+     156
+    ],
+    "by_distance_far": [
+     0,
+     4098,
+     7588
+    ]
+   },
+   "ibeam-f77f7cc9/load/6": {
+    "tets": 193104,
+    "below02": 99504,
+    "below02_near": 68890,
+    "below02_far": 30614,
+    "below002": 576,
+    "below002_near": 0,
+    "near_elements": 159145,
+    "min_near": 0.022,
+    "min_far": 0.0165,
+    "min_all": 0.0165,
+    "aspect_classes": [
+     144,
+     13800,
+     35016,
+     50544
+    ],
+    "by_distance_near": [
+     35136,
+     33556,
+     198
+    ],
+    "by_distance_far": [
+     0,
+     14720,
+     15894
+    ]
+   },
+   "box-85b1431c/support/2": {
+    "tets": 14688,
+    "below02": 9256,
+    "below02_near": 3062,
+    "below02_far": 6194,
+    "below002": 0,
+    "below002_near": 0,
+    "near_elements": 6896,
+    "min_near": 0.0238,
+    "min_far": 0.0242,
+    "min_all": 0.0238,
+    "aspect_classes": [
+     0,
+     1488,
+     4984,
+     2784
+    ],
+    "by_distance_near": [
+     1684,
+     1114,
+     264
+    ],
+    "by_distance_far": [
+     180,
+     1798,
+     4216
+    ]
+   },
+   "box-85b1431c/support/3": {
+    "tets": 38808,
+    "below02": 25872,
+    "below02_near": 8992,
+    "below02_far": 16880,
+    "below002": 144,
+    "below002_near": 0,
+    "near_elements": 17586,
+    "min_near": 0.0227,
+    "min_far": 0.0162,
+    "min_all": 0.0162,
+    "aspect_classes": [
+     0,
+     4824,
+     9600,
+     11448
+    ],
+    "by_distance_near": [
+     4584,
+     4408,
+     0
+    ],
+    "by_distance_far": [
+     1632,
+     3716,
+     11532
+    ]
+   },
+   "box-85b1431c/support/4": {
+    "tets": 79056,
+    "below02": 54288,
+    "below02_near": 20900,
+    "below02_far": 33388,
+    "below002": 768,
+    "below002_near": 0,
+    "near_elements": 38318,
+    "min_near": 0.0227,
+    "min_far": 0.0167,
+    "min_all": 0.0167,
+    "aspect_classes": [
+     256,
+     5888,
+     17664,
+     30480
+    ],
+    "by_distance_near": [
+     10136,
+     9492,
+     1272
+    ],
+    "by_distance_far": [
+     3176,
+     8764,
+     21448
+    ]
+   },
+   "box-85b1431c/support/6": {
+    "tets": 206640,
+    "below02": 151728,
+    "below02_near": 63620,
+    "below02_far": 88108,
+    "below002": 4032,
+    "below002_near": 0,
+    "near_elements": 108296,
+    "min_near": 0.0236,
+    "min_far": 0.0162,
+    "min_all": 0.0162,
+    "aspect_classes": [
+     576,
+     13488,
+     24336,
+     113328
+    ],
+    "by_distance_near": [
+     33936,
+     25580,
+     4104
+    ],
+    "by_distance_far": [
+     11616,
+     21556,
+     54936
+    ]
+   },
+   "box-85b1431c/load/2": {
+    "tets": 18144,
+    "below02": 9752,
+    "below02_near": 4474,
+    "below02_far": 5278,
+    "below002": 16,
+    "below002_near": 0,
+    "near_elements": 10454,
+    "min_near": 0.023,
+    "min_far": 0.0199,
+    "min_all": 0.0199,
+    "aspect_classes": [
+     0,
+     1840,
+     4648,
+     3264
+    ],
+    "by_distance_near": [
+     2012,
+     1912,
+     550
+    ],
+    "by_distance_far": [
+     244,
+     712,
+     4322
+    ]
+   },
+   "box-85b1431c/load/3": {
+    "tets": 45864,
+    "below02": 26712,
+    "below02_near": 12635,
+    "below02_far": 14077,
+    "below002": 144,
+    "below002_near": 0,
+    "near_elements": 26625,
+    "min_near": 0.0227,
+    "min_far": 0.0162,
+    "min_all": 0.0162,
+    "aspect_classes": [
+     288,
+     4800,
+     8880,
+     12744
+    ],
+    "by_distance_near": [
+     5184,
+     6295,
+     1156
+    ],
+    "by_distance_far": [
+     1056,
+     2573,
+     10448
+    ]
+   },
+   "box-85b1431c/load/4": {
+    "tets": 96624,
+    "below02": 57776,
+    "below02_near": 29448,
+    "below02_far": 28328,
+    "below002": 768,
+    "below002_near": 0,
+    "near_elements": 57394,
+    "min_near": 0.0227,
+    "min_far": 0.0167,
+    "min_all": 0.0167,
+    "aspect_classes": [
+     256,
+     8640,
+     16288,
+     32592
+    ],
+    "by_distance_near": [
+     11224,
+     14478,
+     3746
+    ],
+    "by_distance_far": [
+     2056,
+     4866,
+     21406
+    ]
+   },
+   "box-85b1431c/load/6": {
+    "tets": 277488,
+    "below02": 174672,
+    "below02_near": 91383,
+    "below02_far": 83289,
+    "below002": 3456,
+    "below002_near": 128,
+    "near_elements": 162391,
+    "min_near": 0.0177,
+    "min_far": 0.0163,
+    "min_all": 0.0163,
+    "aspect_classes": [
+     576,
+     21216,
+     27024,
+     125856
+    ],
+    "by_distance_near": [
+     38008,
+     42762,
+     10613
+    ],
+    "by_distance_far": [
+     8072,
+     12678,
+     62539
+    ]
+   }
+  }
+ }
+}

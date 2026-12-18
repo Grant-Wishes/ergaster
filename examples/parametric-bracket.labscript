@@ -1,0 +1,15 @@
+begin
+part.create "Parametric bracket"
+param.set 1 width length "80 mm"
+sketch.create 1 XY "Base profile"
+sketch.rect 3 0 0 width "50 mm"
+feature.extrude 3 "8 mm" "Base"
+sketch.create 1 XZ "Upright profile"
+sketch.rect 6 0 "8 mm" width "40 mm"
+feature.extrude 6 "-8 mm" "Upright"
+commit
+cad.measure 1
+param.set 1 width length "100 mm"
+cad.inspect 1
+save "build/parametric-bracket.lab"
+stl.export 1 "build/parametric-bracket.stl"

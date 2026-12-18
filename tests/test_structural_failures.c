@@ -1,0 +1,41 @@
+#include "lab/structural.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <unistd.h>
+#include <string.h>
+#include <math.h>
+static long fail_after=-1;static unsigned faults;
+void *__real_malloc(size_t);void *__real_calloc(size_t,size_t);void *__real_realloc(void *,size_t);
+static bool fail(void){if(fail_after<0)return false;if(fail_after--==0){fail_after=-1;return true;}return false;}
+void *__wrap_malloc(size_t n){return fail()?NULL:__real_malloc(n);}void *__wrap_calloc(size_t n,size_t z){return fail()?NULL:__real_calloc(n,z);}void *__wrap_realloc(void *p,size_t n){return fail()?NULL:__real_realloc(p,n);}
+#define CHECK(x) do{if(!(x)){fprintf(stderr,"FEM failures:%d %s\n",__LINE__,#x);exit(1);}}while(0)
+static void good(LabResult r){if(r.code)fprintf(stderr,"%s\n",r.message);CHECK(!r.code);}
+static LabEditor *fixture(void){LabEditor *e=lab_editor_create();CHECK(e);FILE *f=fopen("examples/structural-bracket.labscript","r");CHECK(f);char line[2048],out[4096];while(fgets(line,sizeof line,f))if(line[0]!='#'&&strncmp(line,"save ",5))good(lab_console(e,line,out,sizeof out));fclose(f);LabStructuralStudy s=*lab_structural_study(lab_project(e),8);s.size=.08;s.modes=1;good(lab_apply(e,&(LabCommand){.kind=LAB_SET_STRUCTURAL_STUDY,.id=8,.structural_study=s}));return e;}
+static void allocations(void){LabEditor *e=fixture();LabCadCache *cad=lab_cad_cache_create();CHECK(cad);good(lab_cad_update(cad,lab_project(e)));uint64_t revision=lab_project_revision(lab_project(e));
+ for(unsigned mode=0;mode<4;mode++){LabStructuralStudy s=*lab_structural_study(lab_project(e),8);s.type=mode%2;s.element_order=mode>=2?2:0;good(lab_apply(e,&(LabCommand){.kind=LAB_SET_STRUCTURAL_STUDY,.id=8,.structural_study=s}));revision=lab_project_revision(lab_project(e));bool done=false;for(long i=0;i<3000&&!done;i++){LabStructuralResult *r=NULL;fail_after=i;LabResult status=lab_structural_solve(lab_project(e),cad,8,NULL,&r);fail_after=-1;if(status.code){CHECK(!r);CHECK(status.code==LAB_OOM);faults++;}else done=true;lab_structural_result_destroy(r);CHECK(revision==lab_project_revision(lab_project(e)));good(lab_validate(lab_project(e)));}CHECK(done);}
+ LabCommand commands[]={ {.kind=LAB_SET_STRUCTURAL_STUDY,.id=8,.structural_study=*lab_structural_study(lab_project(e),8)}, {.kind=LAB_SET_STRUCTURAL_MATERIAL,.id=7,.structural_material=*lab_structural_material(lab_project(e),7)}, {.kind=LAB_SET_STRUCTURAL_BC,.id=10,.structural_bc=*lab_structural_bc(lab_project(e),10)}, {.kind=LAB_SET_STRUCTURAL_LOAD,.id=11,.structural_load=*lab_structural_load(lab_project(e),11)}};
+ for(unsigned k=0;k<4;k++){bool done=false;for(long i=0;i<500&&!done;i++){good(lab_begin(e));good(lab_apply(e,&(LabCommand){.kind=LAB_RENAME,.id=1,.name="Temporary"}));fail_after=i;LabResult status=lab_apply(e,commands+k);fail_after=-1;if(status.code){CHECK(status.code==LAB_OOM&&!lab_in_transaction(e));CHECK(!strcmp(lab_entity(lab_project(e),1)->name,"Load bracket"));faults++;}else{done=true;good(lab_rollback(e));}good(lab_validate(lab_project(e)));}CHECK(done);}
+ good(lab_save(e,"build/structural-fault.lab"));bool done=false;revision=lab_project_revision(lab_project(e));for(long i=0;i<1000&&!done;i++){fail_after=i;LabResult r=lab_load(e,"build/structural-fault.lab");fail_after=-1;if(r.code){CHECK(r.code==LAB_OOM&&revision==lab_project_revision(lab_project(e)));faults++;}else done=true;}CHECK(done);
+ lab_cad_cache_destroy(cad);lab_editor_destroy(e);
+}
+static void malformed(void){LabEditor *e=fixture();good(lab_save(e,"build/structural-fuzz.lab"));FILE *f=fopen("build/structural-fuzz.lab/manifest","rb");CHECK(f);char bytes[16000],copy[16000];size_t n=fread(bytes,1,sizeof bytes-1,f);fclose(f);bytes[n]=0;char *start=strstr(bytes,"STRUCTURAL_MATERIAL");CHECK(start);size_t offset=(size_t)(start-bytes);unsigned rng=9123,reject=0;for(unsigned i=0;i<256;i++){memcpy(copy,bytes,n);rng=rng*1664525+1013904223;size_t at=offset+rng%(n-offset);copy[at]^=(char)(1u<<(rng%8));f=fopen("build/structural-fuzz.lab/manifest","wb");CHECK(f&&fwrite(copy,1,n,f)==n&&!fclose(f));uint64_t revision=lab_project_revision(lab_project(e));LabResult r=lab_load(e,"build/structural-fuzz.lab");if(r.code){reject++;CHECK(revision==lab_project_revision(lab_project(e)));}else good(lab_validate(lab_project(e)));}CHECK(reject>100);printf("structural v6 mutations: %u / 256 rejected, survivors validated\n",reject);lab_editor_destroy(e);}
+static void failure(void){LabEditor *e=fixture();LabStructuralMaterial m=*lab_structural_material(lab_project(e),7);m.poisson=.5;CHECK(lab_apply(e,&(LabCommand){.kind=LAB_SET_STRUCTURAL_MATERIAL,.id=7,.structural_material=m}).code);LabStructuralStudy s=*lab_structural_study(lab_project(e),8);s.iterations=1;good(lab_apply(e,&(LabCommand){.kind=LAB_SET_STRUCTURAL_STUDY,.id=8,.structural_study=s}));LabCadCache *cad=lab_cad_cache_create();LabStructuralResult *r=NULL;CHECK(lab_structural_solve(lab_project(e),cad,8,NULL,&r).code==LAB_FEM_NONCONVERGENCE&&!r);s.iterations=20000;s.size=1e-9;s.minimum_size=1e-9;good(lab_apply(e,&(LabCommand){.kind=LAB_SET_STRUCTURAL_STUDY,.id=8,.structural_study=s}));CHECK(lab_structural_solve(lab_project(e),cad,8,NULL,&r).code&&!r);lab_cad_cache_destroy(cad);lab_editor_destroy(e);}
+
+static void result_files(void){LabEditor *e=fixture();LabCadCache *cad=lab_cad_cache_create();LabStructuralResult *r=NULL;good(lab_structural_solve(lab_project(e),cad,8,NULL,&r));char root[]="build/structural-fault-result-XXXXXX";CHECK(mkdtemp(root));char path[256],binary[300];snprintf(path,sizeof path,"%s/result",root);good(lab_structural_store(r,path));double mass=r->diagnostics.mass;bool done=false;
+ for(long i=0;i<1000&&!done;i++){LabStructuralResult *copy=NULL;fail_after=i;LabResult status=lab_structural_load_result(path,&copy);fail_after=-1;if(status.code){CHECK(!copy&&status.code==LAB_OOM);faults++;}else done=true;lab_structural_result_destroy(copy);CHECK(r->diagnostics.mass==mass);}CHECK(done);
+ snprintf(binary,sizeof binary,"%s/results.bin",path);FILE *f=fopen(binary,"rb");CHECK(f);CHECK(fseek(f,0,SEEK_END)==0);long length=ftell(f);CHECK(length>0&&length<1000000&&fseek(f,0,SEEK_SET)==0);unsigned char *bytes=malloc((size_t)length),*copy=malloc((size_t)length);CHECK(bytes&&copy&&fread(bytes,1,(size_t)length,f)==(size_t)length);fclose(f);unsigned rng=99;
+ for(unsigned i=0;i<128;i++){memcpy(copy,bytes,(size_t)length);rng=rng*1664525+1013904223;copy[rng%(unsigned)length]^=1u<<(rng%8);f=fopen(binary,"wb");CHECK(f&&fwrite(copy,1,(size_t)length,f)==(size_t)length&&!fclose(f));LabStructuralResult *loaded=NULL;CHECK(lab_structural_load_result(path,&loaded).code&&!loaded);}
+ free(bytes);free(copy);lab_structural_result_destroy(r);lab_cad_cache_destroy(cad);lab_editor_destroy(e);puts("FEM result allocation exhaustion and 128 binary/header/checksum mutations rejected");}
+static void workspace_failures(void){
+ LabEditor *e=fixture();LabCadCache *cad=lab_cad_cache_create();CHECK(cad);bool complete=false;
+ for(long i=0;i<500&&!complete;i++){
+  LabStructuralWorkspace *w=lab_structural_workspace_create();LabStructuralResult *first=NULL,*second=NULL;CHECK(w);
+  good(lab_structural_solve_reusing(w,lab_project(e),cad,8,NULL,NULL,LAB_COMPUTE_CPU,NULL,NULL,&first));double value=first->diagnostics.maximum_displacement;
+  fail_after=i;LabResult status=lab_structural_solve_reusing(w,lab_project(e),cad,8,NULL,NULL,LAB_COMPUTE_CPU,NULL,NULL,&second);fail_after=-1;
+  if(status.code){CHECK(status.code==LAB_OOM&&!second);faults++;good(lab_structural_solve_reusing(w,lab_project(e),cad,8,NULL,NULL,LAB_COMPUTE_CPU,NULL,NULL,&second));}
+  else{CHECK(second->solver.assembly_reused&&second->solver.reused);complete=true;}
+  CHECK(first->diagnostics.maximum_displacement==value&&fabs(second->diagnostics.maximum_displacement-value)<1e-12);
+  lab_structural_result_destroy(first);lab_structural_result_destroy(second);lab_structural_workspace_destroy(w);
+ }CHECK(complete);lab_cad_cache_destroy(cad);lab_editor_destroy(e);puts("PASS shared workspace allocation failure, immutable prior result and retry");
+}
+int main(void){workspace_failures();failure();allocations();malformed();result_files();printf("PASS structural fault injection: %u allocations, command rollback, mesher/CSR/CG/modal buffers, v6 loader, malformed input, invalid material/nonconvergence/size limits\n",faults);}

@@ -1,0 +1,86 @@
+{
+ "candidate": "channel lhs7",
+ "design_mm": {
+  "bf": 32.543868980558145,
+  "H": 55.755088600268074,
+  "tw": 5.938207669049872,
+  "tf": 3.6980006977284594
+ },
+ "bounded_campaign": {
+  "outcome": "TIMEOUT",
+  "gate": "buckling_lateral",
+  "seconds": 1819.38942029397,
+  "note": "campaign deadline"
+ },
+ "certified_alone_900s_per_study": {
+  "outcome": "TIMEOUT",
+  "gate": "buckling_lateral",
+  "seconds": 1178.9
+ },
+ "certified_alone_2700s_per_study": {
+  "outcome": "UNVERIFIED",
+  "reason": "BUCKLING_UNVERIFIED",
+  "seconds": 1235.7,
+  "explanation": "buckling_lateral: CLUSTER_TRUNCATED - the critical mode or cluster is not reliably identified or the band is unusable: UNVERIFIED, not a failure of the design"
+ },
+ "lateral_buckling_ladder": {
+  "seconds": 964.1,
+  "status": "CLUSTER_TRUNCATED",
+  "cluster": {
+   "members": 1,
+   "window": 0.09511244533457043,
+   "complete": false,
+   "splits": 0,
+   "merges": 0,
+   "subspace_minimum": 0.9999658040261588,
+   "critical_factor_rule": "minimum factor of the cluster, never an average",
+   "gate": "subspace capture of the finest tracked mode, 0.90"
+  },
+  "minimum_mac": 0.9999658040261586,
+  "levels": [
+   {
+    "mm": 10.0,
+    "dofs": 2028,
+    "factor": 69.94335978669118,
+    "mac_previous": 1,
+    "ambiguous": false,
+    "zone_energy": 0.7002633905405241,
+    "residual": 9.395440878461976e-09
+   },
+   {
+    "mm": 5.0,
+    "dofs": 7344,
+    "factor": 66.77934140883558,
+    "mac_previous": 0.9999808182674716,
+    "ambiguous": false,
+    "zone_energy": 0.7004434422132058,
+    "residual": 8.838594072322969e-09
+   },
+   {
+    "mm": 2.5,
+    "dofs": 27876,
+    "factor": 65.50806787192118,
+    "mac_previous": 0.9999970523398986,
+    "ambiguous": true,
+    "zone_energy": 0.7005280863726954,
+    "residual": 9.407621670597848e-09
+   },
+   {
+    "mm": 1.25,
+    "dofs": 109746,
+    "factor": 68.77893418063397,
+    "mac_previous": 0.9999658040261586,
+    "ambiguous": true,
+    "zone_energy": 0.7022741543889857,
+    "residual": 1.6706790924279928e-08
+   }
+  ],
+  "trend": "OSCILLATORY",
+  "confidence": "POOR",
+  "warnings": [
+   "Two successive refinement changes have not met tolerance",
+   "Conservation has not been measured",
+   "MODE_CORRELATION_UNCERTAIN: tracked physical mode is not reliably correlated across levels"
+  ]
+ }
+}

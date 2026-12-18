@@ -1,0 +1,21 @@
+resultant rep=0 case=0 force=1.06e-16 moment=1.16e-16 reaction=5.87e-11/3.3e-11
+resultant rep=0 case=1 force=3.74e-15 moment=6.47e-16 reaction=1.93e-07/4.81e-10
+resultant rep=0 case=2 force=1.42e-16 moment=3.54e-16 reaction=7.33e-09/2.57e-10
+resultant rep=0 case=3 force=3.32e-16 moment=5.55e-17 reaction=8.12e-11/3.38e-11
+resultant rep=1 case=0 force=0 moment=0 reaction=1.45e-13/2.48e-14
+resultant rep=1 case=1 force=0 moment=0 reaction=4.54e-12/8.83e-14
+resultant rep=1 case=2 force=0 moment=0 reaction=3.53e-14/2.76e-14
+resultant rep=1 case=3 force=0 moment=0 reaction=1.45e-13/2.48e-14
+resultant rep=2 case=0 force=9.5e-17 moment=6.09e-17 reaction=7.7e-10/1.39e-10
+resultant rep=2 case=1 force=5.42e-15 moment=2.47e-16 reaction=9.48e-08/1.82e-09
+resultant rep=2 case=2 force=0 moment=2.21e-16 reaction=1.99e-09/3.93e-11
+resultant rep=2 case=3 force=0 moment=6.36e-17 reaction=1.66e-09/3.36e-11
+Shell->T10 rigid translation/rotation error 2.48e-19 m
+local backend CUDA
+local nodes 11968 elements 7680 raw 233636 Pa interface errors 0.04473/0.04725 0.04473/0.04496
+local backend CUDA
+local nodes 11968 elements 7680 raw 512441 Pa interface errors 0.008193/0.01027 0.008193/0.008716
+Saint-Venant point/distributed: mean 100000/100000 Pa, displacement 1.98140714e-08/1.98140711e-08 m, raw peak 3354807.92/106680.406 Pa
+Interior pad rep 0 measure 4e-06 error 2e-15/1.3e-17
+Interior pad rep 2 measure 4e-06 error 2.66e-15/4.34e-19
+Phase 22 boundary/submodel: PASS

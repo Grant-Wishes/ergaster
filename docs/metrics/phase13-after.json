@@ -1,0 +1,413 @@
+{
+  "commit": "f506271d3e8ed1fb9cd32f208d240b7f9c80c496",
+  "production_files": 208,
+  "source_header_files": 192,
+  "translation_units": 128,
+  "public_headers": 45,
+  "physical_loc": 17608,
+  "loc_by_suffix": {
+    ".h": 1967,
+    ".c": 14890,
+    ".inc": 613,
+    ".cuh": 44,
+    ".cu": 57,
+    ".m": 37
+  },
+  "test_loc": 2763,
+  "approximate_functions": 1201,
+  "largest_files": [
+    {
+      "file": "src/agent/api.c",
+      "lines": 368,
+      "bytes": 58431
+    },
+    {
+      "file": "src/app/mechanics_editor.c",
+      "lines": 837,
+      "bytes": 42491
+    },
+    {
+      "file": "src/app/cad_editor.c",
+      "lines": 326,
+      "bytes": 40798
+    },
+    {
+      "file": "src/app/electrical_editor.c",
+      "lines": 748,
+      "bytes": 34956
+    },
+    {
+      "file": "src/mechanics/experiment.c",
+      "lines": 571,
+      "bytes": 33985
+    },
+    {
+      "file": "src/app/structural_editor.c",
+      "lines": 166,
+      "bytes": 33001
+    },
+    {
+      "file": "src/agent/record_catalog.inc",
+      "lines": 280,
+      "bytes": 32269
+    },
+    {
+      "file": "src/mechanics/instance.c",
+      "lines": 504,
+      "bytes": 26808
+    },
+    {
+      "file": "src/structural/solve.c",
+      "lines": 178,
+      "bytes": 25711
+    },
+    {
+      "file": "src/fluid/cfd.c",
+      "lines": 212,
+      "bytes": 24954
+    },
+    {
+      "file": "src/app/editor.c",
+      "lines": 290,
+      "bytes": 22832
+    },
+    {
+      "file": "src/mechanics/collision.c",
+      "lines": 547,
+      "bytes": 21739
+    },
+    {
+      "file": "src/electrical/circuit.c",
+      "lines": 238,
+      "bytes": 20933
+    },
+    {
+      "file": "src/app/fluid_editor.c",
+      "lines": 80,
+      "bytes": 19710
+    },
+    {
+      "file": "src/app/agent_editor.c",
+      "lines": 114,
+      "bytes": 18957
+    }
+  ],
+  "largest_functions": [
+    {
+      "file": "src/agent/api.c",
+      "name": "dispatch",
+      "line": 187,
+      "lines": 86,
+      "tokens": 4952,
+      "bytes": 18500,
+      "branches": 203
+    },
+    {
+      "file": "src/app/agent_editor.c",
+      "name": "lab_agent_ui",
+      "line": 34,
+      "lines": 58,
+      "tokens": 4005,
+      "bytes": 11674,
+      "branches": 106
+    },
+    {
+      "file": "src/app/cad_editor.c",
+      "name": "inspector",
+      "line": 110,
+      "lines": 86,
+      "tokens": 3625,
+      "bytes": 10469,
+      "branches": 114
+    },
+    {
+      "file": "src/structural/solve.c",
+      "name": "solve_impl",
+      "line": 103,
+      "lines": 67,
+      "tokens": 3480,
+      "bytes": 10078,
+      "branches": 104
+    },
+    {
+      "file": "src/mechanics/console.c",
+      "name": "lab_mechanics_console",
+      "line": 17,
+      "lines": 288,
+      "tokens": 3272,
+      "bytes": 12907,
+      "branches": 120
+    },
+    {
+      "file": "src/thermal/fem_solve.c",
+      "name": "lab_thermal_fem_solve_controlled",
+      "line": 13,
+      "lines": 53,
+      "tokens": 3237,
+      "bytes": 8613,
+      "branches": 92
+    },
+    {
+      "file": "src/app/thermal_editor.c",
+      "name": "lab_thermal_ui",
+      "line": 72,
+      "lines": 61,
+      "tokens": 3102,
+      "bytes": 9495,
+      "branches": 68
+    },
+    {
+      "file": "src/app/mechanics_editor.c",
+      "name": "mechanics_inspector",
+      "line": 238,
+      "lines": 270,
+      "tokens": 3098,
+      "bytes": 11184,
+      "branches": 59
+    },
+    {
+      "file": "src/app/structural_editor.c",
+      "name": "lab_structural_ui",
+      "line": 124,
+      "lines": 35,
+      "tokens": 3023,
+      "bytes": 8110,
+      "branches": 55
+    },
+    {
+      "file": "src/app/editor.c",
+      "name": "lab_app_frame",
+      "line": 196,
+      "lines": 95,
+      "tokens": 2986,
+      "bytes": 9439,
+      "branches": 95
+    },
+    {
+      "file": "src/mechanics/persistence.c",
+      "name": "lab_mechanics_read",
+      "line": 134,
+      "lines": 190,
+      "tokens": 2869,
+      "bytes": 8624,
+      "branches": 133
+    },
+    {
+      "file": "src/electrical/model.c",
+      "name": "lab_electrical_validate",
+      "line": 54,
+      "lines": 83,
+      "tokens": 2761,
+      "bytes": 8312,
+      "branches": 159
+    },
+    {
+      "file": "src/numerics/verification_run.c",
+      "name": "solve_level",
+      "line": 24,
+      "lines": 12,
+      "tokens": 2727,
+      "bytes": 8903,
+      "branches": 76
+    },
+    {
+      "file": "src/cad/console.c",
+      "name": "lab_cad_console",
+      "line": 13,
+      "lines": 67,
+      "tokens": 2668,
+      "bytes": 9038,
+      "branches": 99
+    },
+    {
+      "file": "src/ui/icons.c",
+      "name": "lab_icon",
+      "line": 13,
+      "lines": 40,
+      "tokens": 2656,
+      "bytes": 4264,
+      "branches": 48
+    },
+    {
+      "file": "src/mechanics/instance.c",
+      "name": "lab_simulation_create",
+      "line": 100,
+      "lines": 185,
+      "tokens": 2509,
+      "bytes": 8960,
+      "branches": 55
+    },
+    {
+      "file": "src/mechanics/experiment.c",
+      "name": "lab_experiment_load",
+      "line": 446,
+      "lines": 114,
+      "tokens": 2433,
+      "bytes": 7027,
+      "branches": 165
+    },
+    {
+      "file": "src/electrical/console.c",
+      "name": "lab_electrical_console",
+      "line": 10,
+      "lines": 58,
+      "tokens": 2298,
+      "bytes": 7537,
+      "branches": 80
+    },
+    {
+      "file": "src/fluid/persistence.c",
+      "name": "lab_fluid_read",
+      "line": 89,
+      "lines": 94,
+      "tokens": 2294,
+      "bytes": 6260,
+      "branches": 108
+    },
+    {
+      "file": "src/app/mechanics_editor.c",
+      "name": "lab_mechanics_render",
+      "line": 675,
+      "lines": 111,
+      "tokens": 2248,
+      "bytes": 6818,
+      "branches": 60
+    }
+  ],
+  "include_fan_in": [
+    [
+      "internal.h",
+      54
+    ],
+    [
+      "lab/platform.h",
+      41
+    ],
+    [
+      "text.h",
+      22
+    ],
+    [
+      "../app/app.h",
+      19
+    ],
+    [
+      "lab/structural.h",
+      15
+    ],
+    [
+      "lab/core.h",
+      13
+    ],
+    [
+      "lab/thermal.h",
+      10
+    ],
+    [
+      "lab/thermal_fem.h",
+      10
+    ],
+    [
+      "lab/sparse.h",
+      8
+    ],
+    [
+      "agent_internal.h",
+      8
+    ],
+    [
+      "lab/fluid.h",
+      7
+    ],
+    [
+      "lab/electrical.h",
+      7
+    ],
+    [
+      "lab/evaluate.h",
+      7
+    ],
+    [
+      "lab/verification.h",
+      7
+    ],
+    [
+      "lab/cfd.h",
+      7
+    ]
+  ],
+  "include_fan_out": [
+    [
+      "src/agent/record_catalog.inc",
+      10
+    ],
+    [
+      "src/agent/records.c",
+      9
+    ],
+    [
+      "src/platform/native.c",
+      9
+    ],
+    [
+      "include/lab/core.h",
+      7
+    ],
+    [
+      "src/agent/agent_internal.h",
+      7
+    ],
+    [
+      "src/numerics/verification_run.c",
+      7
+    ],
+    [
+      "src/agent/api.c",
+      6
+    ],
+    [
+      "src/numerics/evidence_storage.c",
+      6
+    ],
+    [
+      "src/structural/solve.c",
+      6
+    ],
+    [
+      "src/thermal/fem_solve.c",
+      6
+    ],
+    [
+      "src/app/agent_editor.c",
+      5
+    ],
+    [
+      "src/electrical/circuit.c",
+      5
+    ],
+    [
+      "src/fluid/cfd_internal.h",
+      5
+    ],
+    [
+      "src/structural/storage.c",
+      5
+    ],
+    [
+      "include/lab/simulation.h",
+      4
+    ]
+  ],
+  "binaries": {
+    "release": {
+      "bytes": 6812920,
+      "defined_symbols": 2057,
+      "global_text": 1078
+    },
+    "cuda": {
+      "bytes": 7404056,
+      "defined_symbols": 2166,
+      "global_text": 1090
+    }
+  }
+}

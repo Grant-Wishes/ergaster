@@ -1,0 +1,11 @@
+# the structural study list with nine studies (L8)
+wait 10
+theme light
+click "Study"
+click "Structural"
+wait 4
+shot d01-study-list
+scroll 100 400 -30
+wait 3
+shot d02-study-list-scrolled
+quit

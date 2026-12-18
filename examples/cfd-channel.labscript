@@ -1,0 +1,9 @@
+# Laminar heated channel; SI width 4m height1m depth1m, synthetic fluid.
+begin
+fluid.medium 0 1 1 0.1 1000 1 300 "Channel reference" "Synthetic validation fluid"
+fluid.study 0 1 0 1 64 16 4000 0 0 0 4 1 1 0.01 1e-9 300 0.1 0 0 0 "Heated cooling channel" 0 0 0 0 0 0.001 1 0.9 1e-12 1e-10 1 1e-6 2 1.4 287.05 101325 0.4
+fluid.bc 0 2 0 0 1 0 0.1 0 0 300 0 0 0
+fluid.bc 0 2 0 1 2 0 0 0 0 300 0 0 0
+fluid.bc 0 2 0 2 0 2 0 0 0 300 10 0 0
+commit
+save build/cfd-channel.lab

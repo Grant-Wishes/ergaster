@@ -1,0 +1,129 @@
+{
+  "archive_version": 1,
+  "phase": 14,
+  "project_format": 10,
+  "precision": "CPU FP64; compare with tolerances, not bit identity",
+  "scope": "Canonical bounded regimes. Tests define complete geometry and enforce these assertions; measured errors are not universal accuracy guarantees.",
+  "cases": [
+    {
+      "id": "J2-uniaxial-loading-unloading",
+      "test": "test_plasticity",
+      "reference": "sigma=E*(epsilon-epsilon_p); sigma_y=250 MPa+H*kappa; E=200 GPa. Associative J2 uniaxial reduction.",
+      "hardening_pa": [
+        0,
+        3000000000.0
+      ],
+      "permanent_strain": [
+        0.00875,
+        0.008620689655172414
+      ],
+      "plastic_strain_absolute_tolerance": 1e-14,
+      "valid_regime": "Small-strain proportional loading and elastic unloading"
+    },
+    {
+      "id": "J2-multiaxial-consistency",
+      "test": "test_plasticity",
+      "reference": "q=sqrt(3/2*s:s), delta_kappa=(q_trial-Y0-H*kappa_old)/(3*G+H). Simo and Taylor, doi:10.1016/0045-7825(85)90070-2.",
+      "observed_yield_relative_error": 3.97e-16,
+      "observed_tangent_finite_difference_over_E": 6.35e-11,
+      "valid_regime": "Small-strain isotropic hardening, arbitrary 3D stress"
+    },
+    {
+      "id": "total-Lagrangian-objectivity",
+      "test": "test_plasticity",
+      "reference": "F=R, E=(R^T*R-I)/2=0 for a rigid rotation; St Venant-Kirchhoff elastic formulation.",
+      "element_orders": [
+        1,
+        2
+      ],
+      "maximum_strain_tolerance": 2e-15,
+      "observed_strain": [
+        5.55e-17,
+        2.22e-16
+      ],
+      "valid_regime": "Finite rotation, elastic material only"
+    },
+    {
+      "id": "nonlinear-cantilever",
+      "test": "test_nonlinear",
+      "reference": "Independent RK4 shooting: theta\u2032\u2032=-lambda*cos(theta), theta(0)=0, theta\u2032(1)=0; lambda=P*L^2/(E*I)=0.9. Inextensible planar elastica.",
+      "reference_tip_m": 0.0414311623,
+      "observed_refined_tip_m": 0.0410427848,
+      "relative_error_limit": 0.08,
+      "required_behavior": "Two spatial meshes improve error; refined maximum load step .1 to .05 changes tip by less than 1e-6 relative; small-load linear agreement also checked.",
+      "valid_regime": "Finite rotation with modest elastic strain; 3D clamp/shear effects differ from beam reference"
+    },
+    {
+      "id": "perfect-plastic-displacement-control",
+      "test": "test_nonlinear",
+      "reference": "Uniaxial stress saturates at Y=250 MPa, section A=1e-4 m^2, reaction=Y*A.",
+      "expected_reaction_n": 25000,
+      "relative_tolerance": 1e-06,
+      "observed_T10_relative_error": 3.9968e-15,
+      "valid_regime": "Small strain, perfect J2, T4/T10"
+    },
+    {
+      "id": "contact-plane",
+      "test": "test_nonlinear",
+      "reference": "p=k*max(0,-gap), k=2e14 Pa/m, prescribed penetration=1e-5 m; reaction plus external and target forces balances.",
+      "expected_pressure_pa": 2000000000.0,
+      "relative_tolerance": 1e-09,
+      "required_behavior": "Three load increments agree; open, close, unload and separate; no tensile pressure; global force residual checked.",
+      "valid_regime": "Small-strain elastic source against a fixed frictionless plane"
+    },
+    {
+      "id": "temperature-dependent-expansion",
+      "test": "test_nonlinear",
+      "reference": "Thermal strain=integral(alpha(T),Tref,T); E decreases from 200 to 100 GPa. Superposed uniform thermal expansion and inverse-E uniaxial loaded displacement.",
+      "nodal_displacement_absolute_tolerance_m": 1e-10,
+      "observed_error_m": 8.67e-19,
+      "expected_displacement_ratio": 2,
+      "valid_regime": "Piecewise-linear material tables, small-strain elastic",
+      "pure_thermal_observed_error_m": 6.51e-19,
+      "required_behavior": "Thermal-only alpha(T) load also converges when scalar alpha is zero."
+    },
+    {
+      "id": "radiation-steady",
+      "test": "test_radiation",
+      "reference": "P=epsilon*sigma*A*(T^4-Ta^4)+h*A*(T-Ta); epsilon=.8,A=.1 m^2,Ta=300 K,T=600 K,h=0 or 20 W/(m^2 K). sigma=5.670374419e-8 SI.",
+      "expected_temperature_k": 600,
+      "absolute_tolerance_k": 1e-06,
+      "observed_errors_k": [
+        1.1475e-08,
+        7.96e-13
+      ],
+      "valid_regime": "Lumped surface to large ambient; no view factors"
+    },
+    {
+      "id": "radiation-transient",
+      "test": "test_radiation",
+      "reference": "C*dT/dt=-epsilon*sigma*A*(T^4-Ta^4); C=100 J/K,T0=800 K,Ta=300 K,epsilon=.8,A=.1 m^2; independent RK4 dt=.001 s to t=100 s.",
+      "reference_temperature_k": 417.985643,
+      "timesteps_s": [
+        0.2,
+        0.1,
+        0.05
+      ],
+      "observed_errors_k": [
+        0.292997451,
+        0.146618474,
+        0.073339322
+      ],
+      "required_behavior": "Each halving reduces error below .6 times previous; energy residual below 1e-4 J.",
+      "valid_regime": "Backward Euler lumped cooling"
+    },
+    {
+      "id": "plastic-dissipation-heat",
+      "test": "test_nonlinear",
+      "reference": "Explicit beta times committed dissipative work, integrated consistently onto matching thermal FEM mesh; hardening storage excluded.",
+      "expected_heat_j": 2.25,
+      "temperature_absolute_tolerance_k": 1e-07,
+      "energy_absolute_tolerance_j": 1e-07,
+      "observed_temperature_errors_k": [
+        5.6e-08,
+        5.99e-08
+      ],
+      "valid_regime": "One-way frozen-history heat pulse with explicit physical duration"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "test": "test_nonlinear_shell",
+    "returncode": 0,
+    "seconds": 0.16517201997339725
+  },
+  {
+    "test": "test_nonlinear_shell_failures",
+    "returncode": 0,
+    "seconds": 0.9203710639849305
+  },
+  {
+    "test": "test_nonlinear",
+    "returncode": 0,
+    "seconds": 110.30642757285386
+  },
+  {
+    "test": "test_plasticity",
+    "returncode": 0,
+    "seconds": 0.007754913996905088
+  },
+  {
+    "test": "test_general",
+    "returncode": 0,
+    "seconds": 0.003736288985237479
+  },
+  {
+    "test": "test_reduced_elements",
+    "returncode": 0,
+    "seconds": 0.001432287972420454
+  },
+  {
+    "test": "test_reduced_structural",
+    "returncode": 0,
+    "seconds": 3.6319709059316665
+  },
+  {
+    "test": "test_shell_verification",
+    "returncode": 0,
+    "seconds": 26.83006134815514
+  },
+  {
+    "test": "test_mode_tracking",
+    "returncode": 0,
+    "seconds": 25.47622378100641
+  },
+  {
+    "test": "test_t10",
+    "returncode": 0,
+    "seconds": 276.5051597589627
+  },
+  {
+    "test": "test_structural",
+    "returncode": 0,
+    "seconds": 13.254399807890877
+  },
+  {
+    "test": "test_boundary_submodel",
+    "returncode": 0,
+    "seconds": 9.724093646043912
+  },
+  {
+    "test": "test_submodel_closure",
+    "returncode": 0,
+    "seconds": 0.11483980808407068
+  },
+  {
+    "test": "test_submodel_transfer",
+    "returncode": 0,
+    "seconds": 0.5180318008642644
+  },
+  {
+    "test": "test_shell_offsets",
+    "returncode": 0,
+    "seconds": 1.372523905010894
+  },
+  {
+    "test": "test_formats",
+    "returncode": 0,
+    "seconds": 0.016034465981647372
+  },
+  {
+    "test": "bench_phase22",
+    "returncode": 0,
+    "seconds": 24.97561744810082
+  }
+]

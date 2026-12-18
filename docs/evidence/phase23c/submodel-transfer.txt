@@ -1,0 +1,5 @@
+PASS support sleeve stations follow physical boundary; cache invalidates when support geometry changes
+cut policy 0: released 0; interface force -0.0118041507 0.00493209626 -10.0448743 N; moment discrepancy 0.00994864252; half interface work 0.000620751005 J
+cut policy 1: released 72; interface force -0.0137150474 -0.0526170105 -10.4699388 N; moment discrepancy 0.00728005306; half interface work 0.00060322046 J
+cut policy 2: released 162; interface force -0.0169425381 -1.66939838e-07 -9.99999998 N; moment discrepancy 0.00662835402; half interface work 0.000599427983 J
+PASS bounded directional/mixed cuts, equilibrium, persistence, unsupported cut rejection

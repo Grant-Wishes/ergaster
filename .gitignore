@@ -1,0 +1,34 @@
+# Build products
+/build/
+/out/
+/bin/
+
+# Runtime/local state
+/.local/
+/state/
+/cache/
+/tmp/
+
+# Logs
+*.log
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Python tooling, if ever used for development utilities
+__pycache__/
+*.pyc
+.venv/
+
+# Large/local AI assets must stay outside this repository
+/models/
+
+# Secrets
+*.key
+*.token
+.env
+
+# Contained virtual-display XKB output
+/.x/

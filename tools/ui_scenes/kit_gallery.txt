@@ -1,0 +1,8 @@
+# the component gallery (LAB_UX_GALLERY=1)
+wait 8
+theme light
+shot k01-gallery-light
+theme dark
+wait 3
+shot k02-gallery-dark
+quit

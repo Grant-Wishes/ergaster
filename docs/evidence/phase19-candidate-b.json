@@ -1,0 +1,566 @@
+{
+ "design": {
+  "W": 51.8963,
+  "H": 59.7784,
+  "tw": 1.41402,
+  "tf": 1.6367
+ },
+ "units": "SI (m, Pa, kg); loads 1000 N tip resultant, L=0.25 m",
+ "before": {
+  "loading": "equal-share nodal force on the end plane (Phase 18)",
+  "levels": {
+   "F1": {
+    "mass_kg": 0.22253113031849991,
+    "disp_z_m": 0.00047793319555285515,
+    "disp_y_m": 0.0006073868412125859,
+    "disp_max_z_m": 0.00047793319555285515,
+    "disp_max_y_m": 0.0006073868412125859,
+    "raw_peak_vm_z_Pa": 40147553.61329194,
+    "raw_peak_vm_y_Pa": 46348193.492836766,
+    "vm_z_Pa": 40147553.61329194,
+    "vm_y_Pa": 46348193.492836766,
+    "dofs": 66,
+    "elements": 10,
+    "wall_seconds": 0.003
+   },
+   "F2": {
+    "mass_kg": 0.22253113031849875,
+    "disp_z_m": 0.0006152450140962674,
+    "disp_y_m": 0.0008228345496882554,
+    "disp_max_z_m": 0.0009600690230158973,
+    "disp_max_y_m": 0.0013672251990623219,
+    "raw_peak_vm_z_Pa": 102057953.63901496,
+    "raw_peak_vm_y_Pa": 122872558.4341178,
+    "vm_z_Pa": 38333739.13432836,
+    "vm_y_Pa": 44444738.83269101,
+    "dofs": 3744,
+    "elements": 600,
+    "wall_seconds": 0.069
+   },
+   "F3": {
+    "mass_kg": 0.22253113031850139,
+    "disp_z_m": 0.0006214630220270009,
+    "disp_y_m": 0.0008549616662044581,
+    "disp_max_z_m": 0.000959235998189486,
+    "disp_max_y_m": 0.0014489598628105661,
+    "raw_peak_vm_z_Pa": 136116459.6886307,
+    "raw_peak_vm_y_Pa": 177843615.2054217,
+    "vm_z_Pa": 37433819.315711506,
+    "vm_y_Pa": 43275144.14836543,
+    "dofs": 14076,
+    "elements": 2300,
+    "wall_seconds": 0.324
+   },
+   "F4": {
+    "mass_kg": 0.2225311303184919,
+    "disp_z_m": 0.0004726939487154226,
+    "disp_y_m": 0.0006113798105534043,
+    "disp_max_z_m": 0.0005128325405702988,
+    "disp_max_y_m": 0.0006815203046608505,
+    "raw_peak_vm_z_Pa": 42242839.7528546,
+    "raw_peak_vm_y_Pa": 48888768.947602965,
+    "vm_z_Pa": 37428666.44859406,
+    "vm_y_Pa": 43175681.83033124,
+    "dofs": 30240,
+    "elements": 6528,
+    "wall_seconds": 13.55
+   }
+  }
+ },
+ "after": {
+  "loading": "uniform traction on the shear-carrying walls",
+  "levels": {
+   "F1": {
+    "mass_kg": 0.22253113031849991,
+    "disp_z_m": 0.00047793319555285515,
+    "disp_y_m": 0.0006073868412125859,
+    "disp_max_z_m": 0.00047793319555285515,
+    "disp_max_y_m": 0.0006073868412125859,
+    "raw_peak_vm_z_Pa": 40147553.61329194,
+    "raw_peak_vm_y_Pa": 46348193.492836766,
+    "vm_z_Pa": 40147553.61329194,
+    "vm_y_Pa": 46348193.492836766,
+    "dofs": 66,
+    "elements": 10,
+    "wall_seconds": 0.003
+   },
+   "F2": {
+    "mass_kg": 0.22253113031849875,
+    "disp_z_m": 0.00046647113574439607,
+    "disp_y_m": 0.0006026198484627589,
+    "disp_max_z_m": 0.0004721213303357308,
+    "disp_max_y_m": 0.0006084217518945637,
+    "raw_peak_vm_z_Pa": 42363710.6627209,
+    "raw_peak_vm_y_Pa": 48318365.07809768,
+    "vm_z_Pa": 38333761.71942088,
+    "vm_y_Pa": 44444984.49067054,
+    "dofs": 3744,
+    "elements": 600,
+    "wall_seconds": 0.078
+   },
+   "F3": {
+    "mass_kg": 0.22253113031850139,
+    "disp_z_m": 0.0004684524251134859,
+    "disp_y_m": 0.0006056768287691533,
+    "disp_max_z_m": 0.0004742570516976733,
+    "disp_max_y_m": 0.0006116616544154761,
+    "raw_peak_vm_z_Pa": 49780832.65266841,
+    "raw_peak_vm_y_Pa": 56878451.600067325,
+    "vm_z_Pa": 37433824.344480745,
+    "vm_y_Pa": 43275128.527409524,
+    "dofs": 14076,
+    "elements": 2300,
+    "wall_seconds": 0.321
+   },
+   "F4": {
+    "mass_kg": 0.2225311303184919,
+    "disp_z_m": 0.00046063144256729783,
+    "disp_y_m": 0.0005956788236149059,
+    "disp_max_z_m": 0.00046688103930420626,
+    "disp_max_y_m": 0.0006019409157394366,
+    "raw_peak_vm_z_Pa": 42122862.2131899,
+    "raw_peak_vm_y_Pa": 48516502.80887579,
+    "vm_z_Pa": 37494444.7945702,
+    "vm_y_Pa": 43051196.562382475,
+    "dofs": 30240,
+    "elements": 6528,
+    "wall_seconds": 14.013
+   }
+  },
+  "comparison": {
+   "vertical": {
+    "equivalence_preconditions_satisfied": true,
+    "idealization_mismatches": 0,
+    "unexplained_differences": 0,
+    "quantities": {
+     "mass": {
+      "values": {
+       "beam": 0.22253113031849991,
+       "shell": 0.22253113031850139,
+       "solid": 0.2225311303184919
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": 6.610515596280321e-15,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_shell": {
+        "relative_difference": -4.265653460241236e-14,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_beam": {
+        "relative_difference": -3.604601900613232e-14,
+        "classification": "AGREEMENT"
+       }
+      }
+     },
+     "centroid_y": {
+      "values": {
+       "beam": 0,
+       "shell": -6.837224693179015e-19,
+       "solid": -8.813119902676645e-19
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": -1.1437617422311428e-17,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_shell": {
+        "relative_difference": -3.3053665027796496e-18,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_beam": {
+        "relative_difference": -1.474298392509108e-17,
+        "classification": "AGREEMENT"
+       }
+      }
+     },
+     "centroid_z": {
+      "values": {
+       "beam": 0,
+       "shell": 6.485954433712937e-19,
+       "solid": -6.679780344740469e-18
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": 1.0849996710706437e-17,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_shell": {
+        "relative_difference": -1.2259237095860314e-16,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_beam": {
+        "relative_difference": -1.1174237424789672e-16,
+        "classification": "AGREEMENT"
+       }
+      }
+     },
+     "second_moment_about_y": {
+      "values": {
+       "beam": 1.861209296081789e-07,
+       "shell": 1.8601081334951308e-07,
+       "solid": 1.8612092960817922e-07
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": -0.0005916382370195666,
+        "classification": "EXPECTED_MODEL_DIFFERENCE"
+       },
+       "solid_vs_shell": {
+        "relative_difference": 0.0005919884800419412,
+        "classification": "EXPECTED_MODEL_DIFFERENCE"
+       },
+       "solid_vs_beam": {
+        "relative_difference": 1.7066181427798132e-15,
+        "classification": "AGREEMENT"
+       }
+      }
+     },
+     "second_moment_about_z": {
+      "values": {
+       "beam": 1.399631142258557e-07,
+       "shell": 1.398805124941016e-07,
+       "solid": 1.3996311422585306e-07
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": -0.0005901678610896215,
+        "classification": "EXPECTED_MODEL_DIFFERENCE"
+       },
+       "solid_vs_shell": {
+        "relative_difference": 0.000590516364850692,
+        "classification": "EXPECTED_MODEL_DIFFERENCE"
+       },
+       "solid_vs_beam": {
+        "relative_difference": -1.8911968162542544e-14,
+        "classification": "AGREEMENT"
+       }
+      }
+     },
+     "applied_resultant": {
+      "values": {
+       "beam": -1000,
+       "shell": -1000,
+       "solid": -999.9999999999999
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": 0,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_shell": {
+        "relative_difference": 1.1368683772161603e-16,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_beam": {
+        "relative_difference": 1.1368683772161603e-16,
+        "classification": "AGREEMENT"
+       }
+      }
+     },
+     "support_reaction": {
+      "values": {
+       "beam": 1000,
+       "shell": 999.9999999996281,
+       "solid": 999.9999963604313
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": -3.71869646187406e-13,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_shell": {
+        "relative_difference": -3.6391968478724156e-09,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_beam": {
+        "relative_difference": -3.63956871751725e-09,
+        "classification": "AGREEMENT"
+       }
+      }
+     },
+     "end_section_displacement": {
+      "values": {
+       "beam": -0.00047793319555285515,
+       "shell": -0.0004684524251134859,
+       "solid": -0.00046063144256729783
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": 0.019837020168482395,
+        "classification": "EXPECTED_MODEL_DIFFERENCE"
+       },
+       "solid_vs_shell": {
+        "relative_difference": 0.016695361421799455,
+        "classification": "DISCRETIZATION_DIFFERENCE"
+       },
+       "solid_vs_beam": {
+        "relative_difference": 0.03620119536903751,
+        "classification": "DISCRETIZATION_DIFFERENCE"
+       }
+      }
+     },
+     "strain_energy": {
+      "values": {
+       "beam": 0.23896659777642737,
+       "shell": 0.23415894526953507,
+       "solid": 0.2302378974020455
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": -0.02011851259392432,
+        "classification": "EXPECTED_MODEL_DIFFERENCE"
+       },
+       "solid_vs_shell": {
+        "relative_difference": -0.01674524055861344,
+        "classification": "DISCRETIZATION_DIFFERENCE"
+       },
+       "solid_vs_beam": {
+        "relative_difference": -0.036526863819471005,
+        "classification": "DISCRETIZATION_DIFFERENCE"
+       }
+      }
+     },
+     "free_field_axial_stress": {
+      "values": {
+       "beam": 36132798.25196286,
+       "shell": 37433824.344480745
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": 0.03600679038046012,
+        "classification": "EXPECTED_MODEL_DIFFERENCE"
+       },
+       "solid_vs_shell": {
+        "relative_difference": 0.0016194030706454536,
+        "classification": "NOT_APPLICABLE"
+       },
+       "solid_vs_beam": {
+        "relative_difference": 0.037684502958011776,
+        "classification": "NOT_APPLICABLE"
+       }
+      }
+     }
+    }
+   },
+   "lateral": {
+    "equivalence_preconditions_satisfied": true,
+    "idealization_mismatches": 0,
+    "unexplained_differences": 0,
+    "quantities": {
+     "mass": {
+      "values": {
+       "beam": 0.22253113031849991,
+       "shell": 0.22253113031850139,
+       "solid": 0.2225311303184919
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": 6.610515596280321e-15,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_shell": {
+        "relative_difference": -4.265653460241236e-14,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_beam": {
+        "relative_difference": -3.604601900613232e-14,
+        "classification": "AGREEMENT"
+       }
+      }
+     },
+     "centroid_y": {
+      "values": {
+       "beam": 0,
+       "shell": -6.837224693179015e-19,
+       "solid": -8.813119902676645e-19
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": -1.1437617422311428e-17,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_shell": {
+        "relative_difference": -3.3053665027796496e-18,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_beam": {
+        "relative_difference": -1.474298392509108e-17,
+        "classification": "AGREEMENT"
+       }
+      }
+     },
+     "centroid_z": {
+      "values": {
+       "beam": 0,
+       "shell": 6.485954433712937e-19,
+       "solid": -6.679780344740469e-18
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": 1.0849996710706437e-17,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_shell": {
+        "relative_difference": -1.2259237095860314e-16,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_beam": {
+        "relative_difference": -1.1174237424789672e-16,
+        "classification": "AGREEMENT"
+       }
+      }
+     },
+     "second_moment_about_y": {
+      "values": {
+       "beam": 1.861209296081789e-07,
+       "shell": 1.8601081334951308e-07,
+       "solid": 1.8612092960817922e-07
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": -0.0005916382370195666,
+        "classification": "EXPECTED_MODEL_DIFFERENCE"
+       },
+       "solid_vs_shell": {
+        "relative_difference": 0.0005919884800419412,
+        "classification": "EXPECTED_MODEL_DIFFERENCE"
+       },
+       "solid_vs_beam": {
+        "relative_difference": 1.7066181427798132e-15,
+        "classification": "AGREEMENT"
+       }
+      }
+     },
+     "second_moment_about_z": {
+      "values": {
+       "beam": 1.399631142258557e-07,
+       "shell": 1.398805124941016e-07,
+       "solid": 1.3996311422585306e-07
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": -0.0005901678610896215,
+        "classification": "EXPECTED_MODEL_DIFFERENCE"
+       },
+       "solid_vs_shell": {
+        "relative_difference": 0.000590516364850692,
+        "classification": "EXPECTED_MODEL_DIFFERENCE"
+       },
+       "solid_vs_beam": {
+        "relative_difference": -1.8911968162542544e-14,
+        "classification": "AGREEMENT"
+       }
+      }
+     },
+     "applied_resultant": {
+      "values": {
+       "beam": -1000,
+       "shell": -1000.0000000000001,
+       "solid": -999.9999999999999
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": -1.1368683772161603e-16,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_shell": {
+        "relative_difference": 2.27373675443232e-16,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_beam": {
+        "relative_difference": 1.1368683772161603e-16,
+        "classification": "AGREEMENT"
+       }
+      }
+     },
+     "support_reaction": {
+      "values": {
+       "beam": 1000,
+       "shell": 1000.0000000007201,
+       "solid": 999.9999968925185
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": 7.200924301287159e-13,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_shell": {
+        "relative_difference": -3.108201553911876e-09,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_beam": {
+        "relative_difference": -3.107481461483985e-09,
+        "classification": "AGREEMENT"
+       }
+      }
+     },
+     "end_section_displacement": {
+      "values": {
+       "beam": -0.0006073868412125859,
+       "shell": -0.0006056768287691533,
+       "solid": -0.0005956788236149059
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": 0.002815359713784282,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_shell": {
+        "relative_difference": 0.016507161376084423,
+        "classification": "DISCRETIZATION_DIFFERENCE"
+       },
+       "solid_vs_beam": {
+        "relative_difference": 0.01927604749274154,
+        "classification": "DISCRETIZATION_DIFFERENCE"
+       }
+      }
+     },
+     "strain_energy": {
+      "values": {
+       "beam": 0.3036934206062923,
+       "shell": 0.30275285867813373,
+       "solid": 0.29769972368864844
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": -0.003097077066341518,
+        "classification": "AGREEMENT"
+       },
+       "solid_vs_shell": {
+        "relative_difference": -0.01669062684180114,
+        "classification": "DISCRETIZATION_DIFFERENCE"
+       },
+       "solid_vs_beam": {
+        "relative_difference": -0.01973601175052805,
+        "classification": "DISCRETIZATION_DIFFERENCE"
+       }
+      }
+     },
+     "free_field_axial_stress": {
+      "values": {
+       "beam": 41713374.14355314,
+       "shell": 43275128.527409524
+      },
+      "pairs": {
+       "shell_vs_beam": {
+        "relative_difference": 0.03744013559012841,
+        "classification": "EXPECTED_MODEL_DIFFERENCE"
+       },
+       "solid_vs_shell": {
+        "relative_difference": -0.005174611206185455,
+        "classification": "NOT_APPLICABLE"
+       },
+       "solid_vs_beam": {
+        "relative_difference": 0.03207178623875717,
+        "classification": "NOT_APPLICABLE"
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "source": "tools/autodesign/fidelity_report.py; shell sizes F2 10 mm, F3 5 mm; T10 15 mm; CPU"
+}

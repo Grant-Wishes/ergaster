@@ -1,0 +1,971 @@
+{
+  "model": "phase22-10mm-remote-pad-and-sleeve-v1",
+  "elapsed_seconds": 942.3937613929156,
+  "certification": "GLOBAL_UNVERIFIED_LOCAL_UNVERIFIED",
+  "cases": [
+    {
+      "case": "static",
+      "maximum_displacement_mm": 1.0234885363669513,
+      "shell_centroid_peak_MPa": 110.14542852586938,
+      "nominal_support_MPa": 87.47531244783879,
+      "buckling_factor": 14.947004697754522,
+      "buckling_status": "SUPPORT_ZONE_MODE",
+      "buckling_verified": false,
+      "buckling_confidence": "POOR",
+      "local": [
+        {
+          "zone": "load",
+          "span_mm": 30.0,
+          "finest_available_h_mm": 6.0,
+          "completed_levels": 3,
+          "mean_MPa": 6.192553001474999,
+          "region_max_MPa": 12.656064009893205,
+          "global_raw_MPa": 227.81361281471766,
+          "force_error": 5.157834528515369e-07,
+          "moment_error": 1.205485809858052e-06,
+          "local_force": [
+            0.00023603505303526617,
+            -0.00043713580506617167,
+            999.999788692681
+          ],
+          "global_force": [
+            8.749195643531493e-07,
+            1.1468843402751006e-08,
+            1000.0000000679024
+          ],
+          "local_moment": [
+            1.5056017309875158e-05,
+            -30.000030387206262,
+            -1.2551071595116522e-05
+          ],
+          "global_moment": [
+            3.826534214490529e-09,
+            -29.999999994796564,
+            3.1874082817573424e-09
+          ],
+          "status": "JUNCTION_MAPPING_UNVERIFIED",
+          "mesh_evidence": true,
+          "incomplete_reason": null,
+          "cut_quality": {
+            "junction_nodes": 196,
+            "maximum_competing_wall_displacement_m": 2.3873059894167545e-07,
+            "zone_node_fraction": [
+              1,
+              0
+            ],
+            "discrete_section_actions": [
+              true,
+              false
+            ],
+            "centroid_section_estimate": [
+              {
+                "force_N": [
+                  8.748782747147743e-07,
+                  1.1449375357519553e-08,
+                  1000.004511899722
+                ],
+                "moment_Nm": [
+                  3.82745568572318e-09,
+                  -28.705282075721403,
+                  3.1718378479261844e-09
+                ]
+              },
+              {
+                "force_N": [
+                  0,
+                  0,
+                  0
+                ],
+                "moment_Nm": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          "seconds": 41.38138683489524
+        },
+        {
+          "zone": "load",
+          "span_mm": 60.0,
+          "finest_available_h_mm": 8.0,
+          "completed_levels": 2,
+          "mean_MPa": 6.170636426475603,
+          "region_max_MPa": 13.19317644664,
+          "global_raw_MPa": 80.67106317901958,
+          "force_error": 7.199219029131914e-07,
+          "moment_error": 5.621573445994005e-07,
+          "local_force": [
+            -0.0004557850199820024,
+            0.0014265507207049666,
+            1000.0001566009419
+          ],
+          "global_force": [
+            1.2407552176796344e-06,
+            -9.856328882056065e-08,
+            999.9999996299911
+          ],
+          "local_moment": [
+            -1.250721803685434e-05,
+            -59.999983834996016,
+            2.6835090972933406e-05
+          ],
+          "global_moment": [
+            5.236402728092671e-09,
+            -60.00000000030976,
+            6.071539937479997e-09
+          ],
+          "status": "JUNCTION_MAPPING_UNVERIFIED",
+          "mesh_evidence": null,
+          "incomplete_reason": "tools.call: PCG cancelled between iterations",
+          "cut_quality": {
+            "junction_nodes": 68,
+            "maximum_competing_wall_displacement_m": 2.4632866902410126e-07,
+            "zone_node_fraction": [
+              1,
+              0
+            ],
+            "discrete_section_actions": [
+              true,
+              false
+            ],
+            "centroid_section_estimate": [
+              {
+                "force_N": [
+                  1.2407555658455749e-06,
+                  -9.864765194295133e-08,
+                  1000.0043405899995
+                ],
+                "moment_Nm": [
+                  5.244722045549821e-09,
+                  -58.65898115176624,
+                  6.173641375895045e-09
+                ]
+              },
+              {
+                "force_N": [
+                  0,
+                  0,
+                  0
+                ],
+                "moment_Nm": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          "seconds": 12.429651518119499
+        },
+        {
+          "zone": "load",
+          "span_mm": 100.0,
+          "finest_available_h_mm": 8.0,
+          "completed_levels": 2,
+          "mean_MPa": 6.259594094908079,
+          "region_max_MPa": 13.354731638197649,
+          "global_raw_MPa": 98.80277539753627,
+          "force_error": 5.870764005005963e-07,
+          "moment_error": 1.4341042323941472e-07,
+          "local_force": [
+            -0.00013810623434284963,
+            -0.0020406308717415556,
+            999.9999102242178
+          ],
+          "global_force": [
+            2.472591660307444e-07,
+            -1.0689570973179685e-07,
+            1000.0000004594715
+          ],
+          "local_moment": [
+            -8.063047166280424e-06,
+            -100.00000712572638,
+            -9.488337580638995e-06
+          ],
+          "global_moment": [
+            -4.73957237345779e-09,
+            -100.00000000437639,
+            -6.851879064129207e-10
+          ],
+          "status": "JUNCTION_MAPPING_UNVERIFIED",
+          "mesh_evidence": null,
+          "incomplete_reason": "tools.call: FEM sparse memory limit (24M scalar nonzeros)",
+          "cut_quality": {
+            "junction_nodes": 68,
+            "maximum_competing_wall_displacement_m": 2.78259675581977e-07,
+            "zone_node_fraction": [
+              0,
+              0
+            ],
+            "discrete_section_actions": [
+              true,
+              false
+            ],
+            "centroid_section_estimate": [
+              {
+                "force_N": [
+                  2.4726205083425157e-07,
+                  -1.0684460704374343e-07,
+                  1000.0043344534351
+                ],
+                "moment_Nm": [
+                  -4.745996901034388e-09,
+                  -98.59700688060066,
+                  -5.424374283080624e-10
+                ]
+              },
+              {
+                "force_N": [
+                  0,
+                  0,
+                  0
+                ],
+                "moment_Nm": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          "seconds": 29.730217171134427
+        },
+        {
+          "zone": "support",
+          "span_mm": 30.0,
+          "finest_available_h_mm": 6.0,
+          "completed_levels": 3,
+          "mean_MPa": 45.09774210871915,
+          "region_max_MPa": 79.42363342888555,
+          "global_raw_MPa": 444.91591161416926,
+          "force_error": 0.05473518055980476,
+          "moment_error": 0.15480334097116236,
+          "local_force": [
+            1.798983359877857,
+            -0.464325822633441,
+            -580.1437229096978
+          ],
+          "global_force": [
+            4.241954059125419e-07,
+            6.639732766308692e-07,
+            -1000.0000001969057
+          ],
+          "local_moment": [
+            0.04199637042073402,
+            185.94329102199737,
+            -0.0030476333252717073
+          ],
+          "global_moment": [
+            -1.5455587157320316e-08,
+            220.0000000068355,
+            -1.921351300282481e-09
+          ],
+          "status": "TRANSFER_EQUILIBRIUM_FAILED",
+          "mesh_evidence": false,
+          "incomplete_reason": null,
+          "cut_quality": {
+            "junction_nodes": 196,
+            "maximum_competing_wall_displacement_m": 4.218051465441961e-07,
+            "zone_node_fraction": [
+              0,
+              1
+            ],
+            "discrete_section_actions": [
+              false,
+              true
+            ],
+            "centroid_section_estimate": [
+              {
+                "force_N": [
+                  0,
+                  0,
+                  0
+                ],
+                "moment_Nm": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "force_N": [
+                  4.2419657120262855e-07,
+                  6.641197098644636e-07,
+                  -1000.0046258000905
+                ],
+                "moment_Nm": [
+                  -1.5451313589709414e-08,
+                  220.91393730995011,
+                  -1.0829981356152985e-09
+                ]
+              }
+            ]
+          },
+          "seconds": 20.013683400815353
+        },
+        {
+          "zone": "support",
+          "span_mm": 60.0,
+          "finest_available_h_mm": 8.0,
+          "completed_levels": 2,
+          "mean_MPa": 50.227830839387835,
+          "region_max_MPa": 87.21722487597192,
+          "global_raw_MPa": 142.22537006472342,
+          "force_error": 0.028231289066423578,
+          "moment_error": 0.024307094211304045,
+          "local_force": [
+            2.179117362284501,
+            -0.14723841514660307,
+            -812.9662168002612
+          ],
+          "global_force": [
+            -2.1213939760400535e-07,
+            -4.4104900833764893e-07,
+            -999.9999997287252
+          ],
+          "local_moment": [
+            0.018669393010310426,
+            185.38169563901275,
+            0.007324484143668236
+          ],
+          "global_moment": [
+            -4.8116405165776754e-09,
+            189.99999999572748,
+            -7.289058023829398e-09
+          ],
+          "status": "JUNCTION_MAPPING_UNVERIFIED",
+          "mesh_evidence": null,
+          "incomplete_reason": "tools.call: PCG cancelled between iterations",
+          "cut_quality": {
+            "junction_nodes": 68,
+            "maximum_competing_wall_displacement_m": 3.823699527107342e-07,
+            "zone_node_fraction": [
+              0,
+              1
+            ],
+            "discrete_section_actions": [
+              false,
+              true
+            ],
+            "centroid_section_estimate": [
+              {
+                "force_N": [
+                  0,
+                  0,
+                  0
+                ],
+                "moment_Nm": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "force_N": [
+                  -2.121393549714412e-07,
+                  -4.410819878526012e-07,
+                  -1000.0043325813095
+                ],
+                "moment_Nm": [
+                  -4.8218057047133556e-09,
+                  190.95367473895766,
+                  -7.809663582492021e-09
+                ]
+              }
+            ]
+          },
+          "seconds": 7.636301034828648
+        },
+        {
+          "zone": "support",
+          "span_mm": 100.0,
+          "finest_available_h_mm": 8.0,
+          "completed_levels": 2,
+          "mean_MPa": 51.135811091938194,
+          "region_max_MPa": 88.4424883906489,
+          "global_raw_MPa": 120.52864269959328,
+          "force_error": 0.023402166047607136,
+          "moment_error": 0.005344137050092087,
+          "local_force": [
+            1.250141436848054,
+            -0.06451395477165534,
+            -877.5975916192432
+          ],
+          "global_force": [
+            4.912247817401294e-07,
+            -3.9717271488153016e-07,
+            -999.9999998050992
+          ],
+          "local_moment": [
+            0.00790491145340666,
+            150.80156490105568,
+            0.0051723093546856835
+          ],
+          "global_moment": [
+            8.89627121969383e-10,
+            150.00000000786912,
+            8.51588755068633e-09
+          ],
+          "status": "JUNCTION_MAPPING_UNVERIFIED",
+          "mesh_evidence": null,
+          "incomplete_reason": "tools.call: FEM sparse memory limit (24M scalar nonzeros)",
+          "cut_quality": {
+            "junction_nodes": 68,
+            "maximum_competing_wall_displacement_m": 3.322489865419584e-07,
+            "zone_node_fraction": [
+              0,
+              0
+            ],
+            "discrete_section_actions": [
+              false,
+              true
+            ],
+            "centroid_section_estimate": [
+              {
+                "force_N": [
+                  0,
+                  0,
+                  0
+                ],
+                "moment_Nm": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "force_N": [
+                  4.912245685773087e-07,
+                  -3.9716527676370017e-07,
+                  -1000.0043337062657
+                ],
+                "moment_Nm": [
+                  9.023605473945651e-10,
+                  151.0156688004405,
+                  7.988421035776128e-09
+                ]
+              }
+            ]
+          },
+          "seconds": 24.436550732236356
+        }
+      ],
+      "common_mesh_cut_comparison": {
+        "load": {
+          "requested_h_m": 0.008,
+          "means_Pa": [
+            6180050.590418011,
+            6170636.426475603,
+            6259594.094908078
+          ],
+          "spread_over_far_cut": 0.014211411648055337,
+          "selection_measure_m3": [
+            2.060799999999973e-06,
+            2.060799999999973e-06,
+            2.1136410256410346e-06
+          ],
+          "limitation": "same requested h; actual axial mesh and centroid-selected region measure change with span"
+        },
+        "support": {
+          "requested_h_m": 0.008,
+          "means_Pa": [
+            47682328.12937985,
+            50227830.839387834,
+            51135811.0919382
+          ],
+          "spread_over_far_cut": 0.06753550767678743,
+          "selection_measure_m3": [
+            2.060799999999954e-06,
+            2.060799999999954e-06,
+            2.113641025641027e-06
+          ],
+          "limitation": "same requested h; actual axial mesh and centroid-selected region measure change with span"
+        }
+      }
+    },
+    {
+      "case": "lateral",
+      "maximum_displacement_mm": 3.142508277738321,
+      "shell_centroid_peak_MPa": 181.7098832386522,
+      "nominal_support_MPa": 132.89390905547972,
+      "buckling_factor": 3.0014247085260206,
+      "buckling_status": "TRACKED",
+      "buckling_verified": false,
+      "buckling_confidence": "FAIR",
+      "local": [
+        {
+          "zone": "load",
+          "span_mm": 30.0,
+          "finest_available_h_mm": 6.0,
+          "completed_levels": 3,
+          "mean_MPa": 14.720322551353588,
+          "region_max_MPa": 38.6899370115399,
+          "global_raw_MPa": 707.2137410443033,
+          "force_error": 2.7927285888353205e-06,
+          "moment_error": 8.194187843441439e-06,
+          "local_force": [
+            0.002229620133528787,
+            1000.0004356894892,
+            -0.0018361649844864658
+          ],
+          "global_force": [
+            2.8892120429446777e-07,
+            1000.000000191197,
+            7.143005973375693e-07
+          ],
+          "local_moment": [
+            -0.11319435773408952,
+            0.00015818037175594976,
+            29.99992720769444
+          ],
+          "global_moment": [
+            -0.11302083724834999,
+            -3.863931313796698e-09,
+            30.000000005285674
+          ],
+          "status": "JUNCTION_MAPPING_UNVERIFIED",
+          "mesh_evidence": true,
+          "incomplete_reason": null,
+          "cut_quality": {
+            "junction_nodes": 196,
+            "maximum_competing_wall_displacement_m": 7.471876520079263e-07,
+            "zone_node_fraction": [
+              1,
+              0
+            ],
+            "discrete_section_actions": [
+              true,
+              false
+            ],
+            "centroid_section_estimate": [
+              {
+                "force_N": [
+                  2.888736219119892e-07,
+                  1000.0132224567428,
+                  7.144574851736252e-07
+                ],
+                "moment_Nm": [
+                  -0.11302233163408071,
+                  -2.969564816268644e-09,
+                  28.67730666089749
+                ]
+              },
+              {
+                "force_N": [
+                  0,
+                  0,
+                  0
+                ],
+                "moment_Nm": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          "seconds": 44.013471107929945
+        },
+        {
+          "zone": "load",
+          "span_mm": 60.0,
+          "finest_available_h_mm": 8.0,
+          "completed_levels": 2,
+          "mean_MPa": 14.478811351966657,
+          "region_max_MPa": 32.96028627062652,
+          "global_raw_MPa": 222.72822291046742,
+          "force_error": 3.263267174353586e-07,
+          "moment_error": 2.770012792597442e-06,
+          "local_force": [
+            1.4118226598469619e-05,
+            1000.000111895069,
+            0.0006737968535297512
+          ],
+          "global_force": [
+            9.37489822661064e-07,
+            1000.0000002457075,
+            3.5348768534504416e-07
+          ],
+          "local_moment": [
+            -0.10942357549960369,
+            0.0001583895224073345,
+            59.99998694057497
+          ],
+          "global_moment": [
+            -0.1093750097626876,
+            -1.9973455889221725e-08,
+            60.00000000149939
+          ],
+          "status": "JUNCTION_MAPPING_UNVERIFIED",
+          "mesh_evidence": null,
+          "incomplete_reason": "tools.call: PCG cancelled between iterations",
+          "cut_quality": {
+            "junction_nodes": 68,
+            "maximum_competing_wall_displacement_m": 7.220639018861786e-07,
+            "zone_node_fraction": [
+              1,
+              0
+            ],
+            "discrete_section_actions": [
+              true,
+              false
+            ],
+            "centroid_section_estimate": [
+              {
+                "force_N": [
+                  9.374389691174656e-07,
+                  1000.012579935701,
+                  3.5336822890030817e-07
+                ],
+                "moment_Nm": [
+                  -0.10937638567167818,
+                  -1.950095818159525e-08,
+                  58.62595474631405
+                ]
+              },
+              {
+                "force_N": [
+                  0,
+                  0,
+                  0
+                ],
+                "moment_Nm": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          "seconds": 12.92404993972741
+        },
+        {
+          "zone": "load",
+          "span_mm": 100.0,
+          "finest_available_h_mm": 8.0,
+          "completed_levels": 2,
+          "mean_MPa": 14.542519279400876,
+          "region_max_MPa": 32.94150471929418,
+          "global_raw_MPa": 236.58754907571551,
+          "force_error": 7.971017685508526e-07,
+          "moment_error": 8.642035736086185e-07,
+          "local_force": [
+            0.002775597792876283,
+            999.9999710648015,
+            -0.0001677584751651473
+          ],
+          "global_force": [
+            1.2093714332195304e-06,
+            999.999999807922,
+            -3.8099039301187076e-07
+          ],
+          "local_moment": [
+            -0.10928905749118317,
+            8.13200365534783e-06,
+            100.00000400752887
+          ],
+          "global_moment": [
+            -0.10937499978550819,
+            -1.539023308794185e-08,
+            100.00000000389048
+          ],
+          "status": "JUNCTION_MAPPING_UNVERIFIED",
+          "mesh_evidence": null,
+          "incomplete_reason": "tools.call: FEM sparse memory limit (24M scalar nonzeros)",
+          "cut_quality": {
+            "junction_nodes": 68,
+            "maximum_competing_wall_displacement_m": 7.396971012469513e-07,
+            "zone_node_fraction": [
+              0,
+              0
+            ],
+            "discrete_section_actions": [
+              true,
+              false
+            ],
+            "centroid_section_estimate": [
+              {
+                "force_N": [
+                  1.2093964301129745e-06,
+                  1000.0124751796886,
+                  -3.810012643157279e-07
+                ],
+                "moment_Nm": [
+                  -0.10937636428545361,
+                  -1.5840219802498723e-08,
+                  98.5431008747638
+                ]
+              },
+              {
+                "force_N": [
+                  0,
+                  0,
+                  0
+                ],
+                "moment_Nm": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          "seconds": 32.49537331494503
+        },
+        {
+          "zone": "support",
+          "span_mm": 30.0,
+          "finest_available_h_mm": 6.0,
+          "completed_levels": 3,
+          "mean_MPa": 82.67869647303604,
+          "region_max_MPa": 128.05948121682454,
+          "global_raw_MPa": 796.0723995131025,
+          "force_error": 0.07392592252174958,
+          "moment_error": 0.14760973338737288,
+          "local_force": [
+            5.814112717136989,
+            -432.96198197835645,
+            0.4741499756992056
+          ],
+          "global_force": [
+            -9.908256970447837e-07,
+            -999.9999998906243,
+            9.22156111471395e-08
+          ],
+          "local_moment": [
+            0.015154762820012616,
+            0.02415929734955541,
+            -187.52601082955542
+          ],
+          "global_moment": [
+            0.1130208326820617,
+            8.988843447355066e-09,
+            -220.00000000632426
+          ],
+          "status": "TRANSFER_EQUILIBRIUM_FAILED",
+          "mesh_evidence": false,
+          "incomplete_reason": null,
+          "cut_quality": {
+            "junction_nodes": 196,
+            "maximum_competing_wall_displacement_m": 7.804134958042595e-07,
+            "zone_node_fraction": [
+              0,
+              1
+            ],
+            "discrete_section_actions": [
+              false,
+              true
+            ],
+            "centroid_section_estimate": [
+              {
+                "force_N": [
+                  0,
+                  0,
+                  0
+                ],
+                "moment_Nm": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "force_N": [
+                  -9.908254696711083e-07,
+                  -1000.0117626098913,
+                  9.226641850546002e-08
+                ],
+                "moment_Nm": [
+                  0.11302216210910071,
+                  8.856368083343114e-09,
+                  -220.79393500642433
+                ]
+              }
+            ]
+          },
+          "seconds": 20.68998190225102
+        },
+        {
+          "zone": "support",
+          "span_mm": 60.0,
+          "finest_available_h_mm": 8.0,
+          "completed_levels": 2,
+          "mean_MPa": 92.76849507522938,
+          "region_max_MPa": 140.65062251051182,
+          "global_raw_MPa": 284.2998217675101,
+          "force_error": 0.03055424987856798,
+          "moment_error": 0.0231560616776198,
+          "local_force": [
+            3.0790521737537873,
+            -797.586102027965,
+            0.12792553460667477
+          ],
+          "global_force": [
+            -1.1956491903220012e-06,
+            -1000.000000056858,
+            1.6692274584784172e-07
+          ],
+          "local_moment": [
+            0.04008703158015725,
+            -0.0018157743075141453,
+            -185.60089356307037
+          ],
+          "global_moment": [
+            0.10937500023564656,
+            -3.990301422618359e-09,
+            -190.00000001137505
+          ],
+          "status": "JUNCTION_MAPPING_UNVERIFIED",
+          "mesh_evidence": null,
+          "incomplete_reason": "tools.call: PCG cancelled between iterations",
+          "cut_quality": {
+            "junction_nodes": 68,
+            "maximum_competing_wall_displacement_m": 8.361255998588745e-07,
+            "zone_node_fraction": [
+              0,
+              1
+            ],
+            "discrete_section_actions": [
+              false,
+              true
+            ],
+            "centroid_section_estimate": [
+              {
+                "force_N": [
+                  0,
+                  0,
+                  0
+                ],
+                "moment_Nm": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "force_N": [
+                  -1.1956610137531243e-06,
+                  -1000.0128208510929,
+                  1.668726739012527e-07
+                ],
+                "moment_Nm": [
+                  0.10937640251691927,
+                  -4.191740288206347e-09,
+                  -190.8532997324158
+                ]
+              }
+            ]
+          },
+          "seconds": 7.952449271688238
+        },
+        {
+          "zone": "support",
+          "span_mm": 100.0,
+          "finest_available_h_mm": 8.0,
+          "completed_levels": 2,
+          "mean_MPa": 94.62828406753957,
+          "region_max_MPa": 143.6884901143951,
+          "global_raw_MPa": 260.52890122622927,
+          "force_error": 0.022511902728474673,
+          "moment_error": 0.0035858248638297925,
+          "local_force": [
+            1.626656420678394,
+            -882.2593111574145,
+            0.2422604348790145
+          ],
+          "global_force": [
+            -8.324839768647507e-07,
+            -1000.0000001858698,
+            7.79624112823285e-07
+          ],
+          "local_moment": [
+            0.06560571063258014,
+            0.008358520576192324,
+            -150.5360248924532
+          ],
+          "global_moment": [
+            0.1093749939205812,
+            -2.307630531106497e-09,
+            -149.9999999977758
+          ],
+          "status": "JUNCTION_MAPPING_UNVERIFIED",
+          "mesh_evidence": null,
+          "incomplete_reason": "tools.call: FEM sparse memory limit (24M scalar nonzeros)",
+          "cut_quality": {
+            "junction_nodes": 68,
+            "maximum_competing_wall_displacement_m": 7.844663298447047e-07,
+            "zone_node_fraction": [
+              0,
+              0
+            ],
+            "discrete_section_actions": [
+              false,
+              true
+            ],
+            "centroid_section_estimate": [
+              {
+                "force_N": [
+                  0,
+                  0,
+                  0
+                ],
+                "moment_Nm": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "force_N": [
+                  -8.324833515871433e-07,
+                  -1000.0124893122546,
+                  7.795115735120817e-07
+                ],
+                "moment_Nm": [
+                  0.109376359916666,
+                  -3.274796434027394e-09,
+                  -150.93312571619006
+                ]
+              }
+            ]
+          },
+          "seconds": 20.211217957315966
+        }
+      ],
+      "common_mesh_cut_comparison": {
+        "load": {
+          "requested_h_m": 0.008,
+          "means_Pa": [
+            14649474.24667696,
+            14478811.351966657,
+            14542519.279400876
+          ],
+          "spread_over_far_cut": 0.011735442218188577,
+          "selection_measure_m3": [
+            2.060799999999973e-06,
+            2.060799999999973e-06,
+            2.1136410256410346e-06
+          ],
+          "limitation": "same requested h; actual axial mesh and centroid-selected region measure change with span"
+        },
+        "support": {
+          "requested_h_m": 0.008,
+          "means_Pa": [
+            87957430.78609274,
+            92768495.07522938,
+            94628284.06753957
+          ],
+          "spread_over_far_cut": 0.07049534235118968,
+          "selection_measure_m3": [
+            2.060799999999954e-06,
+            2.060799999999954e-06,
+            2.113641025641027e-06
+          ],
+          "limitation": "same requested h; actual axial mesh and centroid-selected region measure change with span"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+#include "lab/verification.h"
+#include "spd_storage.h"
+#include "../fluid/transfer_storage.h"
+#include "lab/compute_result.h"
+#include "lab/thermal_fem.h"
+#include "lab/platform.h"
+#include "internal.h"
+#include "text.h"
+#include <math.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdio.h>
+#include <float.h>
+#include <limits.h>
+#include <fcntl.h>
+#include <unistd.h>
+#include <sys/stat.h>
+_Static_assert(CHAR_BIT==8,"octet result encoding required");
+_Static_assert(sizeof(double)==8&&DBL_MANT_DIG==53&&DBL_MAX_EXP==1024,"result binary64 required");
+typedef LabBinaryStream Stream;
+static void bytes(Stream *s,unsigned char *b,size_t n){if(s->read){if(fread(b,1,n,s->file)!=n){s->ok=false;return;}}else if(fwrite(b,1,n,s->file)!=n)s->ok=false;for(size_t i=0;i<n;i++){s->hash^=b[i];s->hash*=UINT64_C(1099511628211);}}
+static void word(Stream *s,uint64_t *v){unsigned char b[8]={0};if(!s->read)for(unsigned i=0;i<8;i++)b[i]=(unsigned char)(*v>>(8*i));bytes(s,b,8);if(s->read){*v=0;for(unsigned i=0;i<8;i++)*v|=(uint64_t)b[i]<<(8*i);}}
+static void real(Stream *s,double *v){uint64_t bits=0;if(!s->read)memcpy(&bits,v,8);word(s,&bits);if(s->read)memcpy(v,&bits,8);if(!isfinite(*v))s->ok=false;}
+static void integer(Stream *s,unsigned *v){uint64_t n=*v;word(s,&n);if(n>UINT32_MAX)s->ok=false;if(s->read)*v=(unsigned)n;}
+static bool finish(Stream *s){uint64_t expected=s->hash,checksum=expected;word(s,&checksum);if(s->read){if(checksum!=expected||fgetc(s->file)!=EOF||ferror(s->file))s->ok=false;}else if(fflush(s->file)||lab_sync_file(fileno(s->file)))s->ok=false;if(fclose(s->file))s->ok=false;s->file=NULL;return s->ok;}
+static LabResult open_result(const char *directory,bool read,unsigned type,LabEditor **definition,Stream *stream){char path[LAB_PATH_CAP];if(!directory||!lab_path_join(path,sizeof path,directory,"definition"))return lab_result(LAB_INVALID,0,"numerical result path");if(!read){if(mkdir(directory,0700))return lab_result(LAB_IO,0,"immutable numerical directory must not exist");LabResult status=lab_save(*definition,path);if(status.code)return status;}else{*definition=lab_editor_create();if(!*definition)return lab_result(LAB_OOM,0,"frozen result definition");LabResult status=lab_load(*definition,path);if(status.code)return status;}
+ if(!lab_path_join(path,sizeof path,directory,type?"temperature.bin":"evidence.bin"))return lab_result(LAB_INVALID,0,"numerical result path");
+ int fd=open(path,read?O_RDONLY|O_NOFOLLOW:O_WRONLY|O_CREAT|O_EXCL|O_NOFOLLOW,0600);if(fd<0)return lab_result(LAB_IO,0,"numerical result file");struct stat st;if(read&&(fstat(fd,&st)||st.st_size<64||st.st_size>(type?2400200:65536))){close(fd);return lab_result(LAB_MALFORMED,0,"numerical result size");}FILE *f=fdopen(fd,read?"rb":"wb");if(!f){close(fd);return lab_result(LAB_IO,0,"numerical result stream");}*stream=(Stream){.file=f,.read=read,.ok=true,.hash=UINT64_C(14695981039346656037)};unsigned char magic[8];memcpy(magic,type?"LABHTF03":"LABVER09",8);bytes(stream,magic,8);if(memcmp(magic,type?"LABHTF03":"LABVER09",8)){fclose(f);stream->file=NULL;return lab_result(LAB_RESULT_FORMAT_UNSUPPORTED,0,type?"supported thermal FEM result: LABHTF03":"supported verification result: LABVER09");}return lab_result(LAB_OK,0,"numerical stream ready");}
+static void level(Stream *s,LabVerificationLevel *v){real(s,&v->resolution);real(s,&v->value);real(s,&v->residual);real(s,&v->solver_tolerance);real(s,&v->balance);real(s,&v->balance_tolerance);word(s,&v->design_hash);word(s,&v->result_hash);integer(s,&v->solver_version);integer(s,&v->model_version);integer(s,&v->warnings);uint64_t flags=(v->converged?1u:0u)|(v->balance_measured?2u:0u);word(s,&flags);if(flags>3)s->ok=false;if(s->read){v->converged=(flags&1)!=0;v->balance_measured=(flags&2)!=0;}lab_spd_evidence_stream(s,&v->structural_solver);
+ word(s,&v->elements);word(s,&v->dofs);real(s,&v->raw_peak);real(s,&v->region_mean);real(s,&v->region_percentile);real(s,&v->recovery_error);real(s,&v->minimum_thickness);real(s,&v->fit_residual);real(s,&v->local_size);real(s,&v->peak_x);real(s,&v->peak_y);real(s,&v->peak_z);word(s,&v->region_elements);integer(s,&v->peak_origin);
+ real(s,&v->lowest_value);real(s,&v->mac_previous);real(s,&v->mac_second);real(s,&v->eigen_residual);real(s,&v->mode_centroid);integer(s,&v->mode_rank);integer(s,&v->mode_flags);
+ integer(s,&v->cluster_size);integer(s,&v->identity_span);real(s,&v->subspace_min);real(s,&v->subspace_mean);real(s,&v->zone_energy);real(s,&v->support_zone_energy);real(s,&v->distortion_fraction);
+ integer(s,&v->stability);integer(s,&v->negative_eigenvalues);integer(s,&v->termination);real(s,&v->critical_lower);real(s,&v->critical_upper);if(v->stability>3||v->termination>13||(v->termination>=2&&v->termination<=4))s->ok=false;
+ integer(s,&v->collapse_event);integer(s,&v->collapse_flags);real(s,&v->collapse_reached);real(s,&v->collapse_stable);real(s,&v->collapse_yield);real(s,&v->collapse_kappa);real(s,&v->collapse_limit);real(s,&v->collapse_balance);
+ if(v->collapse_event>4||v->collapse_flags>63||v->collapse_reached<0||v->collapse_stable<0||v->collapse_yield<0||v->collapse_kappa<0||v->collapse_limit<0||v->collapse_balance<0)s->ok=false;}
+static LabResult verification_io(const char *path,bool read,LabVerificationResult *r){Stream s={0};LabResult status=open_result(path,read,0,&r->definition,&s);if(status.code)return status;word(&s,&r->id);word(&s,&r->revision);word(&s,&r->definition_hash);LabVerificationStudy *v=&r->study;integer(&s,&v->version);word(&s,&v->target);unsigned kind=(unsigned)v->kind,quantity=(unsigned)v->quantity;integer(&s,&kind);integer(&s,&quantity);integer(&s,&v->dropped_levels);real(&s,&v->cluster_window);integer(&s,&v->finest_cluster);{unsigned complete=v->cluster_complete;integer(&s,&complete);if(complete>1)s.ok=false;v->cluster_complete=complete==1;}if(read){v->kind=(LabRefinementKind)kind;v->quantity=(LabVerificationQuantity)quantity;}uint64_t count=v->count;word(&s,&count);real(&s,&v->absolute_tolerance);real(&s,&v->relative_tolerance);bytes(&s,(unsigned char*)v->metric,sizeof v->metric);bytes(&s,(unsigned char*)v->unit,sizeof v->unit);if(count>LAB_VERIFICATION_LEVELS||count<1||!memchr(v->metric,0,sizeof v->metric)||!memchr(v->unit,0,sizeof v->unit))s.ok=false;if(read)v->count=count<=LAB_VERIFICATION_LEVELS?(size_t)count:0;for(size_t i=0;i<v->count&&s.ok;i++)level(&s,v->levels+i);if(!finish(&s))return lab_result(LAB_MALFORMED,r->id,"corrupt/truncated numerical evidence");LabNumericalEvidence evaluated;status=lab_verification_evaluate(v,&evaluated);if(status.code)return status;if(read){if(r->definition_hash!=lab_definition_hash(lab_project(r->definition)))return lab_result(LAB_CONFLICT,r->id,"numerical evidence definition mismatch");r->evidence=evaluated;}status=read?lab_compute_load(path,&r->compute,r->definition_hash):lab_compute_store(path,&r->compute,r->definition_hash);if(status.code)return status;return read?lab_compute_equivalence_load(path,&r->evidence.backend_equivalence,r->definition_hash):lab_compute_equivalence_store(path,&r->evidence.backend_equivalence,r->definition_hash);}
+LabResult lab_verification_store(const LabVerificationResult *result,const char *directory){if(!result||!result->definition)return lab_result(LAB_INVALID,0,"missing evidence");LabNumericalEvidence valid;LabResult status=lab_verification_evaluate(&result->study,&valid);if(status.code)return status;LabVerificationResult copy=*result;return verification_io(directory,false,&copy);}
+LabResult lab_verification_load(const char *directory,LabVerificationResult **out){if(!out)return lab_result(LAB_INVALID,0,"missing evidence output");*out=NULL;LabVerificationResult *r=calloc(1,sizeof *r);if(!r)return lab_result(LAB_OOM,0,"evidence allocation");LabResult status=verification_io(directory,true,r);if(status.code)lab_verification_destroy(r);else *out=r;return status;}
+static LabResult thermal_io(const char *path,bool read,LabThermalFemResult *r){Stream s={0};LabResult status=open_result(path,read,1,&r->definition,&s);if(status.code)return status;word(&s,&r->study);word(&s,&r->revision);uint64_t hash=r->mesh.hash,count=r->mesh.node_count;word(&s,&hash);word(&s,&count);real(&s,&r->time);real(&s,&r->minimum);real(&s,&r->maximum);real(&s,&r->energy);real(&s,&r->heat_input);real(&s,&r->balance);real(&s,&r->residual);integer(&s,&r->iterations);integer(&s,&r->warnings);integer(&s,&r->steps);word(&s,&r->plastic_source);word(&s,&r->plastic_revision);real(&s,&r->plastic_heat_j);real(&s,&r->plastic_duration_s);
+ if(read){const LabProject *p=lab_project(r->definition);const LabThermalFemStudy *study=lab_thermal_fem_study(p,r->study);struct stat st;bool length_ok=!fstat(fileno(s.file),&st)&&count<=150000&&(uint64_t)st.st_size==160+16*count;if(!s.ok||!length_ok||!study||count>150000||count<4){fclose(s.file);return lab_result(LAB_MALFORMED,r->study,"thermal field header invalid");}LabCadCache *cad=lab_cad_cache_create();if(!cad){fclose(s.file);return lab_result(LAB_OOM,r->study,"thermal result mesh evaluation");}status=lab_fem_mesh(p,cad,study->mesh_study,&r->mesh);lab_cad_cache_destroy(cad);if(status.code){fclose(s.file);return status;}if(r->mesh.hash!=hash||r->mesh.node_count!=count){fclose(s.file);return lab_result(LAB_CONFLICT,r->study,"thermal mesh identity mismatch");}r->temperature=calloc(count,sizeof(double));r->reaction=calloc(count,sizeof(double));if(!r->temperature||!r->reaction){fclose(s.file);return lab_result(LAB_OOM,r->study,"thermal result fields");}}
+ for(size_t i=0;i<count&&s.ok;i++){real(&s,r->temperature+i);real(&s,r->reaction+i);if(r->temperature[i]<=0)s.ok=false;}if(!finish(&s))return lab_result(LAB_MALFORMED,r->study,"thermal result nonfinite/checksum/truncation");if(r->plastic_heat_j<0||r->plastic_duration_s<0||(r->plastic_source&&r->plastic_duration_s<=0)||r->time<0||r->minimum<=0||r->maximum<r->minimum||r->residual<0||r->balance<0)return lab_result(LAB_MALFORMED,r->study,"invalid thermal evidence");status=lab_fluid_transfer_io(path,read,&r->fluid_source,lab_project(r->definition),r->study,r->mesh.hash);if(status.code)return status;return read?lab_compute_load(path,&r->compute,r->mesh.hash):lab_compute_store(path,&r->compute,r->mesh.hash);}
+/* Phase 25B: phase.bin next to a thermal result with phase change (liquid fraction field and latent diagnostics), a checksummed
+   binary payload; absent for every other result, which therefore keeps its files unchanged. */
+static void phase_payload(LabBinaryStream *s,LabThermalFemResult *r){
+ uint64_t n=r->mesh.node_count,it=r->phase_iterations,fa=r->phase_factorizations;lab_binary_word(s,&n);lab_binary_word(s,&it);lab_binary_word(s,&fa);
+ if(s->read){if(n!=r->mesh.node_count||it>UINT32_MAX||fa>it){s->ok=false;return;}r->phase_iterations=(unsigned)it;r->phase_factorizations=(unsigned)fa;r->liquid_fraction=calloc(n?n:1,sizeof(double));if(!r->liquid_fraction){s->ok=false;return;}}
+ lab_binary_real(s,&r->latent_energy);lab_binary_real(s,&r->molten_volume);
+ for(size_t i=0;i<n&&s->ok;i++){lab_binary_real(s,r->liquid_fraction+i);if(s->read&&!(r->liquid_fraction[i]>=0&&r->liquid_fraction[i]<=1))s->ok=false;}
+}
+static LabResult phase_io(const char *directory,bool read,LabThermalFemResult *r){
+ char path[LAB_PATH_CAP];if(!lab_path_join(path,sizeof path,directory,"phase.bin"))return lab_result(LAB_INVALID,r->study,"phase payload path too long");
+ FILE *file;int fd=-1;
+ if(read){file=fopen(path,"rb");if(!file)return lab_result(LAB_OK,r->study,"no phase payload");}
+ else{fd=open(path,O_WRONLY|O_CREAT|O_EXCL|O_NOFOLLOW,0600);if(fd<0)return lab_result(LAB_IO,r->study,"phase payload creation failed");file=fdopen(fd,"wb");if(!file){close(fd);return lab_result(LAB_IO,r->study,"phase payload stream failed");}}
+ LabBinaryStream s={file,read,true,UINT64_C(14695981039346656037),false};char magic[8];
+ if(read){if(fread(magic,1,8,file)!=8||memcmp(magic,"LABPH001",8))s.ok=false;}else if(fwrite("LABPH001",1,8,file)!=8)s.ok=false;
+ if(s.ok)phase_payload(&s,r);
+ uint64_t expected=s.hash,checksum=expected;
+ if(s.ok){lab_binary_word(&s,&checksum);if(read&&checksum!=expected)s.ok=false;}
+ if(read){if(fgetc(file)!=EOF||ferror(file))s.ok=false;fclose(file);if(!s.ok){free(r->liquid_fraction);r->liquid_fraction=NULL;return lab_result(LAB_MALFORMED,r->study,"phase payload corrupt");}return lab_result(LAB_OK,r->study,"phase payload loaded");}
+ if(fflush(file)||lab_sync_file(fd))s.ok=false;
+ if(fclose(file))s.ok=false;
+ return lab_result(s.ok?LAB_OK:LAB_IO,r->study,s.ok?"phase payload stored":"phase payload write failed");
+}
+LabResult lab_thermal_fem_store(const LabThermalFemResult *result,const char *directory){if(!result||!result->definition)return lab_result(LAB_INVALID,0,"missing heat result");LabThermalFemResult copy=*result;LabResult st=thermal_io(directory,false,&copy);if(st.code||!result->liquid_fraction)return st;return phase_io(directory,false,&copy);}
+LabResult lab_thermal_fem_load(const char *directory,LabThermalFemResult **out){if(!out)return lab_result(LAB_INVALID,0,"missing thermal result output");*out=NULL;LabThermalFemResult *r=calloc(1,sizeof *r);if(!r)return lab_result(LAB_OOM,0,"heat result allocation");LabResult status=thermal_io(directory,true,r);if(!status.code)status=phase_io(directory,true,r);if(status.code)lab_thermal_fem_destroy(r);else *out=r;return status;}

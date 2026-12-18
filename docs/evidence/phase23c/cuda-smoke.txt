@@ -1,0 +1,7 @@
+PASS representation 1 type 0 CPU/CUDA FP64
+PASS representation 1 type 1 CPU/CUDA FP64
+PASS representation 1 type 3 CPU/CUDA FP64
+PASS representation 2 type 0 CPU/CUDA FP64
+PASS representation 2 type 1 CPU/CUDA FP64
+PASS representation 2 type 3 CPU/CUDA FP64
+PASS wall-resultant shell static CPU/CUDA FP64

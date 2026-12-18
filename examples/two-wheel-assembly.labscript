@@ -1,0 +1,43 @@
+# Two driven CAD wheels and a parametric chassis. Mechanical actuators only.
+begin
+material.create "Generic structural example" 1000
+part.create Chassis
+sketch.create 2 XY ChassisProfile
+sketch.rect 3 "-150 mm" "-80 mm" "300 mm" "160 mm"
+feature.extrude 3 "30 mm" ChassisSolid
+entity.move 2 0 0 0.12
+material.assign 2 1
+body.add 2 dynamic
+collider.set 7 box auto
+part.create LeftWheel
+sketch.create 9 XZ WheelSection
+sketch.rect 10 0 0 "100 mm" "30 mm"
+feature.revolve 10 Z "360 deg" WheelSolid
+entity.move 9 0 -0.09 0.1
+entity.rotate 9 1.5707963267948966 0 0
+material.assign 9 1
+body.add 9 dynamic
+collider.set 14 cylinder manual 0.1 0.03 0
+part.create RightWheel
+sketch.create 16 XZ WheelSection
+sketch.rect 17 0 0 "100 mm" "30 mm"
+feature.revolve 17 Z "360 deg" WheelSolid
+entity.move 16 0 0.12 0.1
+entity.rotate 16 1.5707963267948966 0 0
+material.assign 16 1
+body.add 16 dynamic
+collider.set 21 cylinder manual 0.1 0.03 0
+joint.add revolute 14 7 0 0 1
+joint.anchor 23 0 0 0.015 0 -0.105 -0.02
+joint.add revolute 21 7 0 0 1
+joint.anchor 24 0 0 0.015 0 0.105 -0.02
+actuator.add 23 torque 0.01 0.1 0
+actuator.add 24 torque 0.01 0.1 0
+entity.create generic Ground
+body.add 27 static
+collider.set 28 plane manual
+material.assign 27 1
+material.pair 1 1 0.7 0.5 0
+sim.preset accurate
+commit
+save build/two-wheel-assembly.lab
